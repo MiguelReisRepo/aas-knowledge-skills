@@ -23,10 +23,10 @@
   ]
  },
  "counts": {
-  "unverified": 74,
-  "agree": 601,
+  "unverified": 49,
+  "agree": 620,
   "json-only": 65,
-  "divergent": 19,
+  "divergent": 25,
   "none": 19,
   "pdf-only": 6
  },
@@ -233,17 +233,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     17,
-     48
-    ]
+     17
+    ],
+    "row": {
+     "page": 17,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -1503,13 +1506,9 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     15,
      21,
      24,
      26,
@@ -1522,9 +1521,16 @@
      42,
      44,
      46
-    ]
+    ],
+    "row": {
+     "page": 21,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -2292,13 +2298,9 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     15,
      21,
      24,
      26,
@@ -2311,9 +2313,16 @@
      42,
      44,
      46
-    ]
+    ],
+    "row": {
+     "page": 21,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -3160,18 +3169,21 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      48
-    ]
+    ],
+    "row": {
+     "page": 48,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
-   "effective": "1"
+   "status": "divergent",
+   "effective": "0..1"
   },
   {
    "path": "InterfaceTemplateForHTTP > InteractionMetadata > properties > property_name > forms > security > [0]",
@@ -3612,17 +3624,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     17,
-     48
-    ]
+     17
+    ],
+    "row": {
+     "page": 17,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -3904,13 +3919,9 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     15,
      21,
      24,
      26,
@@ -3923,9 +3934,16 @@
      42,
      44,
      46
-    ]
+    ],
+    "row": {
+     "page": 21,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -4693,13 +4711,9 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     15,
      21,
      24,
      26,
@@ -4712,9 +4726,16 @@
      42,
      44,
      46
-    ]
+    ],
+    "row": {
+     "page": 21,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -5561,18 +5582,21 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      48
-    ]
+    ],
+    "row": {
+     "page": 48,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
-   "effective": "1"
+   "status": "divergent",
+   "effective": "0..1"
   },
   {
    "path": "InterfaceTemplateForMODBUS > InteractionMetadata > properties > property_name > forms > security > [0]",
@@ -6095,17 +6119,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     17,
-     48
-    ]
+     17
+    ],
+    "row": {
+     "page": 17,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -7365,13 +7392,9 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     15,
      21,
      24,
      26,
@@ -7384,9 +7407,16 @@
      42,
      44,
      46
-    ]
+    ],
+    "row": {
+     "page": 21,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -8154,13 +8184,9 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     15,
      21,
      24,
      26,
@@ -8173,9 +8199,16 @@
      42,
      44,
      46
-    ]
+    ],
+    "row": {
+     "page": 21,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -9022,18 +9055,21 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      48
-    ]
+    ],
+    "row": {
+     "page": 48,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
-   "effective": "1"
+   "status": "divergent",
+   "effective": "0..1"
   },
   {
    "path": "InterfaceTemplateForMQTT > InteractionMetadata > properties > property_name > forms > security > [0]",
@@ -9429,17 +9465,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     17,
-     48
-    ]
+     17
+    ],
+    "row": {
+     "page": 17,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -10927,13 +10966,9 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     15,
      21,
      24,
      26,
@@ -10946,9 +10981,16 @@
      42,
      44,
      46
-    ]
+    ],
+    "row": {
+     "page": 21,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -11716,13 +11758,9 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     15,
      21,
      24,
      26,
@@ -11735,9 +11773,16 @@
      42,
      44,
      46
-    ]
+    ],
+    "row": {
+     "page": 21,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -12584,18 +12629,21 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      48
-    ]
+    ],
+    "row": {
+     "page": 48,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
-   "effective": "1"
+   "status": "divergent",
+   "effective": "0..1"
   },
   {
    "path": "InterfaceTemplateForOPCUA > InteractionMetadata > properties > property_name > forms > security > [0]",
@@ -12941,17 +12989,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     17,
-     48
-    ]
+     17
+    ],
+    "row": {
+     "page": 17,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -14211,13 +14262,9 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     15,
      21,
      24,
      26,
@@ -14230,9 +14277,16 @@
      42,
      44,
      46
-    ]
+    ],
+    "row": {
+     "page": 21,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -15000,13 +15054,9 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     15,
      21,
      24,
      26,
@@ -15019,9 +15069,16 @@
      42,
      44,
      46
-    ]
+    ],
+    "row": {
+     "page": 21,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -15891,13 +15948,9 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     15,
      21,
      24,
      26,
@@ -15910,9 +15963,16 @@
      42,
      44,
      46
-    ]
+    ],
+    "row": {
+     "page": 21,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -16648,18 +16708,21 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      48
-    ]
+    ],
+    "row": {
+     "page": 48,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
-   "effective": "1"
+   "status": "divergent",
+   "effective": "0..1"
   },
   {
    "path": "InterfaceTemplateForBacnet > InteractionMetadata > properties > property_name > forms > security > [0]",
@@ -17886,17 +17949,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     17,
-     48
-    ]
+     17
+    ],
+    "row": {
+     "page": 17,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -19156,13 +19222,9 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     15,
      21,
      24,
      26,
@@ -19175,9 +19237,16 @@
      42,
      44,
      46
-    ]
+    ],
+    "row": {
+     "page": 21,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -19945,13 +20014,9 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     15,
      21,
      24,
      26,
@@ -19964,9 +20029,16 @@
      42,
      44,
      46
-    ]
+    ],
+    "row": {
+     "page": 21,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -20813,18 +20885,21 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      48
-    ]
+    ],
+    "row": {
+     "page": 48,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
-   "effective": "1"
+   "status": "divergent",
+   "effective": "0..1"
   },
   {
    "path": "InterfaceTemplateForIOLINK_OVER_PROFINET_REST > InteractionMetadata > properties > property_name > forms > security > [0]",

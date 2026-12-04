@@ -1,7 +1,7 @@
 {
   "skill": "aas-template-registry",
-  "version": "1.0.0",
-  "last_verified": "2026-10-28",
+  "version": "1.0.1",
+  "last_verified": "2026-11-10",
   "sources": [
     {
       "document": "IDTA submodel-templates mirror (official template JSON + PDF + extracted txt)",

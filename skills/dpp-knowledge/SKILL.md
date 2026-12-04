@@ -152,17 +152,29 @@ registry is the trusted resolver; the operator is the source of truth.
 
 ### 2.1 The EU DPP Registry as it ACTUALLY works (not as planned)
 
+> **SUPERSEDED — go to [[eu-dpp-registry]] for the registry.** This section was
+> written from the user guide alone. Since then the binding act and the
+> Commission's technical artefacts have been published, and they change the
+> picture: **Implementing Regulation (EU) 2026/1778 of 16 July 2026** lays down
+> the registry's implementation arrangements, the **User Guide is now V3
+> (14 September 2026)**, and five technical guides plus the **OpenAPI specs** and
+> **78 free SHACL/SKOS/JSON-Schema artefacts** arrived on 30 October 2026. What
+> survives below is the enrolment reality; what follows the two struck claims is
+> corrected in the new skill.
+
 Sourced from the Commission's own **DPP Registry User Guide for Economic
 Operators, DG GROW Digital Solutions** (v1.01 of 2026-07-28; re-verified against
-**v1.03, last published 2026-09-16, 63 pages**, downloaded from
-single-market-economy.ec.europa.eu on 2026-10-12).
+**v1.03, last published 2026-09-16, 63 pages**; **now superseded by V3 of
+2026-09-14**, downloaded 2026-12-03).
 
-> **v1.03 headline: registration of battery passports is NOT yet possible.**
-> Verbatim: "Successful registration of DPPs for batteries is not currently
-> available, as the semantic catalogue for this product group has not yet been
-> defined. Currently, it is not possible to successfully register DPPs."
-> Batteries are "the first product group for which DPP registration will be
-> available". Re-check the latest guide before saying otherwise.
+> **~~v1.03 headline: registration of battery passports is NOT yet possible.~~
+> STALE — re-verify.** v1.03 said verbatim: "Successful registration of DPPs for
+> batteries is not currently available, as the semantic catalogue for this product
+> group has not yet been defined." **That catalogue now exists**: the Commission
+> publishes SHACL shapes, SKOS vocabularies and JSON schemas for batteries and for
+> all three subgroups (EVB, IND, LMT), per access tier, under EUPL 1.2. Whether
+> submission now succeeds end to end is untested here — but the stated reason for
+> the block has been removed. Do not repeat the v1.03 sentence as current.
 Layer 2 above is no longer a plan — it is an operating system with a test
 environment, and the operational detail changes what an implementer must build.
 
@@ -186,8 +198,15 @@ environment, and the operational detail changes what an implementer must build.
 **Registering a DPP.** Two submission methods, and note which one is missing:
 - **Online form** — a single DPP.
 - **File upload** — a single DPP *or a batch*.
-- There is **no machine-to-machine API described in the user guide**. If you
-  need one, do not assume it exists; verify before designing against it.
+- ~~There is **no machine-to-machine API described in the user guide**.~~
+  **CORRECTED 2026-12-03: the API exists.** Implementing Regulation (EU) 2026/1778
+  Art. 3(b) makes "an API for registering the digital product passport and
+  receiving information from the registry" part of the registry by law, and the
+  Commission published a **DPP Registry API Integration Guide** and **OpenAPI 3.1
+  specifications** (EUPL-1.2) on 2026-10-30. The public surface is small and
+  submission-shaped: `/api/v1/dpp/product-groups` and `/api/v1/dpp/submission`,
+  "JSON-only submissions containing between 1 and 100 items for a single product
+  group". Details in [[eu-dpp-registry]].
 
 **What the registry stores (v1.03, verbatim):** "The DPP Registry does not
 store the full DPP data. Instead, it records a subset of information necessary
@@ -237,10 +256,25 @@ Facts worth carrying, each of which contradicts a plausible assumption:
   only JSON is not conformant. Clause 4 sets **HTTP/2 as the minimum version**
   and **TLS 1.2 as the minimum** — those are compliance claims, so measure them
   rather than assuming the host provides them.
-- **EN 18221 specifies no retention period at all**, while **EN 18219 marks
-  Article 10(4) as Not Applicable**. So no harmonised standard currently gives
-  presumption of conformity on the backup obligation. Treat retention as open
-  ground, not as solved by citing a standard.
+- **EN 18221 — this entry was too strong, corrected 2026-12-03.** It used to say
+  "EN 18221 specifies no retention period at all", alongside the (still correct)
+  point that **EN 18219 marks Article 10(4) as Not Applicable**. The standard is
+  paid and unread, so neither claim can be settled here, and two official sources
+  describe it as covering more than nothing:
+  - CEN-CENELEC's own DPP webinar deck (2026-06-25, slide 46): EN 18221:2026
+    "ensures **accurate, unaltered, complete up-to-date data in any phase of the
+    lifecycle**; allows for **versioning, archiving and high trustability by
+    Back-Up Service providers**; technology agnostic implementation".
+  - IDTA-01004 Part 4 v3.2's DPP annex: EN 18221 "covers decentralized DPP
+    storage, archiving, **historical data**, persistence, replication, and
+    **data-lifetime definition**".
+  So EN 18221 does address unalteredness, versioning and back-up providers; what
+  remains genuinely unknown is whether it fixes any **duration**. A standard can
+  define how to express a lifetime without naming a number. Say "unread, and these
+  are the two official descriptions of it" — never "it specifies nothing".
+  Retention duration is groundable on free law instead: ESPR Art. 9(2)(i), and for
+  the registry's own data **Implementing Regulation (EU) 2026/1778 Art. 10(3)**
+  sets a hard default of **10 years after registration**. See [[eu-dpp-registry]].
 - **EN 18223's common information model does not reference the Asset
   Administration Shell normatively anywhere** (its clause 2 lists only
   ISO 8601-1, EN 18219 and EN 18221). Its `DigitalProductPassport` root class
@@ -540,6 +574,7 @@ the DOMAIN role vocabulary (CIRPASS/ESPR). An implementation can collapse it int
 a 3-tier model per JRC145830: `public | professional | authority`. Mapping:
 Verified/business → `professional`; Recycler/repairer → `professional`; Market
 surveillance / customs / regulator → `authority`.
+
 
 ---
 

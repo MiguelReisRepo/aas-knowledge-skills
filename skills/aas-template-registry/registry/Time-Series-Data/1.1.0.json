@@ -23,8 +23,8 @@
   ]
  },
  "counts": {
-  "agree": 39,
-  "unverified": 7,
+  "agree": 43,
+  "unverified": 3,
   "json-only": 6
  },
  "elements": [
@@ -113,17 +113,20 @@
    "jsonQualifierKind": null,
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..*",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     15,
-     28
-    ]
+     15
+    ],
+    "row": {
+     "page": 15,
+     "type": "[SMC]",
+     "idShort": "Record",
+     "semanticId": "https://admin-shell.io/idta/TimeSeries/Record/1/1",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -898,17 +901,13 @@
    "jsonQualifierKind": null,
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..*",
-     "1"
-    ],
+    "confidence": "medium",
+    "card": "0..*",
     "pages": [
-     17,
-     34
+     17
     ]
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..*"
   },
   {
@@ -1191,17 +1190,20 @@
    "jsonQualifierKind": null,
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..*",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     21,
-     35
-    ]
+     21
+    ],
+    "row": {
+     "page": 21,
+     "type": "[SMC]",
+     "idShort": "Records",
+     "semanticId": "https://admin-shell.io/idta/TimeSeries/Records/1/1",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -1213,17 +1215,20 @@
    "jsonQualifierKind": null,
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..*",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..*",
     "pages": [
-     15,
      28
-    ]
+    ],
+    "row": {
+     "page": 28,
+     "type": "[SMC]",
+     "idShort": "Record",
+     "semanticId": "https://admin-shell.io/idta/TimeSeries/Record/1/1",
+     "card": "0..*"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..*"
   },
   {

@@ -523,7 +523,7 @@ version."* forms extension terms:
 | combo_sc | `https://www.w3.org/2019/wot/security#ComboSecurityScheme` | EXACTLY ONE of oneOf [SML] / allOf [SML] (card 1 each) |
 | opcua_channel_sc | `http://opcfoundation.org/UA/WoT-Binding/OPCUASecurityChannelScheme` | uav_securityMode (card 1), uav_securityPolicy (card 1) |
 | opcua_authentication_sc | `http://opcfoundation.org/UA/WoT-Binding/OPCUASecurityAuthenticationScheme` | uav_userIdentityToken (card 1), uav_issueToken [Ref] |
-| nosec_sc | *(no extension table; no explicit IRI printed — `VERIFY-nosec_sc`)* | — |
+| nosec_sc | *(no extension table; no IRI printed in the PDF)* — the official template JSON 1.1.2 carries `https://www.w3.org/2019/wot/security#NoSecurityScheme` (and `…#AutoSecurityScheme` for auto_sc): `VERIFY-nosec_sc` RESOLVED 2026-11-22 against the definitive artefact | — |
 | auto_sc | *(no extension table; no explicit IRI printed — `VERIFY-auto_sc`)* | — |
 
 Security-member IRIs (verbatim): `name` `…#name`, `in` `…#in` (header|query|body|cookie|auto),
@@ -617,13 +617,19 @@ Linking, etc.).
 - **SML children have no idShort (AASd-120).** Every `<no idShort>` SMC under an SML
   (htv_headers, bacv_hasNamedMember/hasValueMap, iolv_*, security/oneOf/allOf) must
   omit its idShort under AAS V3 — the spec calls this out repeatedly.
+- **`modv_mostSignificant{Byte,Word}` are booleans; the template JSON says xs:string.** Table 4 (section 2.5)
+  types both `boolean`; the official template JSON ships `xs:string`. : what the editor writes is `xs:boolean` (interface / datapoint added from the template, a value the
+  wizard writes); an imported element keeps its type, Validate names it (warning `AID-MODBUS-BOOLEAN-TYPE`) and the
+  "Set to xs:boolean" repair changes the type only, never a value outside xsd:boolean's lexical space
+  (`AASXCreateNew/modbusBooleanType.ts`).
 - **`modv_mostSignificant{Byte,Word}` live in two places.** Globally in
   EndpointMetadata (applies to all datapoints) OR per-datapoint in `forms` (overrides
   the global). Same for `contentType` (EndpointMetadata global vs forms local).
 - **`supplementalSemanticId` is misspelled everywhere in the spec text** as
   `supplementalSemandicId` / `supplimentalSemanticId` / `supplementalSem.Id`. The
   real AAS attribute is `supplementalSemanticIds` — don't propagate the typo into code.
-- **Don't invent IRIs for `nosec_sc`/`auto_sc`.** The spec prints no explicit
+- **`nosec_sc`/`auto_sc` IRIs come from the official template JSON, not the PDF** (resolved 2026-11-22: `wot/security#NoSecurityScheme` / `#AutoSecurityScheme`). Never invent any other.
+- **(superseded note) Don't invent IRIs for `nosec_sc`/`auto_sc`.** The spec prints no explicit
   semanticId for these two schemes (they add no members). Flagged `VERIFY-nosec_sc` /
   `VERIFY-auto_sc` — check the official AASX before assigning one.
 

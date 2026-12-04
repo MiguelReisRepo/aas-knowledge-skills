@@ -34,7 +34,7 @@
     {
       "document": "IDTA-01001 Part 1 Metamodel (AASd-120) as formalised in aas-core-meta",
       "revision": "3.0 via aas-core-meta-v3_0.py (sha256 2ef62ab51fee...)",
-      "file": "vendor/aas-core-meta/aas-core-meta-v3_0.py",
+      "file": "skills/aas-audit/vendor/aas-core-meta/aas-core-meta-v3_0.py",
       "url": "https://github.com/aas-core-works/aas-core-meta",
       "bundled": false
     }

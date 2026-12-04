@@ -1,6 +1,6 @@
 ---
 name: eclass-irdi
-description: ECLASS / IEC CDD IRDI grammar and IDTA conventions — the transversal reference card for every semanticId that starts with digits instead of https. Covers IRDI anatomy per ISO/IEC 11179-6 / ISO 29002-5 (RAI#DI#VI, the 01/02/05/07 code-type prefixes, the `#00Z` version suffix), the IEC CDD slash form (0112/2///61360_4#…), how to tell IRDI from IRI, the IDTA primary-vs-supplemental pairing conventions (IEC CDD primary + ECLASS supplemental vs ECLASS-as-primary), version-suffix drift between template revisions, ECLASS Release re-keying (all DIs change, not just versions), printed-PDF anomalies (the '~0' infix, cdp-URL-only rows), the eclass-cdp '#'→'-' URL convention, the URL-encoding trap (# → %23), where to verify an IRDI (cdp.eclass-cdp.com / cdd.iec.ch), the frozen-map discipline, and the ECLASS licensing boundary. Use this skill whenever the user works with an IRDI, mentions ECLASS or IEC CDD, pastes a 0173-1#… or 0112/2///61360… identifier, asks "is this semanticId an IRDI or an IRI", wires ConceptDescription dictionary entries, debugs a supplementalSemanticId, migrates a template across ECLASS Releases (re-keying), or writes IRDI validation or IRDI catalogue code. This skill carries NO bundled PDF and NO frozen map — its ground truth is ISO 11179-6/29002-5 grammar, the verbatim evidence frozen in the sibling skills' maps (aas-nameplate, aas-handover), and the live registries. It deliberately does NOT reproduce ECLASS dictionary content (licensed).
+description: ECLASS / IEC CDD IRDI grammar and IDTA conventions — the transversal reference card for every semanticId that starts with digits instead of https. Covers IRDI anatomy per ISO/IEC 11179-6 / ISO 29002-5 (RAI#DI#VI, the 01/02/05/07 code-type prefixes, the `#00Z` version suffix), the IEC CDD slash form (0112/2///61360_4#…), how to tell IRDI from IRI, the IDTA primary-vs-supplemental pairing conventions (IEC CDD primary + ECLASS supplemental vs ECLASS-as-primary), version-suffix drift between template revisions, ECLASS Release re-keying (all DIs change, not just versions), printed-PDF anomalies (the '~0' infix, cdp-URL-only rows), the eclass-cdp '#'→'-' URL convention, the URL-encoding trap (# → %23), where to verify an IRDI (cdp.eclass-cdp.com / cdd.iec.ch), the frozen-map discipline, and the ECLASS licensing boundary. Use this skill whenever the user works with an IRDI, mentions ECLASS or IEC CDD, pastes a 0173-1#… or 0112/2///61360… identifier, asks "is this semanticId an IRDI or an IRI", wires ConceptDescription dictionary entries, debugs a supplementalSemanticId, migrates a template across ECLASS Releases (re-keying), or touches lib/eclass/irdi.ts / irdi-catalog.ts / response-parser.ts IRDI handling. This skill carries NO bundled PDF and NO frozen map — its ground truth is ISO 11179-6/29002-5 grammar, the verbatim evidence frozen in the sibling skills' maps (aas-nameplate, aas-handover), and the live registries. It deliberately does NOT reproduce ECLASS dictionary content (licensed).
 ---
 
 # ECLASS / IEC CDD IRDI — grammar, conventions, pitfalls
@@ -177,6 +177,7 @@ hand-types its table has already failed.
   uncertain leave the IRDI OFF — "a missing IRDI is a known gap; a wrong IRDI
   corrupts every downstream consumer".
 
+
 ## 4. KNOWN NOTES — IRDI validator pitfalls
 
 What a naive IRDI validator gets wrong (each one seen in a real implementation):
@@ -192,6 +193,7 @@ What a naive IRDI validator gets wrong (each one seen in a real implementation):
   `0173-1`, the DI is `02-AAM985` (code-type prefix included), the VI is `004`.
 - **Casing and paste damage**: ECLASS prints uppercase DIs; repair or reject
   `%23` for `#`, PDF hyphen loss and the `~0` anomaly instead of passing them.
+
 
 ## 5. Licensing — the boundary
 

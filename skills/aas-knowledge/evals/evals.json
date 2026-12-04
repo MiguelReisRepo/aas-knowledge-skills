@@ -15,7 +15,7 @@
     "document": "Official AAS XML schema (aas-specs-metamodel)",
     "revision": "3.2",
     "section": "AAS.xsd, xs:schema root element",
-    "file": "vendor/schemas/3.2/AAS.xsd",
+    "file": "skills/aas-audit/vendor/schemas/3.2/AAS.xsd",
     "lines": "2",
     "quote": "targetNamespace=\"https://admin-shell.io/aas/3/2\""
    },
@@ -36,7 +36,7 @@
     "document": "Official AAS XML schema (aas-specs-metamodel)",
     "revision": "3.0",
     "section": "AAS.xsd, group referable, element idShort",
-    "file": "vendor/schemas/3.0/AAS.xsd",
+    "file": "skills/aas-audit/vendor/schemas/3.0/AAS.xsd",
     "lines": "722-727",
     "quote": "<xs:pattern value=\"[a-zA-Z][a-zA-Z0-9_]*\"/>"
    },
@@ -61,7 +61,7 @@
     "document": "Official AAS XML schema (aas-specs-metamodel)",
     "revision": "3.1",
     "section": "AAS.xsd, simpleType assetKind_t",
-    "file": "vendor/schemas/3.1/AAS.xsd",
+    "file": "skills/aas-audit/vendor/schemas/3.1/AAS.xsd",
     "lines": "960-966",
     "quote": "<xs:enumeration value=\"Role\"/>"
    },
@@ -87,7 +87,7 @@
     "document": "Official AAS XML schema (aas-specs-metamodel)",
     "revision": "3.1",
     "section": "AAS.xsd, group relationshipElement",
-    "file": "vendor/schemas/3.1/AAS.xsd",
+    "file": "skills/aas-audit/vendor/schemas/3.1/AAS.xsd",
     "lines": "789-793",
     "quote": "<xs:element name=\"first\" type=\"reference_t\" minOccurs=\"0\" maxOccurs=\"1\"/> <xs:element name=\"second\" type=\"reference_t\" minOccurs=\"0\" maxOccurs=\"1\"/>"
    },
@@ -114,7 +114,7 @@
     "document": "Official AAS XML schema (aas-specs-metamodel)",
     "revision": "3.1",
     "section": "AAS.xsd, group entity, element entityType",
-    "file": "vendor/schemas/3.1/AAS.xsd",
+    "file": "skills/aas-audit/vendor/schemas/3.1/AAS.xsd",
     "lines": "290-300",
     "quote": "<xs:element name=\"entityType\" type=\"entityType_t\" minOccurs=\"0\" maxOccurs=\"1\"/>"
    },
@@ -140,7 +140,7 @@
     "document": "IDTA-01001 Part 1 Metamodel",
     "revision": "3.0",
     "section": "5.3.7.12 Property Attributes (Class: Property attribute table)",
-    "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+    "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
     "page": 75,
     "quote": "valueType Data type of the value attribute DataTypeDefXsd 1"
    },

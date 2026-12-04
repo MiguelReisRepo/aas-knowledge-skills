@@ -1,6 +1,6 @@
 ---
 name: aas-template-registry
-description: Per-template registry of the published IDTA submodel templates (155 template versions, built 2026-10-06) — for every element, its cardinality as the template JSON declares it, as the specification PDF table declares it (with page), the EFFECTIVE cardinality, and prose rules from the PDFs with literal quotes. Use it whenever a question depends on whether an element of an IDTA template is mandatory or optional (a "required but empty" finding, a test oracle, a sweep, a flow's expected findings, filling a template for a test), when the JSON and the PDF disagree, when a template has several JSON files per version, or when the registry must be rebuilt after the template catalogue changes. Compose with aas-submodel-templates (which template for which job) and the per-template deep skills.
+description: Per-template registry of the IDTA submodel templates an editor catalogue offers (214 template versions since the 2026-11-09 rebuild, after IDTA's bug-fix re-versioning of 2026-10-29; 155 from 2026-10-06; 103 on 2026-09-17) — for every element, its cardinality as the template JSON declares it, as the specification PDF table declares it (with page), the EFFECTIVE cardinality, and prose rules from the PDFs with literal quotes. Use it whenever a question depends on whether an element of an IDTA template is mandatory or optional (a "required but empty" finding, a test oracle, a sweep, a flow's expected findings, filling a template for a test), when the JSON and the PDF disagree, when a template has several JSON files per version, or when the editor's templateCardinalityOverrides.ts must be regenerated after the catalogue changes. Compose with aas-submodel-templates (which template for which job) and the per-template deep skills.
 ---
 
 # IDTA template registry
@@ -12,7 +12,7 @@ template mandatory, and on what evidence?**
 registry/index.json                     one row per template version (file, card, PDF, status counts)
 registry/<Template>/<version>.json      every element: path, type, semanticId, JSON card, PDF match, effective, status
 registry/<Template>/<version>.md        the same as a readable table
-registry/divergences.json + DIVERGENCES.md   the 227 elements where JSON and PDF disagree (194 before the 2026-10-28 extraction fix; 127 in the 103 versions of 2026-09-17)
+registry/divergences.json + DIVERGENCES.md   the 357 elements where JSON and PDF disagree (324 before the 2026-11-26 table-context fix; 227 on 2026-10-28; 194 before the 2026-10-28 extraction fix; 127 in the 103 versions of 2026-09-17)
 prose-rules.json                        requirements stated in PDF prose, not in any table
 tools/                                  fetch_pdfs.py, extract_tables.py, build_registry.py
 ```
@@ -61,8 +61,10 @@ tools/                                  fetch_pdfs.py, extract_tables.py, build_
 - When JSON and PDF diverge, the less strict applies (min of the minimums, max of
   the maximums). Annex A instead names the template AASX as definitive; this rule is ours. A requirement blocks a user only when both official sources make
   it. Each divergence is kept as a candidate IDTA issue.
-- Only `divergent` rows with high confidence change a consuming editor's behaviour.
-  `unverified` and `json-only` keep the JSON value; `pdf-only` is informative.
+- Only `divergent` rows with high confidence change a consuming editor's behaviour,
+  and, since 2026-11-27 (Miguel), `pdf-only` rows (the JSON declares no cardinality, the
+  PDF row matched with high confidence) with the PDF value. `unverified` and `json-only`
+  keep the JSON value.
 - An unused optional part requires nothing (option 1): if an element's effective
   cardinality starts with `0` and it holds no value anywhere inside, nothing inside
   it is required.
@@ -105,11 +107,22 @@ derive from it. Current entries:
 Add an entry only with a literal quote and a page. An inference goes in `effect`,
 labelled as ours.
 
+## Which submodel
+
+A template JSON can carry several submodels (in the 214-version catalogue only MTP 1.0.0-1.0.3, six each). The
+registry describes the MAIN one: the first submodel of kind Template, else the first (`build_registry.py`
+`main_submodel_index`; every single-submodel template ships kind Template). MTP 1.0.1-1.0.3 list an Instance
+`AssetIdentification` first; the main one is `ModuleTypePackage` (IDTA 02001-1-0 §2, Table 1 p.9), which comes before
+the second Template submodel `ProcessEquipmentAssembly` (§3, Table 3 p.13). The editor adds the same submodel
+(`templateAdd.ts` `mainSubmodelIndex`, 2026-11-27); before, both took the first one in the file.
+
 ## Which JSON
 
 The official repository can hold several files for one template version. The
 registry prefers, in order: not a Sample/Example/GenericForm, the
-`_forAASMetamodelV3.1` variant, not `without_examplevalues`. Inside ONE version folder
+`_forAASMetamodelV3.1` variant, then the clean `without_examplevalues` copy (corrected 2026-11-22:
+the editor's `templateVariantRank` adds a penalty to files WITHOUT that suffix, so the clean copy wins; an earlier
+version of this line said the opposite). Inside ONE version folder
 the V3.1 variant is JSON-identical to its base file in 37 of the 38 pairs; Production
 Calendar 1.0 differs (measured 2026-10-28 over `idta-pdfs/json/published`, canonical
 `json.dumps(sort_keys=True)` comparison). Across versions there is no such identity, and
@@ -129,7 +142,7 @@ Many IDTA template JSONs ship the SUBMODEL semanticId as a `ModelReference` with
 occurs in base files too, not only in V3.1 variants: 103 of the 188 submodels in the
 local `idta-pdfs/json/published` mirror (all files, Samples included; measured
 2026-10-28). Over the pinned catalogue (155 template versions) it is 85 versions, 94
-submodels (the MTP files carry four each).
+submodels (the MTP files carry four each); over the 214 of 2026-11-09 it is 90 versions, 99 submodels.
 - It is VALID. No AASd constraint requires a semanticId to resolve; AASd-121..128/137
   constrain key structure only (see aas-validation, settled non-violations).
 - Since 3.1 no form is recommended for a semanticId. IDTA-01001 v3.1.2 change notes
@@ -142,6 +155,8 @@ submodels (the MTP files carry four each).
   report it as an error, and do not convert a ModelReference whose key is a
   ConceptDescription, one with several keys, or one that names another submodel of
   the environment.
+
+
 
 ## Regenerate (after the template catalogue or the PDFs change)
 
@@ -157,6 +172,39 @@ cd <skill> && python3 tools/build_registry.py \
   --pdfs <pdf-cache-dir>/published_pdfs.json \
   --pdf-dir <pdf-cache-dir>/pdf
 ```
+
+### Rebuild of 2026-11-09 (IDTA bug-fix re-versioning)
+IDTA re-versioned its bug-fix releases on 2026-10-29 (commits "bug fix update(s)"): e.g. AIMC folder `2/1` became
+`2/0/1`, and x.1.0 bug-fix folders became x.0.y patches. 13 versions left the catalogue (AIMC 2.1.0, Battery Passport
+Digital Nameplate / Handover / PCF 1.1.0, Digital Quality Documents 1.1.0, Energy Flexibility 1.1.0, Factory
+Automation Data 1.1.0, Plastic Waste 1.1.0, Plastic and Rubber Moulds 1.1.0, Product Change Notifications 1.1.0,
+Production Calendar 1.1.0, Simulation Models 1.2.0, Quality Control for Machining 1.1.0) and 72 arrived. The editor's
+catalogue fixture was refreshed (`REFRESH_CATALOGUE=1`, 214 rows, equal to the server cache synced 2026-11-08) and
+the registry rebuilt from it with every step (`fetch_pdfs.py`: 116 PDFs; `extract_tables.py`: 7584 rows). The 142
+versions present before and after are byte-identical except OPC UA Server Datasheet 1.0.0 (its JSON blob changed
+upstream). Status totals: agree 15208, json-only 3344, unverified 1265, divergent 324, none 275, pdf-only 138. Step 3
+(product overrides) RUN on 2026-11-09 (local audit, I-3): `templateCardinalityOverrides.ts` regenerated, 324
+entries exported = every divergent row (194 before). The editor's guard test excludes the Capability Description
+example capability's 12 overrides by name (pruned at add, pruneCapabilityTemplateScaffolding), as it does the AID
+examples; sweeps falsePositive / optionalContainer / requiredValueOwnership / templateRoundTripOracle green. The previous registry is kept in
+
+
+### Rebuild of 2026-11-26 (rows told apart by their table)
+AID `... > forms > security` was `unverified` with effective `1` in every 1.0.x/1.1.x version: the PDF has two rows
+with semanticId `td#hasSecurityConfiguration` and idShort `security`, "Table 4: Elements of SMC EndpointMetadata"
+(card. 1; 1.1 p.17) and the forms table (card. 0..1; 1.0 "Table 11: Elements of SMC forms", row on p.26; 1.1
+"Table 22: Elements of SMC forms", p.48; 1.2 p.51), and the match took both. `extract_tables.py` now stores each
+row's `table` (its caption, else the numbered section heading above it), and `build_registry.py` (`by_parent_table`)
+keeps, among rows that give different cardinalities, those whose `table` names the element's parent idShort. Same
+catalogue fixture (214) and the same 7584 rows (only `table` added; the 2026-11-09 rows kept as
+`idta-pdfs/pdf_card_rows.2026-11-09.json`). Totals: agree 15515 (+307), unverified 925 (-340), divergent 357 (+33),
+json-only/none/pdf-only unchanged. Effective changed for 25 elements, all to `0..1`: the 24 AID forms > security
+(1.0.0, 1.0.1: 3 each; 1.1.0, 1.1.1, 1.1.2: 6 each) and Energy Flexibility 1.0.0 `flexibleLoadMeasuresPackage >
+flexibleLoadMeasures > flexibleLoadMeasure > status` (JSON One; "Table 45 Elements of SMC flexibleLoadMeasure" p.49,
+0..1, against Tables 7/33 utilizationContext, 1). Eight new divergences relax nothing (Sizing of Power Drive Trains
+1.0.0-1.0.3 `SizingResult > OtherComponent > ManufacturerName/ManufacturerOrderCode`: JSON 0..1, "Table 29: Submodel
+Elements of OtherComponent" p.73, 1). EndpointMetadata > security stays `agree` 1. Step 3 run: 357 overrides.
+
 `pdf_card_rows.json` comes from `extract_tables.py`, which
 reads `published_pdfs.json` and `pdf/` from the working directory.
 
@@ -168,7 +216,9 @@ reads `published_pdfs.json` and `pdf/` from the working directory.
   rebuilds logical rows: where PyMuPDF returns one physical row per text line (IDTA
   02035-7 and others), the lines up to the next type marker or cardinality are joined
   per column, so an idShort wrapped over lines ("RenewableCo" + "ntent") or a
-  semanticId wrapped mid-word still matches. A wrapped idShort that lost one inner
+  semanticId wrapped mid-word still matches. When the matched rows give different
+  cardinalities, the rows whose table caption (or section heading) names the element's
+  parent idShort win (AID `security` of EndpointMetadata vs of forms). A wrapped idShort that lost one inner
   character to the next column ("SeparateColl" + "ction") matches only when no row
   of that semanticId has the exact idShort. Rows split across pages, merged cells or
   idShorts written differently in the PDF still fall to `unverified` or `json-only`.
@@ -180,8 +230,9 @@ reads `published_pdfs.json` and `pdf/` from the working directory.
   own specification instead of another template's convention.
 - **`unverified` (817) and `json-only` (2215) are not confirmed by a PDF.** They use
   the JSON value. Do not call them "checked against the PDF".
-- **`pdf-only` (113) is informative.** Do not add a requirement the JSON
-  does not carry.
+- **`pdf-only` (138 at the 2026-11-26 build) is exported to the editor** since
+  2026-11-27 (Miguel's decision, not IDTA's). Elsewhere, say that the requirement comes
+  from the PDF table only.
 - **Bug-fix releases without their own PDF** use the nearest ancestor folder's PDF;
   the card says so (`ancestor folder`).
 - **Presence is not checked here.** Cardinality says how many occurrences may exist;
@@ -203,3 +254,4 @@ reads `published_pdfs.json` and `pdf/` from the working directory.
 
 - `aas-validation`: whether a "required but empty" finding is backed by both sources.
 - Test oracles: expected findings per template, and what to fill to reach a valid document.
+

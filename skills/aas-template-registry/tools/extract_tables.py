@@ -12,6 +12,15 @@
 # type marker ("[SMC]", "[Prop]", ...); the following lines of the same table are appended column by column until
 # the next start. Matching (build_registry.py) removes whitespace, so "RenewableCo ntent" equals "RenewableContent".
 #
+# Table context: every row also carries `table`, the caption of the table it sits in ("Table 22: Elements of SMC
+# forms") or, where the PDF gives the table no caption, the numbered section heading above it ("2.12 Elements of SMC
+# “forms”": IDTA 02017 1.0 captions no table, 1.2 not the forms table). It is the last caption or numbered heading
+# line above the table on its page, or, for a table continued from an earlier page (or one with nothing above it), the
+# last such line of the earlier pages (None before the first one). Lines inside a table's area are ignored, and
+# table-of-contents dot leaders are cut off. build_registry.py uses it only to tell apart rows that share a semanticId
+# and an idShort but sit in the tables of different parents (AID: `security` of SMC EndpointMetadata, card. 1, versus
+# `security` of SMC forms, card. 0..1).
+#
 # Usage: run in the PDF cache folder (reads published_pdfs.json and pdf/), or pass the cache folder and an output
 # file: python3 extract_tables.py [<pdf-cache-dir> [<out.json>]]
 import fitz, json, os, re, sys
@@ -20,6 +29,17 @@ OUT = sys.argv[2] if len(sys.argv) > 2 else os.path.join(BASE, 'pdf_card_rows.js
 pubs = json.load(open(os.path.join(BASE, 'published_pdfs.json')))
 CARD = re.compile(r'^\[?\s*(0|1)\s*(\.\.|…|\.\.\.)\s*(1|\*|n|N)\s*\]?$|^\[?\s*1\s*\]?$')
 TYPE = re.compile(r'^\[[A-Za-z][^\]]*\]')
+CAPTION = re.compile(r'^Table\s+\d+\s*[:.]?\s+\S')
+HEADING = re.compile(r'^\d+(\.\d+)+\.?\s+[A-Za-z]')
+
+
+def caption_text(t):
+    t = re.sub(r'\s+', ' ', t).strip()
+    return re.sub(r'\s*\.{4,}.*$', '', t).strip()
+
+
+def inside(b, r):
+    return b[0] >= r[0] - 1 and b[1] >= r[1] - 1 and b[2] <= r[2] + 1 and b[3] <= r[3] + 1
 
 
 def norm(s):
@@ -65,16 +85,34 @@ out = {}
 for p in pubs:
     doc = fitz.open(os.path.join(BASE, 'pdf', p))
     rows = []
+    carried = None  # the last caption of the earlier pages
     for i, page in enumerate(doc):
         try:
             tables = page.find_tables().tables
         except Exception:
+            tables = None
+        boxes = [tuple(t.bbox) for t in tables or []]
+        caps = []
+        for b in page.get_text('blocks'):
+            if any(inside(b[:4], r) for r in boxes):
+                continue
+            for k, line in enumerate(b[4].split('\n')):
+                txt = caption_text(line)
+                if CAPTION.match(txt) or HEADING.match(txt):
+                    caps.append(((b[1], k), txt))
+        caps.sort()
+        if tables is None:
+            carried = caps[-1][1] if caps else carried
             continue
         for t in tables:
+            above = [c for (y, _k), c in caps if y < t.bbox[1]]
+            caption = above[-1] if above else carried
             physical = [[re.sub(r'\s+', ' ', str(c or '')).strip() for c in r] for r in t.extract()]
             for lr in logical_rows(physical):
                 cells = [' '.join(col) for col in lr['cols']]
-                rows.append({'page': i + 1, 'card': lr['card'], 'text': ' | '.join(cells)[:1200], 'flat': re.sub(r'\s+', '', ' '.join(cells))})
+                rows.append({'page': i + 1, 'card': lr['card'], 'text': ' | '.join(cells)[:1200], 'flat': re.sub(r'\s+', '', ' '.join(cells)), 'table': caption})
+        if caps:
+            carried = caps[-1][1]
     out[p] = rows
     print(p, len(rows), file=sys.stderr, flush=True)
 json.dump(out, open(OUT, 'w'))

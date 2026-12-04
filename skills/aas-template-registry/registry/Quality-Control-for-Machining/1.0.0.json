@@ -23,9 +23,8 @@
   ]
  },
  "counts": {
-  "agree": 172,
-  "json-only": 8,
-  "unverified": 3
+  "agree": 175,
+  "json-only": 8
  },
  "elements": [
   {
@@ -320,18 +319,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     19,
-     25,
-     39
-    ]
+     19
+    ],
+    "row": {
+     "page": 19,
+     "type": "[Prop]",
+     "idShort": "EngineeringUnit",
+     "semanticId": "https://admin-shell.io/idta/QualityControlForMachining/EngineeringUnit/1/0",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -1474,18 +1475,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     19,
-     25,
-     39
-    ]
+     25
+    ],
+    "row": {
+     "page": 25,
+     "type": "[Prop]",
+     "idShort": "EngineeringUnit",
+     "semanticId": "https://admin-shell.io/idta/QualityControlForMachining/EngineeringUnit/1/0",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -4211,18 +4214,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     19,
-     25,
      39
-    ]
+    ],
+    "row": {
+     "page": 39,
+     "type": "[Prop]",
+     "idShort": "EngineeringUnit",
+     "semanticId": "https://admin-shell.io/idta/QualityControlForMachining/EngineeringUnit/1/0",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {

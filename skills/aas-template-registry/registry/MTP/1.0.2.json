@@ -1,8 +1,8 @@
 {
  "template": "MTP",
  "version": "1.0.2",
- "submodelIdShort": "AssetIdentification",
- "submodelSemanticId": null,
+ "submodelIdShort": "ModuleTypePackage",
+ "submodelSemanticId": "https://admin-shell.io/vdi/2658/1/0/MTPSubmodel",
  "json": {
   "path": "published/MTP/1/0/2/IDTA_02001-1-0-2_Submodel_MTPv1.0-rc2-with-documentation1_en_forAASMetamodelV3.1.json",
   "gitBlob": "67b386c36696410f7d420879a40ffe1c9d3333d7"
@@ -23,22 +23,101 @@
   ]
  },
  "counts": {
-  "none": 1
+  "unverified": 3,
+  "divergent": 1
  },
  "elements": [
   {
-   "path": "Manufacturer",
-   "idShort": "Manufacturer",
-   "modelType": "Property",
-   "semanticId": "0173-1#02-AAO677#002",
-   "json": null,
-   "jsonQualifierKind": null,
+   "path": "MTPFile",
+   "idShort": "MTPFile",
+   "modelType": "File",
+   "semanticId": "https://admin-shell.io/vdi/2658/1/0/MTPSUCLib/ModuleTypePackage",
+   "json": "1",
+   "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "none"
+    "confidence": "low",
+    "cards": [
+     "0..1",
+     "1"
+    ],
+    "pages": [
+     9,
+     13
+    ]
    },
-   "status": "none",
-   "effective": null
+   "status": "unverified",
+   "effective": "1"
+  },
+  {
+   "path": "DocumentationReferences",
+   "idShort": "DocumentationReferences",
+   "modelType": "SubmodelElementCollection",
+   "semanticId": "https://admin-shell.io/vdi/2658/1/0/MTPReferences",
+   "json": "0..*",
+   "jsonQualifierKind": "TemplateQualifier",
+   "listChild": false,
+   "pdf": {
+    "confidence": "high",
+    "card": "0..1",
+    "pages": [
+     13
+    ],
+    "row": {
+     "page": 13,
+     "type": "[SMC]",
+     "idShort": "DocumentationReferences",
+     "semanticId": "https://admin-shell.io/vdi/2658/1/0/MTPReferences",
+     "card": "0..1"
+    }
+   },
+   "status": "divergent",
+   "effective": "0..*"
+  },
+  {
+   "path": "DocumentationReferences > M0013_Datasheet",
+   "idShort": "M0013_Datasheet",
+   "modelType": "RelationshipElement",
+   "semanticId": "https://admin-shell.io/vdi/2658/1/0/MTPReference",
+   "json": "1..*",
+   "jsonQualifierKind": "TemplateQualifier",
+   "listChild": false,
+   "pdf": {
+    "confidence": "low",
+    "cards": [
+     "0..*",
+     "0..1"
+    ],
+    "pages": [
+     9,
+     10,
+     13
+    ]
+   },
+   "status": "unverified",
+   "effective": "1..*"
+  },
+  {
+   "path": "BOMReferences",
+   "idShort": "BOMReferences",
+   "modelType": "SubmodelElementCollection",
+   "semanticId": "https://admin-shell.io/vdi/2658/1/0/MTPReferences",
+   "json": "0..*",
+   "jsonQualifierKind": "TemplateQualifier",
+   "listChild": false,
+   "pdf": {
+    "confidence": "low",
+    "cards": [
+     "0..*",
+     "0..1"
+    ],
+    "pages": [
+     9,
+     13
+    ]
+   },
+   "status": "unverified",
+   "effective": "0..*"
   }
  ]
 }

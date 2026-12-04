@@ -1,6 +1,6 @@
 ---
 name: aas-capability-description
-description: Asset Administration Shell capability modelling expertise — the IDTA-02020 "Capability Description" submodel template. Covers the CapabilitySet → CapabilityContainer tree, the Capability element (modelType Capability) with its CapabilityRoleQualifier (Required/Offered/NotAssigned, exactly one true), PropertySet/PropertyContainer with the CapabilityPropertyType enum (Property|Range|MultiLanguageProperty|SubmodelElementList), CapabilityRelations (CapabilityRealizedBy → the capability-to-Skill realization link, ConstraintSet with Property/TransitionConstraintContainer, ComposedOfSet → CapabilityComposedOf, GeneralizedBySet → CapabilityGeneralizedBy), ALL THREE Table-3 constraints (SM-CapabilityDescription-1/-2/-3), and the semanticId table. Use this skill whenever the user models what an asset CAN DO (drilling, tightening, transporting…), matches required vs offered capabilities (production feasibility checks), builds or reviews a CapabilityDescription submodel, mentions IDTA-02020, CapabilitySet, CapabilityContainer, capability matchmaking, skills/realization. ALWAYS read the bundled official IDTA-02020 PDF first (see the mandatory step below) — this skill is a map, the PDF is the law. NOTE: capabilities = IDTA-02020; IDTA-02007 is Software Nameplate, an unrelated template.
+description: Asset Administration Shell capability modelling expertise — the IDTA-02020 "Capability Description" submodel template. Covers the CapabilitySet → CapabilityContainer tree, the Capability element (modelType Capability) with its CapabilityRoleQualifier (Required/Offered/NotAssigned, exactly one true), PropertySet/PropertyContainer with the CapabilityPropertyType enum (Property|Range|MultiLanguageProperty|SubmodelElementList), CapabilityRelations (CapabilityRealizedBy → the capability-to-Skill realization link, ConstraintSet with Property/TransitionConstraintContainer, ComposedOfSet → CapabilityComposedOf, GeneralizedBySet → CapabilityGeneralizedBy), ALL THREE Table-3 constraints (SM-CapabilityDescription-1/-2/-3), and the semanticId table. Use this skill whenever the user models what an asset CAN DO (drilling, tightening, transporting…), matches required vs offered capabilities (production feasibility checks), builds or reviews a CapabilityDescription submodel, mentions IDTA-02020, CapabilitySet, CapabilityContainer, capability matchmaking, or skills/realization. ALWAYS read the bundled official IDTA-02020 PDF first (see the mandatory step below) — this skill is a map, the PDF is the law. NOTE: capabilities = IDTA-02020; IDTA-02007 is Software Nameplate, an unrelated template.
 ---
 
 # AAS Capability Description (IDTA-02020)
@@ -183,6 +183,8 @@ idShort, element type, valueType, value, min and max came out unchanged):
 5. Leave `supplementalSemanticId` alone and mint no new CD ids. Re-read after save and
    compare every value field with the source.
 
+
+
 ## Implementation notes (lessons from production editors)
 
 - Match a 02020 submodel on semanticId ONLY, never idShort, and read both the
@@ -201,6 +203,7 @@ idShort, element type, valueType, value, min and max came out unchanged):
 - An empty PropertySet or CapabilitySet should be emitted as authored and
   reported, never silently dropped.
 
+
 ## Sign-off checklist (only after reading the PDF)
 
 1. Read the bundled IDTA-02020 PDF — done?
@@ -216,6 +219,8 @@ idShort, element type, valueType, value, min and max came out unchanged):
 6. Realization: CapabilityRealizedBy first=Capability, second=the skill.
 7. Run [[aas-validation]] (AASd-* + XSD) AND check the 02020 semanticIds —
    generic validators pass a submodel that 02020 consumers cannot read.
+
+
 
 ### `SubmodelElement` is not `SubmodelElementList` (matters for SM-CapabilityDescription-1)
 

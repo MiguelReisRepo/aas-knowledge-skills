@@ -23,8 +23,7 @@
   ]
  },
  "counts": {
-  "agree": 11,
-  "unverified": 2
+  "agree": 13
  },
  "elements": [
   {
@@ -161,16 +160,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": true,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "1",
-     "1..*"
-    ],
+    "confidence": "high",
+    "card": "1..*",
     "pages": [
      13
-    ]
+    ],
+    "row": {
+     "page": 13,
+     "type": "[SMC]",
+     "idShort": "Source",
+     "semanticId": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Source",
+     "card": "1..*"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1..*"
   },
   {
@@ -282,17 +285,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": true,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "1",
-     "1..*"
-    ],
+    "confidence": "high",
+    "card": "1..*",
     "pages": [
-     14,
-     15
-    ]
+     14
+    ],
+    "row": {
+     "page": 14,
+     "type": "[SMC]",
+     "idShort": "Sink",
+     "semanticId": "https://admin-shell.io/idta/AssetInterfacesMappingConfiguration/2/0/MappingConfiguration/Sink",
+     "card": "1..*"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1..*"
   },
   {

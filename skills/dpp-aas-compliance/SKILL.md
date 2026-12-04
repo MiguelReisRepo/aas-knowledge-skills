@@ -94,13 +94,40 @@ retention period; that comes from the regulation (and enforcement is still a pla
 ### 2.3 Two normative layers — do not confuse them
 
 - **DPP *system* interoperability** comes from **JTC 24 EN 18xxx** + **IDTA 02099-1** (the metadata).
+  The registry side of the system — **Implementing Regulation (EU) 2026/1778**, the free SHACL shapes
+  and vocabularies the Commission publishes, and what it validates at registration — lives in
+  [[eu-dpp-registry]].
 - **Battery *field* requirements** come from **DIN DKE SPEC 99100:2025-02** (which itself derives
   from EU Battery Reg 2023/1542 Art. 77 + Annex XIII + ESPR). The 7 battery submodels implement
   **99100**, *not* the EN standards directly. (Note: 02099-1 §2.1 contains a typo "DIN DKE SPEC 91100";
   the correct number is **99100** per all 7 battery specs and the DBP guideline.)
-- To compliance-check **battery field completeness** you need **DIN DKE SPEC 99100** (paid, dinmedia.de).
-  Without it this skill verifies **structure** (idShorts/semanticIds/cardinalities/value-lists),
-  not the full mandatory-field set.
+- **CORRECTED 2026-12-03 — you do NOT need the paid SPEC for the mandatory-field set.** This skill
+  used to say that checking **battery field completeness** required **DIN DKE SPEC 99100** (paid,
+  dinmedia.de). That is too strong. Two free, primary routes exist:
+  1. **The Commission's own guidance.** "Guidance Document: Digital Batteries Passport – data points
+     by category", **Version 4, 19 November 2026**, DG GROW Unit G2, 18 pp, licensed **CC BY 4.0**, from
+     single-market-economy.ec.europa.eu → Digital Product Passport → Resources & documentation. It
+     lists **71 data points**, each with its **legal source in the Batteries Regulation**, its access
+     tier, and its applicability (mandatory / optional / only in certain cases / does not have to be
+     filled as of February 2027) **separately for EV, LMT and industrial** batteries — a per-category
+     breakdown the SPEC does not have. Units and code lists are inline (`[unit Ah]`, `[unit Ω]`,
+     `[3-code list]`). Caveat it states about itself: it "should not be considered as representative of
+     the European Commission's official position" and does not extend rights or obligations.
+  2. **The law itself.** Annex XIII's cross-references all resolve inside the free OJ text:
+     **Annex VI Part A** (the 10 label fields, including `usable extinguishing agent` and CRMs above
+     0,1 % w/w), **Annex VII** (state-of-health and expected-lifetime parameters), and Articles 7, 8,
+     10, 13, 14, 18, 52(3) and 74(1).
+  What DIN DKE SPEC 99100 still adds is the **mapping of those fields onto IDTA submodel elements**,
+  engineering detail, and any claim of conformance **to the SPEC**. Buy it for implementation
+  convenience, not to learn what the law requires.
+- **The five data points that now demand document integrity.** The same guidance's version-4 change
+  list reads: "Data points 43, 47-50: clarification that different documents are to be linked, and
+  **added a field on their integrity**." So data points 43 (EU declaration of conformity, public),
+  47 (spare-part sources), 48 (dismantling information), 49 (safety measures) and 50 (test reports
+  proving compliance) now read "[web link(s) to the document(s) and **corresponding integrities**]",
+  **Mandatory for EV, LMT and industrial**. A battery passport must therefore carry a digest beside
+  each linked document from February 2027. No IDTA template element is specified for it — flag the gap
+  rather than inventing one.
 
 ---
 

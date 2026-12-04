@@ -18,7 +18,7 @@
     "document": "Official AAS JSON schema",
     "revision": "3.0",
     "section": "definitions/File (allOf[1].required)",
-    "file": "vendor/schemas/3.0/aas.json",
+    "file": "skills/aas-audit/vendor/schemas/3.0/aas.json",
     "lines": "697-702",
     "quote": "\"const\": \"File\" } }, \"required\": [ \"contentType\" ]"
    },
@@ -40,7 +40,7 @@
     "document": "Official AAS XML schema",
     "revision": "3.1",
     "section": "xs:group name=\"file\", element contentType",
-    "file": "vendor/schemas/3.1/AAS.xsd",
+    "file": "skills/aas-audit/vendor/schemas/3.1/AAS.xsd",
     "lines": "412",
     "quote": "<xs:element name=\"contentType\" minOccurs=\"0\" maxOccurs=\"1\">"
    },
@@ -63,7 +63,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (as formalised in aas-core-meta)",
     "revision": "3.0",
     "section": "class Content_type (invariants)",
-    "file": "vendor/aas-core-meta/aas-core-meta-v3_0.py",
+    "file": "skills/aas-audit/vendor/aas-core-meta/aas-core-meta-v3_0.py",
     "lines": "1378-1381",
     "quote": "Content type shall have a maximum length of 100 characters."
    },
@@ -84,7 +84,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (as formalised in aas-core-meta)",
     "revision": "3.1",
     "section": "class Content_type (invariants)",
-    "file": "vendor/aas-core-meta/aas-core-meta-v3_1.py",
+    "file": "skills/aas-audit/vendor/aas-core-meta/aas-core-meta-v3_1.py",
     "lines": "1366-1369",
     "quote": "Content type shall have a maximum length of 128 characters."
    },
@@ -109,7 +109,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (as formalised in aas-core-meta)",
     "revision": "3.1",
     "section": "class Content_type (invariant matches_MIME_type)",
-    "file": "vendor/aas-core-meta/aas-core-meta-v3_1.py",
+    "file": "skills/aas-audit/vendor/aas-core-meta/aas-core-meta-v3_1.py",
     "lines": "1362-1365",
     "quote": "The value must represent a valid content MIME type according to RFC 2046."
    },
@@ -131,7 +131,7 @@
     "document": "IDTA-01001 Part 1 Metamodel",
     "revision": "3.0",
     "section": "5.3.7.9 File Attributes (note before Class: File)",
-    "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+    "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
     "page": 72,
     "quote": "A relative path, relative to the package root, should be used if the file is part of a serialized package of the Asset Administration Shell."
    },
@@ -152,7 +152,7 @@
     "document": "Official AAS XML schema",
     "revision": "3.1",
     "section": "xs:group name=\"file\", element value",
-    "file": "vendor/schemas/3.1/AAS.xsd",
+    "file": "skills/aas-audit/vendor/schemas/3.1/AAS.xsd",
     "lines": "403",
     "quote": "<xs:element name=\"value\" minOccurs=\"0\" maxOccurs=\"1\">"
    },
@@ -178,7 +178,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (as formalised in aas-core-meta)",
     "revision": "3.1",
     "section": "class Path_type (invariant matches_RFC_2396)",
-    "file": "vendor/aas-core-meta/aas-core-meta-v3_1.py",
+    "file": "skills/aas-audit/vendor/aas-core-meta/aas-core-meta-v3_1.py",
     "lines": "1389-1392",
     "quote": "String with max 2048 and min 1 characters conformant to a URI as per RFC 2396."
    },
@@ -200,7 +200,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (as formalised in aas-core-meta)",
     "revision": "3.1",
     "section": "class Blob, attribute value (note)",
-    "file": "vendor/aas-core-meta/aas-core-meta-v3_1.py",
+    "file": "skills/aas-audit/vendor/aas-core-meta/aas-core-meta-v3_1.py",
     "lines": "3218-3221",
     "quote": "In contrast to the file property the file content is stored directly as value"
    },
@@ -221,7 +221,7 @@
     "document": "IDTA-01001 Part 1 Metamodel",
     "revision": "3.0",
     "section": "7.2.2 Encoding",
-    "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+    "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
     "page": 112,
     "quote": "Blobs require the following encoding: base64 string."
    },
@@ -242,7 +242,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (Annex: Metamodel Changes V3.0RC01 vs. V2.0.1)",
     "revision": "3.0",
     "section": "Metamodel Changes V3.0RC01 w/o Security Part, major changes",
-    "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+    "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
     "page": 199,
     "quote": "no splitting of an Asset Administration Shell allowed any longer (i.e. relationship type aas-spec-split removed)"
    },
@@ -266,7 +266,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (Preamble)",
     "revision": "3.0",
     "section": "Preamble / document split",
-    "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+    "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
     "page": 12,
     "quote": "Part 5 covers the AASX package exchange format"
    },
@@ -287,7 +287,7 @@
     "document": "Official AAS JSON schema",
     "revision": "3.1",
     "section": "definitions/Resource (required)",
-    "file": "vendor/schemas/3.1/aas.json",
+    "file": "skills/aas-audit/vendor/schemas/3.1/aas.json",
     "lines": "1305-1308",
     "quote": "\"required\": [ \"path\" ]"
    },

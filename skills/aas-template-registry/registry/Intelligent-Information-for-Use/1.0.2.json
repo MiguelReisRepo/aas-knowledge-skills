@@ -23,8 +23,8 @@
   ]
  },
  "counts": {
-  "unverified": 26,
-  "agree": 145,
+  "unverified": 23,
+  "agree": 148,
   "json-only": 3,
   "divergent": 1
  },
@@ -2458,32 +2458,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     16,
-     19,
-     21,
-     23,
-     24,
-     25,
-     26,
-     27,
-     28,
-     29,
-     30,
-     32,
-     33,
-     34,
-     35,
-     37,
-     38
-    ]
+     25
+    ],
+    "row": {
+     "page": 25,
+     "type": "[Property]",
+     "idShort": "ResourceIRI",
+     "semanticId": "http://iirds.tekom.de/iirds#ResourceIRI",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -3059,18 +3047,14 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..*",
-     "0..1"
-    ],
+    "confidence": "medium",
+    "card": "0..*",
     "pages": [
      27,
-     28,
-     30
+     28
     ]
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..*"
   },
   {
@@ -3082,32 +3066,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     16,
-     19,
-     21,
-     23,
-     24,
-     25,
-     26,
-     27,
-     28,
-     29,
-     30,
-     32,
-     33,
-     34,
-     35,
-     37,
-     38
-    ]
+     29
+    ],
+    "row": {
+     "page": 29,
+     "type": "[Property]",
+     "idShort": "ResourceIRI",
+     "semanticId": "http://iirds.tekom.de/iirds#ResourceIRI",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {

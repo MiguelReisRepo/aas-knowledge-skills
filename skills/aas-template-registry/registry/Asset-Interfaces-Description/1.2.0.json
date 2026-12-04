@@ -23,8 +23,8 @@
   ]
  },
  "counts": {
-  "unverified": 102,
-  "agree": 828,
+  "unverified": 67,
+  "agree": 863,
   "json-only": 92,
   "none": 18
  },
@@ -231,17 +231,20 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     19,
-     51
-    ]
+     19
+    ],
+    "row": {
+     "page": 19,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -1526,13 +1529,9 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      23,
      26,
      28,
@@ -1545,9 +1544,16 @@
      44,
      46,
      48
-    ]
+    ],
+    "row": {
+     "page": 23,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -2241,13 +2247,9 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      23,
      26,
      28,
@@ -2260,9 +2262,16 @@
      44,
      46,
      48
-    ]
+    ],
+    "row": {
+     "page": 23,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -3013,17 +3022,20 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     19,
      51
-    ]
+    ],
+    "row": {
+     "page": 51,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -3465,17 +3477,20 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     19,
-     51
-    ]
+     19
+    ],
+    "row": {
+     "page": 19,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -4812,13 +4827,9 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      23,
      26,
      28,
@@ -4831,9 +4842,16 @@
      44,
      46,
      48
-    ]
+    ],
+    "row": {
+     "page": 23,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -5527,13 +5545,9 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      23,
      26,
      28,
@@ -5546,9 +5560,16 @@
      44,
      46,
      48
-    ]
+    ],
+    "row": {
+     "page": 23,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -6299,17 +6320,20 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     19,
      51
-    ]
+    ],
+    "row": {
+     "page": 51,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -6833,17 +6857,20 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     19,
-     51
-    ]
+     19
+    ],
+    "row": {
+     "page": 19,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -8128,13 +8155,9 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      23,
      26,
      28,
@@ -8147,9 +8170,16 @@
      44,
      46,
      48
-    ]
+    ],
+    "row": {
+     "page": 23,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -8843,13 +8873,9 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      23,
      26,
      28,
@@ -8862,9 +8888,16 @@
      44,
      46,
      48
-    ]
+    ],
+    "row": {
+     "page": 23,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -9615,17 +9648,20 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     19,
      51
-    ]
+    ],
+    "row": {
+     "page": 51,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -10022,17 +10058,20 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     19,
-     51
-    ]
+     19
+    ],
+    "row": {
+     "page": 19,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -11545,13 +11584,9 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      23,
      26,
      28,
@@ -11564,9 +11599,16 @@
      44,
      46,
      48
-    ]
+    ],
+    "row": {
+     "page": 23,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -12260,13 +12302,9 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      23,
      26,
      28,
@@ -12279,9 +12317,16 @@
      44,
      46,
      48
-    ]
+    ],
+    "row": {
+     "page": 23,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -13032,17 +13077,20 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     19,
      51
-    ]
+    ],
+    "row": {
+     "page": 51,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -13389,17 +13437,20 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     19,
-     51
-    ]
+     19
+    ],
+    "row": {
+     "page": 19,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -14684,13 +14735,9 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      23,
      26,
      28,
@@ -14703,9 +14750,16 @@
      44,
      46,
      48
-    ]
+    ],
+    "row": {
+     "page": 23,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -15399,13 +15453,9 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      23,
      26,
      28,
@@ -15418,9 +15468,16 @@
      44,
      46,
      48
-    ]
+    ],
+    "row": {
+     "page": 23,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -16194,13 +16251,9 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      23,
      26,
      28,
@@ -16213,9 +16266,16 @@
      44,
      46,
      48
-    ]
+    ],
+    "row": {
+     "page": 23,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -16959,17 +17019,20 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     19,
      51
-    ]
+    ],
+    "row": {
+     "page": 51,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -17912,17 +17975,20 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     19,
-     51
-    ]
+     19
+    ],
+    "row": {
+     "page": 19,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -19207,13 +19273,9 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      23,
      26,
      28,
@@ -19226,9 +19288,16 @@
      44,
      46,
      48
-    ]
+    ],
+    "row": {
+     "page": 23,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -19922,13 +19991,9 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      23,
      26,
      28,
@@ -19941,9 +20006,16 @@
      44,
      46,
      48
-    ]
+    ],
+    "row": {
+     "page": 23,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -20694,17 +20766,20 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     19,
      51
-    ]
+    ],
+    "row": {
+     "page": 51,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -21619,17 +21694,20 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     19,
-     51
-    ]
+     19
+    ],
+    "row": {
+     "page": 19,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -22914,13 +22992,9 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      23,
      26,
      28,
@@ -22933,9 +23007,16 @@
      44,
      46,
      48
-    ]
+    ],
+    "row": {
+     "page": 23,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -23629,13 +23710,9 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      23,
      26,
      28,
@@ -23648,9 +23725,16 @@
      44,
      46,
      48
-    ]
+    ],
+    "row": {
+     "page": 23,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -24401,17 +24485,20 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     19,
      51
-    ]
+    ],
+    "row": {
+     "page": 51,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -24733,17 +24820,20 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     19,
-     51
-    ]
+     19
+    ],
+    "row": {
+     "page": 19,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -26028,13 +26118,9 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      23,
      26,
      28,
@@ -26047,9 +26133,16 @@
      44,
      46,
      48
-    ]
+    ],
+    "row": {
+     "page": 23,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -26743,13 +26836,9 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     17,
      23,
      26,
      28,
@@ -26762,9 +26851,16 @@
      44,
      46,
      48
-    ]
+    ],
+    "row": {
+     "page": 23,
+     "type": "[Property]",
+     "idShort": "title",
+     "semanticId": "https://www.w3.org/2019/wot/td#title",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -27515,17 +27611,20 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     19,
      51
-    ]
+    ],
+    "row": {
+     "page": 51,
+     "type": "[SML]",
+     "idShort": "security",
+     "semanticId": "https://www.w3.org/2019/wot/td#hasSecurityConfiguration",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -27559,17 +27658,20 @@
    "jsonQualifierKind": null,
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     70,
-     71
-    ]
+     70
+    ],
+    "row": {
+     "page": 70,
+     "type": "[Prop]",
+     "idShort": "canv_offset",
+     "semanticId": "https://admin-shell.io/idta/AssetInterfacesDescription/1/2/CAN/offset",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -27581,17 +27683,20 @@
    "jsonQualifierKind": null,
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     70,
-     71
-    ]
+     70
+    ],
+    "row": {
+     "page": 70,
+     "type": "[Prop]",
+     "idShort": "canv_length",
+     "semanticId": "https://admin-shell.io/idta/AssetInterfacesDescription/1/2/CAN/length",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {

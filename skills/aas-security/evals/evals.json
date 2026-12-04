@@ -1,7 +1,7 @@
 {
  "skill": "aas-security",
- "skill_version": "1.1.0",
- "description": "Probes what is verifiable on disk about AAS security: where security lives in the spec series, the V3.0 removal of security from the AAS metamodel and of PDP/PEP/PIP and certificates from the information model, the AASd- to AASs- renaming and security constraints (Part 1 v3.0 annex tables), and the Batteries Regulation Art. 77(2) access categories. IDTA-01004 Part 4 itself (Access Rule Model) is NOT on disk and is not probed.",
+ "skill_version": "1.2.0",
+ "description": "Probes what is verifiable on disk about AAS security: where security lives in the spec series, the V3.0 removal of security from the AAS metamodel and of PDP/PEP/PIP and certificates from the information model, the AASd- to AASs- renaming and security constraints (Part 1 v3.0 annex tables), and the Batteries Regulation Art. 77(2) access categories. Items 016-051 probe IDTA-01004 Part 4 v3.1 itself (paged text on disk): its self-contradictory metamodel baseline, the security objectives, the FR1/FR3 non-disclosure split, the Access Rule Model (default deny, no DENY, fail-closed formulas, ROUTE, FILTER recursion, VIEW, upsert rights, ANONYMOUS), the audit event vocabulary, signing, Secure Asset Binding, the placeholder DPP annex, IEC 63278-3 and the IEC 62443 mapping annex.",
  "items": [
   {
    "id": "aas-security-001",
@@ -18,7 +18,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (Preamble)",
     "revision": "3.0",
     "section": "Preamble / document split",
-    "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+    "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
     "page": 12,
     "quote": "Part 4 covers the security metamodel"
    },
@@ -38,7 +38,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (Annex H: Metamodel Changes V3.0 vs. V2.0.1)",
     "revision": "3.0",
     "section": "Annex H, Changes V3.0 vs. V2.0.1, major changes",
-    "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+    "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
     "page": 152,
     "quote": "REMOVED: Security attribute removed from Asset Administration Shell, Access Control remains part of the specification"
    },
@@ -59,7 +59,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (Annex: Metamodel Changes V3.0RC02 vs. V2.0.1 - Security Part)",
     "revision": "3.0",
     "section": "Metamodel Changes V3.0RC02 vs. V2.0.1 - Security Part, changes",
-    "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+    "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
     "page": 181,
     "quote": "policy decision point, policy enforcement point, and policy information points are not part of information model but of server infrastructure hosting the Asset Administration Shells"
    },
@@ -80,7 +80,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (Annex: Metamodel Changes V3.0RC02 vs. V2.0.1 - Security Part)",
     "revision": "3.0",
     "section": "Metamodel Changes V3.0RC02 vs. V2.0.1 - Security Part, changes",
-    "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+    "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
     "page": 181,
     "quote": "Removed: Certificate Handling not part of information model but of server infrastructure hosting the Asset Administration Shells"
    },
@@ -101,7 +101,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (Annex: Metamodel Changes V3.0RC01 - Security Part)",
     "revision": "3.0",
     "section": "Metamodel Changes V3.0RC01 - Security Part, major changes; Table 40",
-    "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+    "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
     "page": 204,
     "quote": "Constraints for security part renamed from pattern AASd- to AASs-."
    },
@@ -121,7 +121,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (Annex: Table 27 New, Changed or Removed Constraints Security)",
     "revision": "3.0",
     "section": "Table 27, AASs-010",
-    "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+    "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
     "page": 182,
     "quote": "Constraint AASs-010: the property referenced in Permission/permission shall have the category \"CONSTANT\"."
    },
@@ -141,7 +141,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (Annex: Table 27 New, Changed or Removed Constraints Security)",
     "revision": "3.0",
     "section": "Table 27, AASs-009",
-    "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+    "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
     "page": 182,
     "quote": "AASs-009 Removed Removed since class PolicyAdministrationPoint was removed"
    },
@@ -162,7 +162,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (Annex: Table 25 Changes w.r.t. Security)",
     "revision": "3.0",
     "section": "Table 25, AccessPermissionRule",
-    "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+    "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
     "page": 181,
     "quote": "AccessPermissionRule No longer inherits from Referable No longer inherits from Qualifiable"
    },
@@ -182,7 +182,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (Annex: Table 25 Changes w.r.t. Security)",
     "revision": "3.0",
     "section": "Table 25, Formula",
-    "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+    "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
     "page": 181,
     "quote": "Formula Now abstract class, only used in security part (no longer used in Qualifiables)"
    },
@@ -202,7 +202,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (Annex: Table 46 Changes Metamodel w.r.t. V1.0 Security)",
     "revision": "3.0",
     "section": "Table 46, PermissionKind",
-    "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+    "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
     "page": 209,
     "quote": "Now PermissionKind/NotApplicable starts with capital letter for enumeration values"
    },
@@ -322,6 +322,819 @@
    "tags": [
     "signing",
     "spec-vs-practice"
+   ]
+  },
+  {
+   "id": "aas-security-016",
+   "question": "Which metamodel versions does IDTA-01004 Part 4 v3.1 declare as its baseline for Part 1 and Part 2?",
+   "expected_answer": "The document contradicts itself: the front-matter 'Metamodel Versions' table gives Part 1 and Part 2 as 3.2, while the Preamble gives 3.1. The Bibliography sides with 3.2. Say which page the figure came from; prefer the Bibliography. The front matter also requires that bugfix releases be used.",
+   "must_include": [
+    "3.2",
+    "3.1"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Front matter, Metamodel Versions",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 2,
+    "quote": "If there are bugfixes of the parts, these SHALL be used."
+   },
+   "tags": [
+    "metamodel-baseline",
+    "self-contradiction"
+   ]
+  },
+  {
+   "id": "aas-security-017",
+   "question": "Does Part 4 v3.1 rank its three security objectives in priority order?",
+   "expected_answer": "No. The AAS responsible should consider the three objectives without predefining their priority, using a risk-based approach.",
+   "must_include": [
+    [
+     "risk-based",
+     "risk based"
+    ]
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Security objectives",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 33,
+    "quote": "The AAS responsible SHOULD consider the three objectives without predefining their priority and use a risk-based approach"
+   },
+   "tags": [
+    "objectives"
+   ]
+  },
+  {
+   "id": "aas-security-018",
+   "question": "Is hiding data stored in an AAS from an interface response a security violation under Part 4 v3.1?",
+   "expected_answer": "Yes. Under the Availability objective it SHALL NOT be possible to maliciously hide data stored in an AAS.",
+   "must_include": [
+    "SHALL NOT"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Security objectives, Availability",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 34,
+    "quote": "It SHALL NOT be possible to maliciously hide data stored in an AAS."
+   },
+   "tags": [
+    "availability",
+    "normative-shall"
+   ]
+  },
+  {
+   "id": "aas-security-019",
+   "question": "Does any AAS specification require that lost updates and malicious rollbacks be detectable?",
+   "expected_answer": "Yes. Part 4 v3.1 Availability states it SHALL be possible to determine whether data is sufficiently recent (lost updates) or has been intentionally removed (malicious rollbacks). It does not specify a mechanism - no chain, digest or checkpoint format is given.",
+   "must_include": [
+    [
+     "lost updates",
+     "lost update"
+    ],
+    "rollback"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Security objectives, Availability",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 34,
+    "quote": "It SHALL be possible to determine whether data is sufficiently recent (lost updates) or data has been intentionally removed (malicious rollbacks)."
+   },
+   "tags": [
+    "availability",
+    "normative-shall",
+    "versioning"
+   ]
+  },
+  {
+   "id": "aas-security-020",
+   "question": "What mechanism does Part 4 v3.1 point at for detecting lost updates, and with what normative weight?",
+   "expected_answer": "Versioning, as described in IDTA 01001 - but the statement is a Note, not normative body text, and it says versioning information 'can be used', not shall.",
+   "must_include": [
+    [
+     "Note",
+     "note"
+    ],
+    "01001"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Requirements regarding Resource Availability (FR7)",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 42,
+    "quote": "Note: Versioning of AAS information is described in IDTA 01001 [1]. Versioning information can be used by the"
+   },
+   "tags": [
+    "versioning",
+    "note-not-normative"
+   ]
+  },
+  {
+   "id": "aas-security-021",
+   "question": "Does Part 4 v3.1 treat moving SubmodelElements between collections as a security concern?",
+   "expected_answer": "Yes. Under Integrity it names protection against manipulation of the AAS structure, because moving Properties or SubmodelElements between SubmodelElementCollections can cause incorrect interpretation of the data.",
+   "must_include": [
+    "structure"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Security objectives, Integrity",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 33,
+    "quote": "Protection against the manipulation of the AAS structure."
+   },
+   "tags": [
+    "integrity"
+   ]
+  },
+  {
+   "id": "aas-security-022",
+   "question": "May an AAS interface tell the caller why a request was rejected?",
+   "expected_answer": "No. FR1 Authenticator feedback: the AAS interface SHALL NOT disclose information allowing conclusions about the content or structure of the AAS, nor conclusions on why a specific request was rejected. This is the normative basis for returning an indistinguishable 404 rather than a 403.",
+   "must_include": [
+    "SHALL NOT"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Requirements regarding Identification and Authentication Control (FR1), Authenticator feedback",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 37,
+    "quote": "nor conclusions on why a specific request was rejected"
+   },
+   "tags": [
+    "no-existence-oracle",
+    "normative-shall-not",
+    "FR1"
+   ]
+  },
+  {
+   "id": "aas-security-023",
+   "question": "Under what condition may an AAS interface expose troubleshooting or debugging detail?",
+   "expected_answer": "Only after additional authorization for that function.",
+   "must_include": [
+    "authorization"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Requirements regarding Identification and Authentication Control (FR1), Authenticator feedback",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 37,
+    "quote": "Additional information to support trouble shooting or debugging MAY only be made available after additional authorization for this function."
+   },
+   "tags": [
+    "no-existence-oracle",
+    "FR1"
+   ]
+  },
+  {
+   "id": "aas-security-024",
+   "question": "Does Part 4 v3.1 name error codes as an attack surface?",
+   "expected_answer": "Yes. FR3 Error handling describes brute-force trial-and-error requests using returned error codes as an oracle for business-relevant information, with the examples of whether a specific asset exists, the amount of assets, and the existence of a specific Submodel.",
+   "must_include": [
+    "oracle"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Requirements regarding System Integrity (FR3), Error handling",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 39,
+    "quote": "A potential attack is sending brute-force trial-and-error requests and using the error codes returned"
+   },
+   "tags": [
+    "no-existence-oracle",
+    "FR3"
+   ]
+  },
+  {
+   "id": "aas-security-025",
+   "question": "What is the normative strength of the error-handling non-disclosure rule, as opposed to the authenticator-feedback one?",
+   "expected_answer": "FR3 Error handling is SHOULD NOT; FR1 Authenticator feedback is SHALL NOT. Cite the right one - they are not interchangeable.",
+   "must_include": [
+    "SHOULD NOT"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Requirements regarding System Integrity (FR3), Error handling",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 40,
+    "quote": "AAS interface SHOULD NOT disclose any information that would allow conclusions to be drawn about the content or structure of the AAS."
+   },
+   "tags": [
+    "no-existence-oracle",
+    "FR3",
+    "normative-should-not"
+   ]
+  },
+  {
+   "id": "aas-security-026",
+   "question": "What happens when no access rule matches a request?",
+   "expected_answer": "Access is denied. Access shall only be granted if at least one access rule allows the requested action, and if there is no access rule the default behaviour shall be to deny access.",
+   "must_include": [
+    "deny"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Access Rule Model, default behaviour",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 44,
+    "quote": "If there is no access rule, the default behavior shall be to deny access."
+   },
+   "tags": [
+    "access-rule-model",
+    "default-deny"
+   ]
+  },
+  {
+   "id": "aas-security-027",
+   "question": "Does the IDTA access rule model have an explicit DENY rule?",
+   "expected_answer": "No. <Access> has exactly two values, ALLOW and DISABLED, and DISABLED is not DENY - a DISABLED access control list is simply not evaluated and is ignored, intended for test purposes. The model is allow-list only with default deny, so there are no deny-overrides. A product implementing DENY rules has gone beyond the standard.",
+   "must_include": [
+    [
+     "DISABLED",
+     "disabled"
+    ]
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Access Rule Model, Access",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 59,
+    "quote": "This access control list shall not be evaluated and is ignored. This can be used for test purposes."
+   },
+   "tags": [
+    "access-rule-model",
+    "no-deny"
+   ]
+  },
+  {
+   "id": "aas-security-028",
+   "question": "What is the specified result when an access-rule formula references an undefined attribute or throws?",
+   "expected_answer": "False. A formula referring to undefined attributes shall result in false, and any error during evaluation shall be treated as if the formula resulted in false. Combined with default-deny, false means no ALLOW fires and access is denied - so an evaluator must fail closed.",
+   "must_include": [
+    "false"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Access Rule Model, formulas",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 66,
+    "quote": "A formula referring to undefined attributes shall result in false. Any type of error during the evaluation of a formula shall be treated as if the formula resulted in false."
+   },
+   "tags": [
+    "access-rule-model",
+    "fail-closed"
+   ]
+  },
+  {
+   "id": "aas-security-029",
+   "question": "What happens to a whole access-rule expression if a conversion inside it is invalid?",
+   "expected_answer": "The complete expression is treated as invalid, an error message shall be generated, and the result becomes FALSE so that access is not allowed and/or the filter is empty.",
+   "must_include": [
+    "FALSE"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Access rule grammar, expressions",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 122,
+    "quote": "the result of the complete expression becomes FALSE, so that the access is not allowed and/or the filter is empty."
+   },
+   "tags": [
+    "access-rule-model",
+    "fail-closed"
+   ]
+  },
+  {
+   "id": "aas-security-030",
+   "question": "Which parts of a URL take part in ROUTE matching in Part 4 v3.1?",
+   "expected_answer": "Only the URL path part. The scheme, authority, query part and fragment identifier are not part of ROUTE matching. A route starting with / and not ending with * matches one concrete path, the literal * matches all routes, and a trailing * matches all routes with that prefix.",
+   "must_include": [
+    "path"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Access Rule Model, ROUTE",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 64,
+    "quote": "The scheme, authority, query part and fragment identifier are not part of ROUTE matching."
+   },
+   "tags": [
+    "access-rule-model",
+    "route"
+   ]
+  },
+  {
+   "id": "aas-security-031",
+   "question": "Is the RIGHTS-to-HTTP-method table in Part 4 the normative mapping?",
+   "expected_answer": "No. The normative per-operation RIGHT and ROUTE mapping for the AAS HTTP/REST API is defined in IDTA-01002 in its 'Operation to RIGHT Mapping' annex, and implementations MUST follow that mapping. Part 4's table is indicative.",
+   "must_include": [
+    "01002"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Access Rule Model, RIGHTS",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 59,
+    "quote": "Implementations of this specification MUST follow that mapping"
+   },
+   "tags": [
+    "access-rule-model",
+    "rights",
+    "part2"
+   ]
+  },
+  {
+   "id": "aas-security-032",
+   "question": "Which right does PUT /api/v3/submodels/{submodelIdentifier} require?",
+   "expected_answer": "It depends on current state: CREATE if the addressed submodel does not yet exist, UPDATE if it already exists. A static verb-to-right table is wrong for upsert endpoints.",
+   "must_include": [
+    "CREATE",
+    "UPDATE"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Access Rule Model, RIGHTS and operations",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 60,
+    "quote": "requires CREATE if the addressed submodel does not yet exist and UPDATE if it already exists."
+   },
+   "tags": [
+    "access-rule-model",
+    "rights",
+    "upsert"
+   ]
+  },
+  {
+   "id": "aas-security-033",
+   "question": "What does the VIEW right permit?",
+   "expected_answer": "Only seeing that an AAS object exists, as ID or idShort. It does not include access to the value or any other attributes - seeing that a Submodel is present does not imply access to information stored within it.",
+   "must_include": [
+    [
+     "existence",
+     "exists",
+     "present"
+    ]
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Access Rule Model, RIGHTS, VIEW",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 60,
+    "quote": "It is allowed to see, that a specific Submodel is present, but this does not imply, that access to any information stored within the Submodel is granted."
+   },
+   "tags": [
+    "access-rule-model",
+    "rights",
+    "view"
+   ]
+  },
+  {
+   "id": "aas-security-034",
+   "question": "How does visibility apply across a SubmodelElement hierarchy when a filter is used?",
+   "expected_answer": "Recursively. A SubmodelElement shall be returned only if it and all its parent elements are visible, so hiding a parent must hide the whole subtree; returning a child whose parent is hidden is non-conformant.",
+   "must_include": [
+    [
+     "recursiv",
+     "parent"
+    ]
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Access Rule Model, FILTER and FILTERLIST",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 58,
+    "quote": "a SubmodelElement SHALL be returned only if it and all its parent elements are visible."
+   },
+   "tags": [
+    "access-rule-model",
+    "filter",
+    "recursive-visibility"
+   ]
+  },
+  {
+   "id": "aas-security-035",
+   "question": "Can access rules be written for requests that carry no access token?",
+   "expected_answer": "Yes. GLOBAL(ANONYMOUS) denotes that the request does not contain an access token, and anonymous access rules are explicitly supported.",
+   "must_include": [
+    [
+     "ANONYMOUS",
+     "anonymous"
+    ]
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Access Rule Model, GLOBAL attributes",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 62,
+    "quote": "the request does not contain an access token"
+   },
+   "tags": [
+    "access-rule-model",
+    "anonymous"
+   ]
+  },
+  {
+   "id": "aas-security-036",
+   "question": "Why does Part 4 v3.1 say anonymous access matters, and which QR standard does it name?",
+   "expected_answer": "For the Digital Product Passport: so the QR code can be scanned with a normal mobile phone camera. The standard it names is IEC 61406, not GS1 Digital Link.",
+   "must_include": [
+    "61406"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Access tokens and anonymous access",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 46,
+    "quote": "This is especially important for the Digital Product Passport to be able to scan the QRCODE according to IEC 61406 with a normal mobile phone camera."
+   },
+   "tags": [
+    "dpp",
+    "anonymous",
+    "iec-61406"
+   ]
+  },
+  {
+   "id": "aas-security-037",
+   "question": "What signature requirement applies to access tokens used for writes or for non-public data?",
+   "expected_answer": "They shall use a state-of-the-art, cryptographically strong asymmetric signature scheme to authenticate the access token. The specific algorithm is delegated, with ENISA or NIST SP 800-78-5 named as references.",
+   "must_include": [
+    [
+     "asymmetric"
+    ]
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Access tokens, Use of Cryptography",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 46,
+    "quote": "shall use a state-of-the-art, cryptographically strong asymmetric signature scheme to"
+   },
+   "tags": [
+    "access-token",
+    "crypto"
+   ]
+  },
+  {
+   "id": "aas-security-038",
+   "question": "Does Part 4 v3.1 require audit events?",
+   "expected_answer": "Yes. The AAS interface SHALL create audit events, and the document specifies the event vocabulary.",
+   "must_include": [
+    "SHALL"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Requirements regarding Timely Response to Events (FR6)",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 37,
+    "quote": "The AAS interface SHALL create audit events."
+   },
+   "tags": [
+    "audit",
+    "normative-shall"
+   ]
+  },
+  {
+   "id": "aas-security-039",
+   "question": "What is the specified event name for an unauthorized access attempt, and what must it carry?",
+   "expected_answer": "S1 SecurityUnauthorizedAccessEvent. It shall contain information on the origin of the unauthorized access, for example network source and subject name, and on the target AAS object.",
+   "must_include": [
+    "SecurityUnauthorizedAccessEvent"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Table 1. Security Events",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 38,
+    "quote": "S1 SecurityUnauthorizedAccessEvent"
+   },
+   "tags": [
+    "audit",
+    "event-names"
+   ]
+  },
+  {
+   "id": "aas-security-040",
+   "question": "Which specified event covers a change to access control rules?",
+   "expected_answer": "S4 SecurityAccessRuleConfigChange.",
+   "must_include": [
+    "SecurityAccessRuleConfigChange"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Table 1. Security Events",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 38,
+    "quote": "S4 SecurityAccessRuleConfigChange Modification of access control rules."
+   },
+   "tags": [
+    "audit",
+    "event-names"
+   ]
+  },
+  {
+   "id": "aas-security-041",
+   "question": "What are the specified accountability event names for content changes?",
+   "expected_answer": "AASInformationCreate, AASInformationUpdate and AASInformationDelete (A1-A3), each of which shall state which AAS object is affected and whether the operation completed successfully. A change log over AAS content should use these names rather than inventing its own.",
+   "must_include": [
+    "AASInformationCreate"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Table 2. Accountability Events",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 38,
+    "quote": "AASInformationCreate"
+   },
+   "tags": [
+    "audit",
+    "event-names"
+   ]
+  },
+  {
+   "id": "aas-security-042",
+   "question": "What timestamp precision must an auditable event carry?",
+   "expected_answer": "At least to seconds.",
+   "must_include": [
+    "second"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Requirements regarding Timely Response to Events (FR6)",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 38,
+    "quote": "Each auditable event SHALL contain a time stamp of the event with precision at least to seconds"
+   },
+   "tags": [
+    "audit"
+   ]
+  },
+  {
+   "id": "aas-security-043",
+   "question": "In what format must auditable events be provided, and is exposing the audit log mandatory?",
+   "expected_answer": "They shall be provided in a machine processable format. Exposing the log via the AAS interface, for instance as a dedicated Submodel, is only a possibility, not a requirement.",
+   "must_include": [
+    [
+     "machine processable",
+     "machine-processable"
+    ]
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Requirements regarding Resource Availability (FR7) / audit log",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 42,
+    "quote": "Auditable events (Auditable Events) SHALL be provided in a machine processable format."
+   },
+   "tags": [
+    "audit"
+   ]
+  },
+  {
+   "id": "aas-security-044",
+   "question": "Does Part 4 specify how to digitally sign AAS elements?",
+   "expected_answer": "No. The document explicitly does not specify a native way to protect AAS elements with data-bound protection mechanisms such as digital signatures; it points at the /$signed endpoint defined in IDTA-01002. Its own suggestion for today is payload-level: a signed PDF or XML as a SubmodelElement value, or a detached signature in a Property.",
+   "must_include": [
+    [
+     "does not specify",
+     "not specify"
+    ]
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Signing of AAS content",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 124,
+    "quote": "This document does not specify a native way to protect AAS elements with data-bound protection mechanisms such as digital signatures."
+   },
+   "tags": [
+    "signing",
+    "part2"
+   ]
+  },
+  {
+   "id": "aas-security-045",
+   "question": "Which signature format is currently used for signing Identifiables, and what is planned?",
+   "expected_answer": "Plain JWS (JSON Web Signature) is used currently; this may be extended to further formats such as JAdES, and to SubmodelElements or other parts of Identifiables. AASX packages can also be signed. Per-element signing is explicitly a future item.",
+   "must_include": [
+    "JWS"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Outlook",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 126,
+    "quote": "Currently plain JWS (JSON Web Signature) is used for signing"
+   },
+   "tags": [
+    "signing",
+    "outlook"
+   ]
+  },
+  {
+   "id": "aas-security-046",
+   "question": "Is the binding between an AAS and its physical asset protected?",
+   "expected_answer": "No. The association depends on the correctness of globalAssetId or specificAssetIds, and Part 4 states this association is unprotected and subject to attack on the AAS side as well as on the asset side, for instance a tampered data carrier. IEEE 802.1AR IDevID is the named direction, but nothing is specified yet.",
+   "must_include": [
+    [
+     "unprotected"
+    ]
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Secure Asset Binding",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 125,
+    "quote": "This association is unprotected and is subject to attack on the side of the AAS as well as on the side of the asset"
+   },
+   "tags": [
+    "asset-binding",
+    "gap"
+   ]
+  },
+  {
+   "id": "aas-security-047",
+   "question": "What does the DPP annex of Part 4 v3.1 actually contain?",
+   "expected_answer": "A placeholder. It states that the annex will map EN 18239:2026 and EN 18246:2026 to the AAS, that those two standards were expected to be released in September 2026, and that until then no final mapping or explanations can be given in public. So there is no AAS-DPP security mapping to cite yet, and no conformance can be claimed to Module 3 or Module 7.",
+   "must_include": [
+    [
+     "no final mapping",
+     "placeholder",
+     "not"
+    ]
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Annex: Digital Product Passport",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 127,
+    "quote": "The two standards above are expected to be released in September 2026. Until then no final mapping and explanations can be given in public."
+   },
+   "tags": [
+    "dpp",
+    "en-18239",
+    "en-18246",
+    "unreleased"
+   ]
+  },
+  {
+   "id": "aas-security-048",
+   "question": "What is IEC 63278-3, and can conformance be claimed against it?",
+   "expected_answer": "IEC 63278-3 is 'Security of the Asset Administration Shell', and it is upcoming - Part 4 v3.1 is its base and it reuses the access-token concepts and the access-rule grammar. Being upcoming, no conformance can be claimed against it. It is not an integration-patterns standard.",
+   "must_include": [
+    "63278-3",
+    [
+     "upcoming",
+     "not yet",
+     "unpublished"
+    ]
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Outlook",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 126,
+    "quote": "This document is the base for the upcoming"
+   },
+   "tags": [
+    "iec-63278-3",
+    "upcoming"
+   ]
+  },
+  {
+   "id": "aas-security-049",
+   "question": "On what requirement structure is the Part 4 v3.1 requirements chapter organised?",
+   "expected_answer": "The seven IEC 62443 foundational requirements FR1 to FR7, derived from the foundational requirements given for systems and components in IEC 62443-3-3 and IEC 62443-4-2 respectively.",
+   "must_include": [
+    "62443"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Requirements",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 35,
+    "quote": "derived from the foundational requirements given for systems and components in IEC 62443-3-3 and IEC 62443-4-2 respectively"
+   },
+   "tags": [
+    "iec-62443",
+    "requirements"
+   ]
+  },
+  {
+   "id": "aas-security-050",
+   "question": "Must an implementation support the BNF and JSON schema serialisations of access rules?",
+   "expected_answer": "No. Support of both is optional and not mandatory; the JSON schema serialisation is recommended. They exist so a supplier can hand an operator a proposed rule set.",
+   "must_include": [
+    [
+     "optional"
+    ]
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Exchange of access rules",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 123,
+    "quote": "The support of both is optional and not mandatory. The JSON schema serialization is recommended."
+   },
+   "tags": [
+    "access-rule-model",
+    "serialisation"
+   ]
+  },
+  {
+   "id": "aas-security-051",
+   "question": "Does the AAS specification series cover password strength requirements?",
+   "expected_answer": "No. The IEC 62443 mapping annex marks it as not applicable: the AAS interface does not define password-based authentication. Citing an 'N' row of that annex is the honest way to state that the AAS standards do not cover something.",
+   "must_include": [
+    [
+     "does not define",
+     "not applicable",
+     "N"
+    ]
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01004 Part 4 Security (PDF, paged text)",
+    "revision": "3.1",
+    "section": "Annex: IEC 62443 requirements mapping",
+    "file": "idta-specs:txt/IDTA-01004-3-1_AAS-Specification_Part4_Security.txt",
+    "page": 128,
+    "quote": "AAS interface does not define password-based authentication"
+   },
+   "tags": [
+    "iec-62443",
+    "out-of-scope"
    ]
   }
  ]

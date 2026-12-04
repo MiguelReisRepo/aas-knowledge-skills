@@ -207,6 +207,7 @@ Information" — but its primary semanticId intentionally KEEPS the
 
 ## Implementation drift to check for (found in a production template, 2026-07-13)
 
+
 1. **FirmwareVersion supplemental** — a stale `0173-1#02-AAM985#003`; 3.0.1 PDF
    says `…#004` (bug fix #123 territory).
 2. **SoftwareVersion supplemental** — `0173-1#02-AAM737#004` is right: it
@@ -289,3 +290,4 @@ resolvable product URL into a 404, and `URIOfTheProduct` is the Nameplate's
 identity-bearing field (mandatory, `xs:anyURI`). If a tool normalises it, the
 minimal-damage form is scheme+host only, leaving the path untouched; a round-trip
 test must then compare against the normalised expectation.
+

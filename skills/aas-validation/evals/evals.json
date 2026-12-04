@@ -16,7 +16,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (as formalised in aas-core-meta)",
     "revision": "3.2",
     "section": "Constraint AASd-138 (invariant of class Submodel)",
-    "file": "vendor/aas-core-meta/aas-core-meta-v3_2.py",
+    "file": "skills/aas-audit/vendor/aas-core-meta/aas-core-meta-v3_2.py",
     "lines": "2622-2623",
     "quote": "Template or as part of an operation variable shall have exactly one element."
    },
@@ -39,7 +39,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (as formalised in aas-core-meta)",
     "revision": "3.2",
     "section": "Constraint AASd-137 (invariant of class Reference)",
-    "file": "vendor/aas-core-meta/aas-core-meta-v3_2.py",
+    "file": "skills/aas-audit/vendor/aas-core-meta/aas-core-meta-v3_2.py",
     "lines": "4755-4757",
     "quote": "Reference/keys shall not be one of AAS referables."
    },
@@ -61,7 +61,7 @@
     "document": "IDTA-01001 Part 1 Metamodel",
     "revision": "3.0",
     "section": "Annex (Metamodel Changes), Changes V2.0.1 vs. V2.0, Table 42 New, Changed or Removed Constraints w/o Security",
-    "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+    "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
     "page": 205,
     "quote": "AASd-013 Removed Constraint AASd-013: In case of a range with kind=Instance either the min or the max value or both need to be defined."
    },
@@ -83,7 +83,7 @@
     "document": "IDTA-01001 Part 1 Metamodel",
     "revision": "3.0",
     "section": "Annex (Metamodel Changes), Changes V3.0 vs. V3.0RC02, constraint table row AASd-027",
-    "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+    "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
     "page": 168,
     "quote": "AASd-027 Removed Not needed any longer since Type of idShort was changed to NameType and NameType has a maximum length of 128 characters"
    },
@@ -107,7 +107,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (as formalised in aas-core-meta)",
     "revision": "3.0",
     "section": "Constraint AASd-090 (invariant of class Data_element)",
-    "file": "vendor/aas-core-meta/aas-core-meta-v3_0.py",
+    "file": "skills/aas-audit/vendor/aas-core-meta/aas-core-meta-v3_0.py",
     "lines": "2939-2940",
     "quote": "of the following values: CONSTANT, PARAMETER or VARIABLE."
    },
@@ -135,7 +135,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (as formalised in aas-core-meta)",
     "revision": "3.0",
     "section": "Constraint AASd-120 (invariant of class Submodel_element_list)",
-    "file": "vendor/aas-core-meta/aas-core-meta-v3_0.py",
+    "file": "skills/aas-audit/vendor/aas-core-meta/aas-core-meta-v3_0.py",
     "lines": "2668-2669",
     "quote": "Constraint AASd-120: ID-short of submodel elements being a direct child of a"
    },
@@ -166,7 +166,7 @@
     "document": "Official AAS XML schema (aas-specs-metamodel)",
     "revision": "3.1",
     "section": "AAS.xsd, group referable, element idShort",
-    "file": "vendor/schemas/3.1/AAS.xsd",
+    "file": "skills/aas-audit/vendor/schemas/3.1/AAS.xsd",
     "lines": "723-728",
     "quote": "<xs:pattern value=\"[a-zA-Z][a-zA-Z0-9_-]*[a-zA-Z0-9_]+\"/>"
    },
@@ -188,7 +188,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (as formalised in aas-core-meta)",
     "revision": "3.1",
     "section": "Constraint AASd-020 (invariant of class Qualifier)",
-    "file": "vendor/aas-core-meta/aas-core-meta-v3_1.py",
+    "file": "skills/aas-audit/vendor/aas-core-meta/aas-core-meta-v3_1.py",
     "lines": "1979-1987",
     "quote": "Constraint AASd-020: The value shall be consistent to the data type as defined"
    },
@@ -213,7 +213,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (as formalised in aas-core-meta)",
     "revision": "3.1",
     "section": "Constraint AASd-107 (invariant of class Submodel_element_list, guard on semantic_ID_list_element)",
-    "file": "vendor/aas-core-meta/aas-core-meta-v3_1.py",
+    "file": "skills/aas-audit/vendor/aas-core-meta/aas-core-meta-v3_1.py",
     "lines": "2697-2712",
     "quote": "and self.semantic_ID_list_element is not None"
    },
@@ -236,7 +236,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (as formalised in aas-core-meta)",
     "revision": "3.1",
     "section": "Constraint AASd-109 (invariant of class Submodel_element_list)",
-    "file": "vendor/aas-core-meta/aas-core-meta-v3_1.py",
+    "file": "skills/aas-audit/vendor/aas-core-meta/aas-core-meta-v3_1.py",
     "lines": "2675-2678",
     "quote": "Property or Range value type list element shall be set"
    },
@@ -262,7 +262,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (as formalised in aas-core-meta)",
     "revision": "3.1",
     "section": "Constraint AASd-022",
-    "file": "vendor/aas-core-meta/aas-core-meta-v3_1.py",
+    "file": "skills/aas-audit/vendor/aas-core-meta/aas-core-meta-v3_1.py",
     "lines": "2447-2448",
     "quote": "within the same name space shall be unique (case-sensitive)."
    },
@@ -286,7 +286,7 @@
     "document": "Official AAS JSON schema (aas-specs-metamodel)",
     "revision": "3.1",
     "section": "aas.json, definitions/Environment/properties/submodels",
-    "file": "vendor/schemas/3.1/aas.json",
+    "file": "skills/aas-audit/vendor/schemas/3.1/aas.json",
     "lines": "572-577",
     "quote": "\"submodels\": { \"type\": \"array\", \"items\": { \"$ref\": \"#/definitions/Submodel\" }, \"minItems\": 1"
    },
@@ -312,7 +312,7 @@
     "document": "Official AAS XML schema (aas-specs-metamodel)",
     "revision": "3.1",
     "section": "AAS.xsd, group file, element contentType",
-    "file": "vendor/schemas/3.1/AAS.xsd",
+    "file": "skills/aas-audit/vendor/schemas/3.1/AAS.xsd",
     "lines": "400-412",
     "quote": "<xs:element name=\"contentType\" minOccurs=\"0\" maxOccurs=\"1\">"
    },
@@ -334,7 +334,7 @@
     "document": "IDTA-01001 Part 1 Metamodel (as formalised in aas-core-meta)",
     "revision": "3.1",
     "section": "Constraint AASd-131 (invariant of class Asset_information)",
-    "file": "vendor/aas-core-meta/aas-core-meta-v3_1.py",
+    "file": "skills/aas-audit/vendor/aas-core-meta/aas-core-meta-v3_1.py",
     "lines": "2170-2171",
     "quote": "Either the global asset ID shall be defined or at least one"
    },

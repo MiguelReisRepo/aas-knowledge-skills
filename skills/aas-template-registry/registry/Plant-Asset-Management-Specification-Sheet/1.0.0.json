@@ -23,8 +23,8 @@
   ]
  },
  "counts": {
-  "agree": 75,
-  "unverified": 5
+  "agree": 78,
+  "unverified": 2
  },
  "elements": [
   {
@@ -61,17 +61,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     13,
-     16
-    ]
+     13
+    ],
+    "row": {
+     "page": 13,
+     "type": "[Prop]",
+     "idShort": "PAMSpecificationSheetIdentification",
+     "semanticId": "0173-1#02-AAV929#001",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -1028,17 +1031,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     13,
      16
-    ]
+    ],
+    "row": {
+     "page": 16,
+     "type": "[Prop]",
+     "idShort": "PAMSpecificationSheetIdentification",
+     "semanticId": "0173-1#02-AAV929#001",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -1719,17 +1725,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     20,
      21
-    ]
+    ],
+    "row": {
+     "page": 21,
+     "type": "[Prop]",
+     "idShort": "PhysicalUnit",
+     "semanticId": "0173-1#02-AAV981#001",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {

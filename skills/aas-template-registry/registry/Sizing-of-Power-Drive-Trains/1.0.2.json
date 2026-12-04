@@ -24,9 +24,8 @@
  },
  "counts": {
   "json-only": 6,
-  "agree": 201,
-  "divergent": 3,
-  "unverified": 6
+  "agree": 205,
+  "divergent": 5
  },
  "elements": [
   {
@@ -4654,18 +4653,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     63,
-     66,
-     73
-    ]
+     63
+    ],
+    "row": {
+     "page": 63,
+     "type": "[Property]",
+     "idShort": "ManufacturerName",
+     "semanticId": "0173-1#02-AAO677#002",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -4730,18 +4731,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     64,
-     67,
-     73
-    ]
+     64
+    ],
+    "row": {
+     "page": 64,
+     "type": "[Property]",
+     "idShort": "ManufacturerOrderCode",
+     "semanticId": "0173-1#02-AAO227#002",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -4981,18 +4984,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     63,
-     66,
-     73
-    ]
+     66
+    ],
+    "row": {
+     "page": 66,
+     "type": "[Property]",
+     "idShort": "ManufacturerName",
+     "semanticId": "0173-1#02-AAO677#002",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -5057,18 +5062,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     64,
-     67,
-     73
-    ]
+     67
+    ],
+    "row": {
+     "page": 67,
+     "type": "[Property]",
+     "idShort": "ManufacturerOrderCode",
+     "semanticId": "0173-1#02-AAO227#002",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -5676,18 +5683,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     63,
-     66,
      73
-    ]
+    ],
+    "row": {
+     "page": 73,
+     "type": "[Property]",
+     "idShort": "ManufacturerName",
+     "semanticId": "0173-1#02-AAO677#002",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "divergent",
    "effective": "0..1"
   },
   {
@@ -5752,18 +5761,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     64,
-     67,
      73
-    ]
+    ],
+    "row": {
+     "page": 73,
+     "type": "[Property]",
+     "idShort": "ManufacturerOrderCode",
+     "semanticId": "0173-1#02-AAO227#002",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "divergent",
    "effective": "0..1"
   },
   {

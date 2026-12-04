@@ -23,8 +23,8 @@
   ]
  },
  "counts": {
-  "agree": 825,
-  "unverified": 11
+  "agree": 826,
+  "unverified": 10
  },
  "elements": [
   {
@@ -1539,17 +1539,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     24,
-     136
-    ]
+     24
+    ],
+    "row": {
+     "page": 24,
+     "type": "[SML]",
+     "idShort": "DeliveryDateList",
+     "semanticId": "https://admin-shell.io/idta/PurchaseOrder/DeliveryDateList/1/0",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {

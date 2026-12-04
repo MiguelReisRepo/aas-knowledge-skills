@@ -1,6 +1,6 @@
 ---
 name: aas-validation
-description: Asset Administration Shell (AAS) validation expertise — the canonical catalogue of all 79 AASd-* metamodel constraints (extracted verbatim from IDTA-01001 Part 1 Metamodel v3.2), the diagnostic decision tree (XSD vs AASd-* vs aas-test-engines), per-rule fix recipes, the auto-fix vs flag-for-human philosophy (production-tested over 63 repair passes), how to read aas-test-engines output, and CI/CD validation patterns (golden snapshots, per-rule fixtures, independent conformance gate). Use this skill whenever the user is debugging an AAS validation error, sees an AASd-* error code, asks "is this AAS valid", needs to fix an .aasx / AAS XML / AAS JSON, designs a validator, runs aas-test-engines, sets up CI for AAS conformance, or writes auto-repair logic for malformed AAS files. Trigger even when the user just pastes a validator error string without context, or shows an AAS file fragment asking "what's wrong with this".
+description: Asset Administration Shell (AAS) validation expertise — the canonical catalogue of all 79 AASd-* metamodel constraints (extracted verbatim from IDTA-01001 Part 1 Metamodel v3.2), the diagnostic decision tree (XSD vs AASd-* vs aas-test-engines), per-rule fix recipes, the auto-fix vs flag-for-human philosophy (production-tested in `lib/fix-xml.ts`'s 63 passes — see aas-fix skill), how to read aas-test-engines output, and CI/CD validation patterns (golden snapshots, per-rule fixtures, independent conformance gate). Use this skill whenever the user is debugging an AAS validation error, sees an AASd-* error code, asks "is this AAS valid", needs to fix an .aasx / AAS XML / AAS JSON, designs a validator, runs aas-test-engines, sets up CI for AAS conformance, or writes auto-repair logic for malformed AAS files. Trigger even when the user just pastes a validator error string without context, or shows an AAS file fragment asking "what's wrong with this".
 ---
 
 # AAS validation
@@ -52,6 +52,7 @@ input.xml / .aasx
    ▼ conformance OK?
 file reports valid: true
 ```
+
 
 **Every stage judges the document by ITS OWN declared revision.** That is the
 invariant the pipeline exists to protect — checking a conformant file against
@@ -241,6 +242,7 @@ So for a 3/1 document a relationship without endpoints is **legal**, and an
 exporter that drops it loses data. An app-normative rule
 follows the metamodel of the revision the document declares, never an older one.
 
+
 **Burden of proof is on INVALID.** To overturn a verdict where the official
 schemas + the AASd gate passed, you MUST name the specific normative rule.
 - **Another tool's red-X is NOT a normative source.** Another editor's "6
@@ -420,6 +422,7 @@ Status legend:
 | ID | Class | Constraint | Status | Source (audited 2026-09-15) |
 |---|---|---|---|---|
 | **AASd-014** | Entity | Either `globalAssetId` or `specificAssetId` of an Entity must be set if `Entity/entityType` is set to `SelfManagedEntity`. Otherwise they do not exist. | prod | aas-core-meta v3.1 `:3437` |
+| ↳ AASd-014, BOTH set | Entity | Part 1 (IDTA-01001-3-1-2, idta-specs/txt l.2265, l.7951) says "Either … must be set" and does **not** forbid both: by the burden-of-proof rule (INVALID needs the norm) a SelfManagedEntity with both a `globalAssetId` and `specificAssetIds` is **VALID**. aas-core-meta v3.1 (`:3396-3414`) encodes the invariant as exclusive (global XOR specific), so aas-core3.1 and aas-test-engines **reject** it: an interoperability risk, report it as a WARNING, never an error, never auto-repaired | warning | Part 1 + aas-core-meta v3.1 `:3396-3414` (decided 2026-11-10) |
 | **AASd-023** | AssetInformation | `AssetInformation/globalAssetId` is either a reference to an Asset object or a global reference. | **removed**: do not check (was `static`) | IDTA-01001-3-0 Annex H p.175: Removed (V3.0RC02 vs. V2.0.1) |
 | **AASd-116** | SpecificAssetId.name | `globalAssetId` (case-insensitive) is a reserved key for `SpecificAssetId/name` with the semantics defined at `https://admin-shell.io/aas/3/x/AssetInformation/globalAssetId`. | prod | aas-core-meta v3.1 `:2206` |
 | **AASd-131** | AssetInformation | `globalAssetId` or at least one `specificAssetId` is defined for AssetInformation. | prod | aas-core-meta v3.1 `:2227` |
@@ -506,6 +509,8 @@ generating ConceptDescriptions for a real DPP — a naive generator trips both):
 | **AASc-3a-009** | If `dataType` is a **measure/currency** type (`REAL_MEASURE`, `INTEGER_MEASURE`, `RATIONAL_MEASURE`, `*_CURRENCY`), a `unit`/`unitId` is **mandatory** (`"neither unit nor unit_id is set"`). | With no unit in the source, do NOT assert a measure `dataType`. Emit `dataType` only for unit-free types (STRING, IRI, BOOLEAN, DATE, TIMESTAMP, `*_COUNT`), else omit it. **Never invent a unit.** |
 | **AASc-3a-002** | Verbatim (aas-core-meta v3.1 `:5580`, docstring of `preferred_name`): ":attr:`preferred_name` shall be provided at least in English." | Every IEC 61360 block carries an English `preferredName`. Do not translate a German one by guesswork; report it. |
 
+
+
 **The dataSpecification reference IRI (the #1 papercut) — settled by Part 3a v3.1.1.**
 AASc-3a-050 in the official Part 3a v3.1.1 PDF (p.40; `idta-specs:txt/IDTA-01003-a-3-1-1_…txt`):
 *"…shall contain the external reference to the IRI of the corresponding data specification
@@ -534,6 +539,115 @@ available."*); see [[iec61360]]. Only the legacy
 while serializers that drop the blank key ship `supplementalSemanticIds` with NO
 `semanticId`, a package that breaks AASd-118. Judge presence by what ships: at least one key, in any
 of the three key shapes, whose value is not blank; clearing the field should delete the `semanticId`.
+ An EMPTY key value is
+schema-invalid on its own (Key `value` minLength 1). A WHITESPACE-ONLY key value is the open case:
+the XSD accepts it (see "Whitespace-only and padded values" in §4), the editor's XML serializer drops
+it and its JSON serializer keeps it (M-3); D-0919-3 (verbatim, decided 2026-11-09) governs it: see §4.
+
+### 3.11 Legacy AccessControl / Permission (pre-3.x)
+
+These are about a removed AccessControl mechanism. Not validated in modern
+AAS deployments. Listed for completeness.
+
+| ID | Class | Constraint | Status | Source (audited 2026-09-15) |
+|---|---|---|---|---|
+| **AASd-010** | Permission | The property referenced in `Permission/permission` has category "CONSTANT". | legacy | IDTA-01001-3-0 Annex H p.203: Removed (V3.0RC01 vs. V2.0.1) |
+| **AASd-011** | Permission | The property is part of the submodel referenced within `selectablePermissions` of `AccessControl`. | legacy | IDTA-01001-3-0 Annex H p.203: Removed (V3.0RC01 vs. V2.0.1) |
+| **AASd-015** | SubjectAttribute | Part of the submodel referenced within `selectableSubjectAttributes` of `AccessControl`. | legacy | IDTA-01001-3-0 Annex H p.181: Removed (V3.0RC02 vs. V2.0.1) |
+| **AASd-025** | (legacy) | (Truncated in spec extract; see IDTA-01001 §C.1 for the full text.) | legacy | not in aas-core-meta 3.0-3.2; IDTA-01001-3-0 Annex H p.207: Removed (V2.0 vs. V1.0) |
+
+### 3.12 Removed in v3.x (do not check)
+
+The following appear in older specs and are marked as **Removed** in v3.x.
+For completeness so you do not chase ghosts:
+
+AASd-052, AASd-076 (renumbered/folded into AASd-077),
+AASd-088 (folded into AASd-077), AASd-091, AASd-094 to AASd-099,
+AASd-101 to AASd-106, AASd-110 to AASd-113, AASd-132.
+
+If a tool emits a Removed code, treat it as a stale dictionary — file an
+issue against the tool, do not "fix" the AAS file.
+
+---
+
+## 4. Deep treatment of the high-frequency rules
+
+The 12 rules below account for ~80% of production failures we see in
+extraction → import flows. For each: the typical failure pattern, the
+exact validator message, and the fix recipe (or auto-fix policy).
+
+### AASd-002 — idShort pattern
+
+**Pattern**: `^[a-zA-Z][a-zA-Z0-9_-]*[a-zA-Z0-9_]+$` (≥2 chars, starts
+with letter, doesn't end with hyphen).
+
+> **Authoritative source — do not "simplify" this.** This pattern is taken
+> verbatim from the V3.1 XSD (`<xs:pattern>` on the `idShort` element in the
+> official `aas-specs-metamodel` AAS.xsd, and our bundled `public/aas-3.1.xsd`
+> line 726). It is what `xmllint` / `aas-test-engines` enforce, so it is the
+> binding rule. Two consequences people get wrong:
+> - **`-` IS allowed** mid-string (just not as the last char). Templates rarely
+>   use it, but "templates don't use it" is a usage observation, not a schema
+>   constraint.
+> - **single-character idShorts are INVALID** (the trailing `+` requires ≥2).
+>
+> Some IDTA *prose* renders AASd-002 as letter/digit/underscore only
+> (`^[a-zA-Z][a-zA-Z0-9_]*$`). Where prose and the XSD diverge, the XSD wins —
+> reverting to the prose form makes a validator accept single-char idShorts the
+> reference engine rejects (a false negative).
+
+**Typical failure**: extraction produces idShorts with spaces, dots,
+slashes, leading digits, or single characters.
+
+**Fix recipe (auto)**:
+1. Strip every char not in `[A-Za-z0-9_-]`.
+2. If result doesn't start with a letter, prepend `X`.
+3. If it ends with `-`, strip trailing hyphens.
+4. If length < 2, append `_1`.
+5. Collapse double underscores (`__+` → `_`).
+
+**Do NOT auto-fix when**: the original idShort encoded a meaningful URN
+or path the user will recognise (e.g. `urn:battery:cell-1` was intentional
+even though it fails the pattern). Surface the original + the sanitised
+version and ask.
+
+### AASd-003 / AASd-022 — idShort uniqueness within container
+
+> Cite **AASd-022** only. AASd-003 is Removed in 3.0 (IDTA-01001-3-0 Annex H p.158 and p.166: "AASd-003 Removed See AASd-022"); aas-core-meta v3.1 declares AASd-022 at `:1644`.
+
+**Pattern**: same idShort appears twice in the same Submodel or SMC.
+
+**Typical failure**: two extracted properties got the same name from
+different sources, or the LLM hallucinated the same idShort twice.
+
+**Fix recipe (auto)**:
+- If both have identical values + same semanticId: dedupe (keep one).
+- If values differ: suffix the second with `_2`, `_3`, etc., flag for
+  review.
+- If semanticIds differ: flag — these are different things named the
+  same; the fix is semantic, not syntactic.
+
+### Empty langString text (schema minLength 1; often mislabelled "AASd-012")
+
+**Pattern**: a `langStringNameType` / `langStringTextType` /
+`langStringDefinitionTypeIec61360` has empty `<text>` or missing
+`<language>`.
+
+**Typical failure**: empty `<description>` or `<displayName>` on
+extracted submodels.
+
+**Fix recipe (auto)**:
+- Set `language` to `en` if missing (or the document's detected language).
+- Set `text` to a placeholder derived from the nearest `idShort`, e.g.
+  `text = "Manufacturer Name"` for an empty `ManufacturerName.description`.
+- For pure metadata (no displayName intent): consider removing the
+  langString element entirely vs filling with placeholder.
+
+### Whitespace-only and padded values: what the 3.1 XSD says (FACTS, verified 2026-10-02)
+
+These are facts about the schema, not a policy. What a tool does with whitespace (report, keep
+verbatim, or trim) is a product decision; do not present any of them as mandated by the schema.
+
 
 - The official 3.1 XSD (bundled `AAS_3_1.xsd`) has **no `xs:whiteSpace` facet** anywhere. Its string
   restrictions are `xs:string` with **`minLength 1`** (plus maxLength). `xs:string` preserves
@@ -669,6 +783,16 @@ datasheet had a value like "10 kg" with units inlined.
    `valueType`.
 3. If the value has trailing units (`"10 kg"` → `xs:int`), strip the unit
    to a separate `unit` field if the parent element supports one.
+
+**xs:boolean case variants on IMPORT**: the xs:boolean
+lexical space is exactly `true`, `false`, `1`, `0`, case-sensitive (XML Schema Part 2 §3.2.2.1), so `"True"` /
+`"FALSE"` is a real APP-PROPERTY-VALUE-TYPE (or AASd-020 on a Qualifier) finding. When a PACKAGE is imported, the
+reader writes an EXACT case variant of true / false in lower case and records a package note naming every
+element (Validate lists it as `imported-package-note`): same meaning, declared exception to "keep what the package
+holds". Scope: Property.value, Range.min / max, Qualifier.value, Extension.value whose valueType is xs:boolean (these
+are the metamodel's xs-typed values; IEC 61360 `dataType` is a different type system). `yes` / `no`, `on`, values
+with spaces are NOT lowered: they stay findings with their own repairs. A value typed in the editor is never lowered
+silently: it keeps the per-finding repair "Write true / false in lower case".
 
 **Common confusion**: `xs:integer` ≠ `xs:int`. `xs:integer` is unbounded,
 `xs:int` is 32-bit signed. The XSD catches this as type-conformance fail,
@@ -1036,6 +1160,7 @@ should run < 500ms for a typical Battery Passport file (~50 KB).
   `aas_test_engines check_aasx your.aasx`.
 - **IDTA-01005 Package File Format (AASX)** v3.1: for understanding the
   .aasx ZIP structure (OPC package format, content-types, relationships).
+
 - **IDTA index page** (all parts + submodel templates):
   [industrialdigitaltwin.io/aas-specifications/index/home/index.html](https://industrialdigitaltwin.io/aas-specifications/index/home/index.html)
 
@@ -1138,6 +1263,7 @@ rule→introduced-in map + a `ruleAppliesToEmittedVersion()` check; each rule
 records the first revision carrying it. The detection code is GATED, never
 deleted, so bumping the exporter turns the rule back on in the same commit.
 
+
 **Behaviour, not just messages.** The third defect of that day carried no string
 at all: `moveElementByPath` deleted an SML child's idShort when it was dragged
 into a list, citing removed AASd-120 — silent data loss, invisible to any
@@ -1151,3 +1277,4 @@ metadata. TypeScript says nothing. Assert key uniqueness in the guard.
 Test batteries that encode all of the above: a runtime probe with a document that
 deliberately trips every version-scoped rule + static citation scan + registry
 integrity + funnel behaviour + a comment-voice detector, and a rule-version gate test.
+

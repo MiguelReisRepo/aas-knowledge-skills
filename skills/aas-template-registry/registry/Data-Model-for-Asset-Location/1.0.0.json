@@ -63,13 +63,9 @@
    "jsonQualifierKind": null,
    "listChild": true,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..*",
-     "0..1"
-    ],
+    "confidence": "medium",
+    "card": "0..*",
     "pages": [
-     11,
      12
     ]
    },
@@ -335,13 +331,9 @@
    "jsonQualifierKind": null,
    "listChild": true,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..*",
-     "0..1"
-    ],
+    "confidence": "medium",
+    "card": "0..*",
     "pages": [
-     11,
      14
     ]
    },
@@ -704,13 +696,9 @@
    "jsonQualifierKind": null,
    "listChild": true,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..*",
-     "0..1"
-    ],
+    "confidence": "medium",
+    "card": "0..*",
     "pages": [
-     11,
      18
     ]
    },
@@ -1137,13 +1125,9 @@
    "jsonQualifierKind": null,
    "listChild": true,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..*",
-     "0..1"
-    ],
+    "confidence": "medium",
+    "card": "0..*",
     "pages": [
-     21,
      22
     ]
    },
@@ -1311,13 +1295,9 @@
    "jsonQualifierKind": null,
    "listChild": true,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..*",
-     "0..1"
-    ],
+    "confidence": "medium",
+    "card": "0..*",
     "pages": [
-     21,
      23
     ]
    },

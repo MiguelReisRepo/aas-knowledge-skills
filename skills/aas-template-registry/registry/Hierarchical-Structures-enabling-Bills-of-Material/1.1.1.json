@@ -19,8 +19,7 @@
   ]
  },
  "counts": {
-  "agree": 9,
-  "unverified": 2
+  "agree": 11
  },
  "elements": [
   {
@@ -57,17 +56,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..*",
-     "1..*"
-    ],
+    "confidence": "high",
+    "card": "1..*",
     "pages": [
-     15,
-     17
-    ]
+     15
+    ],
+    "row": {
+     "page": 15,
+     "type": "[Entity]",
+     "idShort": "Node",
+     "semanticId": "https://admin-shell.io/idta/HierarchicalStructures/Node/1/0",
+     "card": "1..*"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1..*"
   },
   {
@@ -79,17 +81,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..*",
-     "1..*"
-    ],
+    "confidence": "high",
+    "card": "0..*",
     "pages": [
-     15,
      17
-    ]
+    ],
+    "row": {
+     "page": 17,
+     "type": "[Entity]",
+     "idShort": "Node",
+     "semanticId": "https://admin-shell.io/idta/HierarchicalStructures/Node/1/0",
+     "card": "0..*"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..*"
   },
   {

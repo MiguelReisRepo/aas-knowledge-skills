@@ -17,7 +17,7 @@
     "document": "IDTA-01001 Part 1 Metamodel",
     "revision": "3.0",
     "section": "4.3.3 What Type of Identifiers Exist?",
-    "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+    "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
     "page": 29,
     "quote": "IRDI – ISO29002-5, ISO IEC 6523 and ISO IEC 11179- 6 [20] as an identifier scheme for properties and classifications."
    },
@@ -41,7 +41,7 @@
     "document": "IDTA-01001 Part 1 Metamodel",
     "revision": "3.0",
     "section": "4.4.1 Matching Strategies for Semantic Identifiers (Exact Matching - DEFAULT)",
-    "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+    "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
     "page": 34,
     "quote": "With exact matching, two semantic IDs need to be string-identical."
    },
@@ -63,7 +63,7 @@
     "document": "IDTA-01001 Part 1 Metamodel",
     "revision": "3.0",
     "section": "4.4.1 Matching Strategies (Intelligent Matching - Ignore Versioning, note)",
-    "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+    "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
     "page": 34,
     "quote": "ECLASS rules ensure that the semantics is always backward compatible for new versions; a new IRDI would be created for breaking changes."
    },
@@ -84,7 +84,7 @@
     "document": "IDTA-01001 Part 1 Metamodel",
     "revision": "3.0",
     "section": "4.4.1 Matching Strategies (Consider Semantic Mappings, note)",
-    "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+    "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
     "page": 34,
     "quote": "Note: this example does not represent an existing semantic mapping; it is only a candidate."
    },

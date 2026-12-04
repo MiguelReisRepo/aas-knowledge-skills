@@ -23,10 +23,10 @@
   ]
  },
  "counts": {
-  "agree": 199,
-  "unverified": 38,
+  "agree": 223,
+  "unverified": 13,
   "json-only": 20,
-  "divergent": 5,
+  "divergent": 6,
   "none": 1
  },
  "elements": [
@@ -250,20 +250,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     20,
-     21,
-     35,
-     51,
-     53
-    ]
+     20
+    ],
+    "row": {
+     "page": 20,
+     "type": "[Property]",
+     "idShort": "timestamp",
+     "semanticId": "0173-1#02-ABF198#001",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -325,20 +325,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     20,
-     21,
-     35,
-     51,
-     53
-    ]
+     21
+    ],
+    "row": {
+     "page": 21,
+     "type": "[Property]",
+     "idShort": "timestamp",
+     "semanticId": "0173-1#02-ABF198#001",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -426,19 +426,21 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     21,
-     41,
      49
-    ]
+    ],
+    "row": {
+     "page": 49,
+     "type": "[Property]",
+     "idShort": "status",
+     "semanticId": "https://admin-shell.io/idta/EnergyFlexibilityDataModel/1/0/status",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
-   "effective": "1"
+   "status": "divergent",
+   "effective": "0..1"
   },
   {
    "path": "flexibleLoadMeasuresPackage > flexibleLoadMeasures > flexibleLoadMeasure > flexibleLoadId",
@@ -553,20 +555,21 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     27,
-     35,
-     44,
      50,
      53
-    ]
+    ],
+    "row": {
+     "page": 50,
+     "type": "[Property]",
+     "idShort": "power",
+     "semanticId": "0173-1#02-AAZ820#001",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -578,20 +581,21 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     20,
-     21,
-     35,
      51,
      53
-    ]
+    ],
+    "row": {
+     "page": 51,
+     "type": "[Property]",
+     "idShort": "timestamp",
+     "semanticId": "0173-1#02-ABF198#001",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -814,20 +818,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     20,
-     21,
-     35,
-     51,
-     53
-    ]
+     20
+    ],
+    "row": {
+     "page": 20,
+     "type": "[Property]",
+     "idShort": "timestamp",
+     "semanticId": "0173-1#02-ABF198#001",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -889,20 +893,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     20,
-     21,
-     35,
-     51,
-     53
-    ]
+     21
+    ],
+    "row": {
+     "page": 21,
+     "type": "[Property]",
+     "idShort": "timestamp",
+     "semanticId": "0173-1#02-ABF198#001",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -940,18 +944,21 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
      21,
-     41,
-     49
-    ]
+     41
+    ],
+    "row": {
+     "page": 21,
+     "type": "[Property]",
+     "idShort": "status",
+     "semanticId": "https://admin-shell.io/idta/EnergyFlexibilityDataModel/1/0/status",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -1320,20 +1327,21 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
      27,
-     35,
-     44,
-     50,
-     53
-    ]
+     44
+    ],
+    "row": {
+     "page": 27,
+     "type": "[Range]",
+     "idShort": "power",
+     "semanticId": "0173-1#02-AAZ820#001",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -2358,20 +2366,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     27,
-     35,
-     44,
-     50,
-     53
-    ]
+     35
+    ],
+    "row": {
+     "page": 35,
+     "type": "[Property]",
+     "idShort": "power",
+     "semanticId": "0173-1#02-AAZ820#001",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -2383,20 +2391,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     20,
-     21,
-     35,
-     51,
-     53
-    ]
+     35
+    ],
+    "row": {
+     "page": 35,
+     "type": "[Property]",
+     "idShort": "timestamp",
+     "semanticId": "0173-1#02-ABF198#001",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -3002,20 +3010,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     20,
-     21,
-     35,
-     51,
-     53
-    ]
+     20
+    ],
+    "row": {
+     "page": 20,
+     "type": "[Property]",
+     "idShort": "timestamp",
+     "semanticId": "0173-1#02-ABF198#001",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -3077,20 +3085,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     20,
-     21,
-     35,
-     51,
-     53
-    ]
+     21
+    ],
+    "row": {
+     "page": 21,
+     "type": "[Property]",
+     "idShort": "timestamp",
+     "semanticId": "0173-1#02-ABF198#001",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -3128,18 +3136,21 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
      21,
-     41,
-     49
-    ]
+     41
+    ],
+    "row": {
+     "page": 21,
+     "type": "[Property]",
+     "idShort": "status",
+     "semanticId": "https://admin-shell.io/idta/EnergyFlexibilityDataModel/1/0/status",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -3508,20 +3519,21 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
      27,
-     35,
-     44,
-     50,
-     53
-    ]
+     44
+    ],
+    "row": {
+     "page": 27,
+     "type": "[Range]",
+     "idShort": "power",
+     "semanticId": "0173-1#02-AAZ820#001",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -4546,20 +4558,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     27,
-     35,
-     44,
-     50,
-     53
-    ]
+     35
+    ],
+    "row": {
+     "page": 35,
+     "type": "[Property]",
+     "idShort": "power",
+     "semanticId": "0173-1#02-AAZ820#001",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -4571,20 +4583,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     20,
-     21,
-     35,
-     51,
-     53
-    ]
+     35
+    ],
+    "row": {
+     "page": 35,
+     "type": "[Property]",
+     "idShort": "timestamp",
+     "semanticId": "0173-1#02-ABF198#001",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   },
   {
@@ -5190,20 +5202,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     20,
-     21,
-     35,
-     51,
-     53
-    ]
+     20
+    ],
+    "row": {
+     "page": 20,
+     "type": "[Property]",
+     "idShort": "timestamp",
+     "semanticId": "0173-1#02-ABF198#001",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -5265,20 +5277,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     20,
-     21,
-     35,
-     51,
-     53
-    ]
+     21
+    ],
+    "row": {
+     "page": 21,
+     "type": "[Property]",
+     "idShort": "timestamp",
+     "semanticId": "0173-1#02-ABF198#001",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -5316,18 +5328,21 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
      21,
-     41,
-     49
-    ]
+     41
+    ],
+    "row": {
+     "page": 21,
+     "type": "[Property]",
+     "idShort": "status",
+     "semanticId": "https://admin-shell.io/idta/EnergyFlexibilityDataModel/1/0/status",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -5671,20 +5686,21 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
      27,
-     35,
-     44,
-     50,
-     53
-    ]
+     44
+    ],
+    "row": {
+     "page": 27,
+     "type": "[Range]",
+     "idShort": "power",
+     "semanticId": "0173-1#02-AAZ820#001",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -6170,20 +6186,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     20,
-     21,
-     35,
-     51,
-     53
-    ]
+     20
+    ],
+    "row": {
+     "page": 20,
+     "type": "[Property]",
+     "idShort": "timestamp",
+     "semanticId": "0173-1#02-ABF198#001",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -6245,20 +6261,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     20,
-     21,
-     35,
-     51,
-     53
-    ]
+     21
+    ],
+    "row": {
+     "page": 21,
+     "type": "[Property]",
+     "idShort": "timestamp",
+     "semanticId": "0173-1#02-ABF198#001",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -6435,20 +6451,21 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     27,
-     35,
-     44,
      50,
      53
-    ]
+    ],
+    "row": {
+     "page": 50,
+     "type": "[Property]",
+     "idShort": "power",
+     "semanticId": "0173-1#02-AAZ820#001",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {
@@ -6460,20 +6477,21 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "1",
     "pages": [
-     20,
-     21,
-     35,
      51,
      53
-    ]
+    ],
+    "row": {
+     "page": 51,
+     "type": "[Property]",
+     "idShort": "timestamp",
+     "semanticId": "0173-1#02-ABF198#001",
+     "card": "1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "1"
   },
   {

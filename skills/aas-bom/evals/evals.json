@@ -247,7 +247,7 @@
         "document": "IDTA-01001 Part 1 Metamodel (as formalised in aas-core-meta)",
         "revision": "3.0",
         "section": "Constraint AASd-014 (class Entity invariant)",
-        "file": "vendor/aas-core-meta/aas-core-meta-v3_0.py",
+        "file": "skills/aas-audit/vendor/aas-core-meta/aas-core-meta-v3_0.py",
         "lines": "3490-3494",
         "quote": ":attr:`Entity_type.Self_managed_entity`. They are not existing otherwise."
       },

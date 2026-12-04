@@ -198,6 +198,7 @@ separately. A file is valid only when it clears BOTH gates.
 
 A production constraint gate typically implements a ~22-rule subset of these.
 
+
 The most-checked constraints (ordered by where they typically fail):
 
 > **Corrected 2026-09-14.** This table had drifted from the specification: it
@@ -545,6 +546,7 @@ is what gets you from 70% accuracy to 100% on known vendors.
   template applies to a product family ID (e.g., "BYD Battery-Box
   Premium HVS") or a specific unit (which would have serial-number-
   level details). `'both'` is rare and risks over-application.
+
 
 A vendor template carries:
 - `id`, `idShort`, brand keywords (the matchers)

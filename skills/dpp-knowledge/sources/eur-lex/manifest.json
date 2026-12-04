@@ -1,5 +1,6 @@
 {
  "description": "Primary legal texts retrieved from EUR-Lex (English HTML) for dpp-knowledge. Retrieved in a headless browser because EUR-Lex answers plain HTTP clients with a script challenge; the saved file is the page as rendered (page.content()).",
+ "private_description": "Primary legal texts retrieved from EUR-Lex (English HTML) for dpp-knowledge and dpp-readiness. Retrieved in a headless browser because EUR-Lex answers plain HTTP clients with a script challenge; the saved file is the page as rendered (page.content()). Quote checks: dpp-readiness/tools/legal_text.py.",
  "retrieved_on": "2026-10-27",
  "retrieved_by": "headless Chrome (Playwright), no login",
  "files": [

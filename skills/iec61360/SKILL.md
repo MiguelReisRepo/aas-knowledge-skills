@@ -48,6 +48,7 @@ Part 3a v3.1.1** (official PDF, `idta-specs:txt/IDTA-01003-a-3-1-1_…txt`):
   `…/DataSpecificationIEC61360/3/0` in AASc-3a-050 (v3_0.py:5113, v3_1.py:5053-5059,
   v3_2.py:5373); Part 3a is the normative source and overrides it.
 
+
 **Where the template lives: ConceptDescription by design, element allowed.**
 aas-core-meta v3_1.py:5521 introduces the class as *"Content of data specification
 template for concept descriptions for properties, values and value lists conformant to
@@ -120,6 +121,7 @@ idShort. Element-supplied `preferredName` / `definition` still win over the
 registry (an explicit value is never overwritten); it never fabricates a
 preferredName for an unknown IRDI. This handles the IDTA pattern (Nameplate
 3.0, Battery Passport) where the ECLASS IRDI rides as a supplemental.
+
 
 ---
 
@@ -531,6 +533,7 @@ on a `GlobalReference`-typed Key.
   from the public site.
 - **IEC CDD**:
   [cdd.iec.ch](http://cdd.iec.ch) — public lookup tool for IEC IRDIs.
+
 
 ---
 

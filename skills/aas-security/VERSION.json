@@ -1,12 +1,12 @@
 {
   "skill": "aas-security",
-  "version": "1.1.0",
-  "last_verified": "2026-10-28",
+  "version": "1.2.0",
+  "last_verified": "2026-11-04",
   "sources": [
     {
       "document": "IDTA-01001 Part 1 Metamodel (PDF, incl. Annex H 'Metamodel Changes' and security change tables)",
       "revision": "3.0 (sha256 8ba8171554de...)",
-      "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+      "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
       "url": "https://industrialdigitaltwin.io/aas-specifications/IDTA-01001/v3.0/",
       "bundled": false
     },
@@ -40,9 +40,10 @@
     }
   ],
   "claims_not_verifiable_on_disk": [
-    "IDTA-01004 Part 4 Security v3.0.2 (the skill's stated source): ABAC Access Rule Model, CLAIM/GLOBAL/REFERENCE attributes, DEFATTRIBUTES/DEFACLS/DEFOBJECTS/DEFFORMULAS, AccessPermissionRule composition, rights list, BNF and JSON Schema serialisations, the quoted 'Explanation of the Access Rule Model BNF' passage, and the claim that Part 4 defines no authentication or signing formats",
+    "IDTA-01004 Part 4 Security v3.0.2 specifics NOT re-verified against the v3.1 text now on disk: the DEFATTRIBUTES/DEFACLS/DEFOBJECTS/DEFFORMULAS section names, the AccessPermissionRule composition, and the quoted 'Explanation of the Access Rule Model BNF' passage. The v3.1 Access Rule Model claims (ALLOW/DISABLED, default deny, fail-closed formulas, ROUTE, FILTER recursion, VIEW, upsert rights, GLOBAL(ANONYMOUS), RIGHTS-to-HTTP indicativeness) ARE now verified on disk by evals 026-035 and 050.",
     "RFC 6749, OpenID Connect Core, RFC 8705, RFC 7515, RFC 8785 (production auth/signing; labelled non-IDTA by the skill)",
-    "CIRPASS 4-tier stakeholder taxonomy; Catena-X IATP"
+    "CIRPASS 4-tier stakeholder taxonomy; Catena-X IATP",
+    "EN 18239:2026 and EN 18246:2026 clause content: unreleased as of IDTA-01004 v3.1 (which says so itself - eval 047). No clause of either standard can be cited."
   ],
-  "notes": "Part 4 v3.0.2/v3.1 now on disk: evals 014-015 cover signed JWT access tokens (RFC 7519) and the absence of native content signatures (pointer to IDTA-01002 /$signed)."
+  "notes": "Part 4 v3.1 read end to end on 2026-11-04 and its new chapters written into the skill; evals 016-051 pin each new normative claim to a literal quote at a physical page of the paged text. Three defects in the skill's own quoting were found by that verification and fixed the same day: the FR7 versioning quote had dropped the '[1]' reference marker and was presented as body text when it is a 'Note:'; the auditable-events quote had dropped the inline '(Auditable Events)' cross-reference; and the sourcing note asserted a constant printed-to-physical page offset of two, which is false (measured 0, +1 and +2 at different points). Note on one quote that cannot be pinned as a single string: the FR3 brute-force-oracle sentence spans a page break with a page-number footer inside it, so eval 024 cites only the first half; the second half ('Examples are information on whether a specific asset exists...') sits on the following physical page."
 }

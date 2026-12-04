@@ -23,8 +23,8 @@
   ]
  },
  "counts": {
-  "agree": 33,
-  "unverified": 3
+  "agree": 35,
+  "unverified": 1
  },
  "elements": [
   {
@@ -537,17 +537,13 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..*",
-     "0..1"
-    ],
+    "confidence": "medium",
+    "card": "0..*",
     "pages": [
-     12,
-     17
+     12
     ]
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..*"
   },
   {
@@ -907,17 +903,20 @@
    "jsonQualifierKind": "TemplateQualifier",
    "listChild": false,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..1",
-     "1"
-    ],
+    "confidence": "high",
+    "card": "0..1",
     "pages": [
-     13,
-     17
-    ]
+     13
+    ],
+    "row": {
+     "page": 13,
+     "type": "[Property]",
+     "idShort": "AddressOfAdditionalLink",
+     "semanticId": "0173-1#02-AAQ326#002",
+     "card": "0..1"
+    }
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..1"
   }
  ]

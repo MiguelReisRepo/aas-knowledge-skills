@@ -264,6 +264,7 @@ sensor) is built one level at a time, each on that parent's own AAS.
 - LEGACY DATA authored with `ExternalReference → globalAssetId` in `first`/`second`
   must be re-emitted to become conformant; the Node's `globalAssetId` is unaffected.
 
+
 ## Sign-off checklist (only after reading the PDF)
 
 1. Read `skills/aas-bom/IDTA-02011-1-0_HierarchicalStructures.pdf` — done?

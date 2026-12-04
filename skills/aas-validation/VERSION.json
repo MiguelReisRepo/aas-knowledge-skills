@@ -1,61 +1,61 @@
 {
   "skill": "aas-validation",
-  "version": "1.1.0",
-  "last_verified": "2026-10-28",
+  "version": "1.1.1",
+  "last_verified": "2026-11-10",
   "sources": [
     {
       "document": "IDTA-01001 Part 1 Metamodel",
       "revision": "3.0 via aas-core-meta v3_0.py (sha256 2ef62ab51fee...)",
-      "file": "vendor/aas-core-meta/aas-core-meta-v3_0.py",
+      "file": "skills/aas-audit/vendor/aas-core-meta/aas-core-meta-v3_0.py",
       "url": "https://github.com/aas-core-works/aas-core-meta",
       "bundled": true
     },
     {
       "document": "IDTA-01001 Part 1 Metamodel",
       "revision": "3.1 via aas-core-meta v3_1.py (sha256 d60dbaca77e3...)",
-      "file": "vendor/aas-core-meta/aas-core-meta-v3_1.py",
+      "file": "skills/aas-audit/vendor/aas-core-meta/aas-core-meta-v3_1.py",
       "url": "https://github.com/aas-core-works/aas-core-meta",
       "bundled": true
     },
     {
       "document": "IDTA-01001 Part 1 Metamodel",
       "revision": "3.2 via aas-core-meta v3_2.py (sha256 92692f843c96...)",
-      "file": "vendor/aas-core-meta/aas-core-meta-v3_2.py",
+      "file": "skills/aas-audit/vendor/aas-core-meta/aas-core-meta-v3_2.py",
       "url": "https://github.com/aas-core-works/aas-core-meta",
       "bundled": true
     },
     {
       "document": "Official AAS XML schema",
       "revision": "3.0 (sha256 40eb128b1684...)",
-      "file": "vendor/schemas/3.0/AAS.xsd",
+      "file": "skills/aas-audit/vendor/schemas/3.0/AAS.xsd",
       "url": "https://github.com/admin-shell-io/aas-specs-metamodel",
       "bundled": true
     },
     {
       "document": "Official AAS XML schema",
       "revision": "3.1 (sha256 9270966e703a...)",
-      "file": "vendor/schemas/3.1/AAS.xsd",
+      "file": "skills/aas-audit/vendor/schemas/3.1/AAS.xsd",
       "url": "https://github.com/admin-shell-io/aas-specs-metamodel",
       "bundled": true
     },
     {
       "document": "Official AAS XML schema",
       "revision": "3.2 (sha256 c04279e26606...)",
-      "file": "vendor/schemas/3.2/AAS.xsd",
+      "file": "skills/aas-audit/vendor/schemas/3.2/AAS.xsd",
       "url": "https://github.com/admin-shell-io/aas-specs-metamodel",
       "bundled": true
     },
     {
       "document": "Official AAS JSON schema (draft 2019-09)",
       "revision": "3.1 (sha256 9a8a005e3036...)",
-      "file": "vendor/schemas/3.1/aas.json",
+      "file": "skills/aas-audit/vendor/schemas/3.1/aas.json",
       "url": "https://github.com/admin-shell-io/aas-specs-metamodel",
       "bundled": true
     },
     {
       "document": "IDTA-01001 Part 1 Metamodel (PDF, incl. Annex 'Metamodel Changes')",
       "revision": "3.0 (sha256 8ba8171554de...)",
-      "file": "idta-specs:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+      "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
       "url": "https://industrialdigitaltwin.io/aas-specifications/IDTA-01001/v3.0/",
       "bundled": false
     },

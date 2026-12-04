@@ -283,6 +283,7 @@ card-1 rows. Table 5 only DESCRIBES first (the source) and second (the sink); it
 AAS 3.1 makes `RelationshipElement.first/second` optional (AAS_3_1.xsd `relationshipElement_t`
 minOccurs="0"; AAS 3.0 had them mandatory). No v1.0 table says a reference shall resolve.
 
+
 ## Discrepancy / VERIFY list
 
 - **DISCREPANCY 1 — version drift on `MappingConfigurations` semanticId.** Printed

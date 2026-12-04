@@ -23,8 +23,7 @@
   ]
  },
  "counts": {
-  "agree": 3,
-  "unverified": 2
+  "agree": 5
  },
  "elements": [
   {
@@ -61,17 +60,13 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": true,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..*",
-     "1"
-    ],
+    "confidence": "medium",
+    "card": "0..*",
     "pages": [
-     11,
      12
     ]
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..*"
   },
   {
@@ -133,17 +128,13 @@
    "jsonQualifierKind": "ConceptQualifier",
    "listChild": true,
    "pdf": {
-    "confidence": "low",
-    "cards": [
-     "0..*",
-     "1"
-    ],
+    "confidence": "medium",
+    "card": "0..*",
     "pages": [
-     13,
      14
     ]
    },
-   "status": "unverified",
+   "status": "agree",
    "effective": "0..*"
   }
  ]

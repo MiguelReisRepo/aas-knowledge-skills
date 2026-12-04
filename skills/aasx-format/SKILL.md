@@ -384,6 +384,7 @@ When extracting → modifying → re-packaging:
   backwards until 2026-09-19), and no `Override` for the XML part is fine as long
   as the `Default` for `xml` is `text/xml`. Use §1–§3 of this skill as canon
   for what a correct chain looks like.
+
 - **OPC validation**: any OOXML toolchain that validates package
   structure (OpenXML SDK, `python-docx` internals, `epubcheck` for
   comparison) — the OPC layer is reusable.
@@ -441,6 +442,7 @@ When extracting → modifying → re-packaging:
   relationship IRIs on top.
 - **AASX Package Explorer** (reference editor + viewer):
   [github.com/admin-shell-io/aasx-package-explorer](https://github.com/admin-shell-io/aasx-package-explorer)
+
 - **aas-test-engines**: `pip install aas-test-engines` then
   `aas_test_engines check_aasx your.aasx --version 3.1`.
 

@@ -112,6 +112,9 @@ def match_pdf(el: dict, rows: list[dict], sid_counts: Counter) -> dict:
         if not rows_:
             continue
         cards = sorted({r["card"] for r in rows_})
+        if len(cards) > 1:
+            rows_ = by_parent_table(rows_, el["path"])
+            cards = sorted({r["card"] for r in rows_})
         pages = sorted({r["page"] for r in rows_})
         if len(cards) == 1 and not (shared and level == "medium"):
             out = {"confidence": level, "card": cards[0], "pages": pages}
@@ -120,6 +123,22 @@ def match_pdf(el: dict, rows: list[dict], sid_counts: Counter) -> dict:
             return out
         return {"confidence": "low", "cards": cards, "pages": pages}
     return {"confidence": "none"}
+
+
+def by_parent_table(rows: list[dict], path: str) -> list[dict]:
+    """Rows that give different cardinalities for one element (same semanticId, and the same idShort cell when matched
+    at high confidence) usually come from the tables of different parents: IDTA 02017 (AID) has an SML `security` with
+    semanticId td#hasSecurityConfiguration both in "Table 4: Elements of SMC EndpointMetadata" (card. 1) and in
+    "Table 22: Elements of SMC forms" (card. 0..1; AID 1.1 p.17 and p.48). Keep the rows whose table caption
+    (extract_tables.py `table`) names the element's parent idShort as a word ("... of SMC forms" for `... > forms >
+    security`). When no row, or every row, names the parent, the rows are returned unchanged and the match stays
+    ambiguous."""
+    parts = path.split(" > ")
+    if len(parts) < 2:
+        return rows
+    parent = parts[-2]
+    keep = [r for r in rows if parent in re.findall(r"\w+", r.get("table") or "")]
+    return keep if keep and len(keep) < len(rows) else rows
 
 
 def cell_name(c: str) -> str:
@@ -174,6 +193,22 @@ def annex_a(pdf_path: str | None) -> list[dict]:
     return out
 
 
+def main_submodel_index(subs: list) -> int:
+    """The template's MAIN submodel: the first of kind Template, else the first.
+
+    The same rule as an editor's add path, so the registry describes the
+    submodel the editor holds. Every single-submodel catalogue template ships kind Template (210/210, 2026-11-27); MTP
+    1.0.1-1.0.3 put an Instance "AssetIdentification" first, and of MTP's two Template submodels ModuleTypePackage
+    (IDTA 02001-1-0 section 2, Table 1 p.9) comes before ProcessEquipmentAssembly (section 3, Table 3 p.13).
+    """
+    if len(subs) < 2:
+        return 0
+    for i, sm in enumerate(subs):
+        if str((sm or {}).get("kind") or "").strip().lower() == "template":
+            return i
+    return 0
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--catalogue", required=True)
@@ -195,7 +230,7 @@ def main() -> None:
         if pdf and os.path.exists(os.path.join(args.pdf_dir, pdf)):
             pdf_sha = hashlib.sha256(open(os.path.join(args.pdf_dir, pdf), "rb").read()).hexdigest()
         subs = t["jsonData"].get("submodels") or [t["jsonData"]]
-        sm = subs[0]
+        sm = subs[main_submodel_index(subs)]
         elements = []
         walk(sm.get("submodelElements"), "", elements)
         sid_counts = Counter(e["semanticId"] for e in elements if e["semanticId"])
