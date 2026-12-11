@@ -1,0 +1,190 @@
+{
+ "skill": "eu-dpp-registry",
+ "skill_version": "1.0.0",
+ "description": "Probes the binding registry act (Implementing Regulation (EU) 2026/1778): what the registry is made of, what it validates for free, the qualified-sealed proof of registration and its 90-day life, the 10-year retention default, the normative semantic repository and its unfilled evidence-link slot, the registered DPP service provider role, and the free CC BY 4.0 battery data-point guidance that replaces the paid SPEC for the mandatory field set.",
+ "items": [
+  {
+   "id": "eu-dpp-registry-001",
+   "question": "Does the EU DPP Registry have a machine-to-machine API, or is registration only through a web form and file upload?",
+   "expected_answer": "It has an API. Implementing Regulation (EU) 2026/1778 Art. 3(b) makes 'an API for registering the digital product passport and receiving information from the registry' a component of the registry, and Art. 8(6) lets the operator register either through the secure user interface or through the API. The Commission published the OpenAPI 3.1 specifications on 30 October 2026; the public surface is /api/v1/dpp/product-groups and /api/v1/dpp/submission, JSON-only, 1 to 100 items per submission for a single product group. An older claim based on the v1.03 user guide that no API was described is out of date.",
+   "must_include": [
+    "Art. 3(b)",
+    "API",
+    "/api/v1/dpp/submission",
+    [
+     "1 to 100",
+     "1 and 100",
+     "100 items"
+    ]
+   ],
+   "must_not_include": [
+    "there is no API",
+    "no machine-to-machine API"
+   ],
+   "citation": {
+    "document": "Commission Implementing Regulation (EU) 2026/1778 of 16 July 2026",
+    "revision": "OJ text, CELEX 32026R1778",
+    "section": "Articles 3(b) and 8(6); DPP Registry OpenAPI Specifications, 2026-10-30",
+    "file": "skills/eu-dpp-registry/sources/eur-lex/CELEX_32026R1778.html"
+   }
+  },
+  {
+   "id": "eu-dpp-registry-002",
+   "question": "What exactly does the Commission check automatically when a DPP is submitted for registration?",
+   "expected_answer": "Under Art. 8(7) the Commission reads the passport content and automatically confirms: (a) semantic conformity; (b) where relevant, coherence of the mandatory registry data against the values in the passport; (c) conformity with the granularity level (model, batch or item); (d) where relevant, validity of the commodity code against the permitted ranges for the product group; and (e) where relevant, the link to the back-up hosted by a DPP service provider. 'Semantic conformity' is defined in Art. 2(12) as all required elements present, compliance as regards structure, format, value type, controlled vocabulary and rules on applicability, and consistent interpretability through the semantic repository.",
+   "must_include": [
+    "8(7)",
+    "semantic conformity",
+    "granularity",
+    "commodity code",
+    "back-up",
+    [
+     "2(12)",
+     "Article 2(12)"
+    ]
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "Commission Implementing Regulation (EU) 2026/1778 of 16 July 2026",
+    "revision": "OJ text, CELEX 32026R1778",
+    "section": "Articles 8(7) and 2(12)",
+    "file": "skills/eu-dpp-registry/sources/eur-lex/CELEX_32026R1778.html"
+   }
+  },
+  {
+   "id": "eu-dpp-registry-003",
+   "question": "Is there an independent cryptographic anchor for a registered DPP version, and how long does it last?",
+   "expected_answer": "Yes. Art. 9 lets the operator generate a proof of registration at any time; it contains a hash of the version of the DPP and the date and time of registration validated by an electronic time stamp of the Commission, and it is guaranteed by a qualified electronic seal under Article 38 of Regulation (EU) No 910/2014. It serves as evidence including vis-a-vis third parties. But Art. 9(4) says the proof remains available for only 90 calendar days from its generation, and it covers the registered version, not the whole history, and says nothing about whether a value is true. Anyone needing to prove a complete, unchanged history years later must harvest, retain and chain those proofs themselves.",
+   "must_include": [
+    "Article 9",
+    "hash",
+    "qualified electronic seal",
+    "90 calendar days",
+    [
+     "910/2014",
+     "eIDAS"
+    ]
+   ],
+   "must_not_include": [
+    "permanent",
+    "indefinitely"
+   ],
+   "citation": {
+    "document": "Commission Implementing Regulation (EU) 2026/1778 of 16 July 2026",
+    "revision": "OJ text, CELEX 32026R1778",
+    "section": "Article 9",
+    "file": "skills/eu-dpp-registry/sources/eur-lex/CELEX_32026R1778.html"
+   }
+  },
+  {
+   "id": "eu-dpp-registry-004",
+   "question": "How long is DPP registration data kept in the registry if Union law says nothing about the duration?",
+   "expected_answer": "Art. 10(3): where Union law does not provide a specific duration of availability, the registration data is deleted automatically from the registry 10 years after registration; where Union law does provide one, the retention period aligns with the passport's period of availability. This is a retention period for the registration data, not for the passport itself.",
+   "must_include": [
+    "10(3)",
+    [
+     "10 years",
+     "ten years"
+    ]
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "Commission Implementing Regulation (EU) 2026/1778 of 16 July 2026",
+    "revision": "OJ text, CELEX 32026R1778",
+    "section": "Article 10(3)",
+    "file": "skills/eu-dpp-registry/sources/eur-lex/CELEX_32026R1778.html"
+   }
+  },
+  {
+   "id": "eu-dpp-registry-005",
+   "question": "Are links between a DPP attribute and the evidence behind it required anywhere, and are they specified?",
+   "expected_answer": "Required, not specified. Art. 12(2)(a) says the semantic repository shall contain the semantic meaning of required attributes and technical specifications for creating typed and resolvable links between different DPPs and links between DPP attributes and underlying evidence communicated through the product value chain. As of the 30 October 2026 artefact release those specifications are not published: the Semantic Data Guide and its artefact inventory cover SKOS vocabularies, SHACL shapes, XSD, JSON Schema and JSON-LD contexts only. Separately, the Commission's battery data-point guidance V4 already requires a 'corresponding integrities' value beside each linked document for data points 43 and 47 to 50.",
+   "must_include": [
+    "12(2)(a)",
+    "underlying evidence",
+    [
+     "not yet specified",
+     "not specified",
+     "not published"
+    ],
+    "corresponding integrities"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "Implementing Regulation (EU) 2026/1778 and the Commission's battery data-point guidance",
+    "revision": "OJ text, CELEX 32026R1778",
+    "section": "Article 12(2)(a); Guidance Document V4 of 19 November 2026, change list and data points 43, 47-50",
+    "file": "skills/eu-dpp-registry/sources/ec-guidance/EC_Guidance_Digital-Batteries-Passport_data-points_V4_2026-11-19.pdf"
+   }
+  },
+  {
+   "id": "eu-dpp-registry-006",
+   "question": "Do I need to buy DIN DKE SPEC 99100 to know which battery passport fields are mandatory?",
+   "expected_answer": "No. The Commission's own guidance 'Digital Batteries Passport - data points by category', Version 4 of 19 November 2026, lists all 71 data points with their legal source in the Batteries Regulation, their access tier and their applicability separately for EV, LMT and industrial batteries, under a CC BY 4.0 licence. The field set is also derivable from the free OJ text through Annex XIII's cross-references, including Annex VI Part A and Annex VII. The SPEC still owns the mapping of those fields onto IDTA submodel elements and any claim of conformance to the SPEC.",
+   "must_include": [
+    "71",
+    "CC BY 4.0",
+    [
+     "Annex XIII",
+     "Annex VI"
+    ],
+    "EV"
+   ],
+   "must_not_include": [
+    "you need DIN DKE SPEC 99100",
+    "must buy"
+   ],
+   "citation": {
+    "document": "Guidance Document: Digital Batteries Passport - data points by category",
+    "revision": "Version 4, 19 November 2026",
+    "section": "Guidance Document V4 of 19 November 2026",
+    "file": "skills/eu-dpp-registry/sources/ec-guidance/EC_Guidance_Digital-Batteries-Passport_data-points_V4_2026-11-19.pdf"
+   }
+  },
+  {
+   "id": "eu-dpp-registry-007",
+   "question": "Is a DPP service provider a recognised role in the registry?",
+   "expected_answer": "Yes. Art. 3(f) makes 'a list of verified digital product passport service providers registered in the registry' a component of the registry, and recital 4 places the DPP service provider among value chain actors alongside repairers, refurbishers, remanufacturers and recyclers. Art. 8(7)(e) has the registry check the link to the back-up hosted by such a provider. Verification requires a qualified electronic seal with a qualified certificate from a QTSP under Regulation (EU) No 910/2014, or a qualified electronic attestation of attributes.",
+   "must_include": [
+    "3(f)",
+    "verified",
+    [
+     "QTSP",
+     "qualified trust service provider"
+    ],
+    "910/2014"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "Commission Implementing Regulation (EU) 2026/1778 of 16 July 2026",
+    "revision": "OJ text, CELEX 32026R1778",
+    "section": "Articles 3(f), 4, 5 and 8(7)(e); recital 4",
+    "file": "skills/eu-dpp-registry/sources/eur-lex/CELEX_32026R1778.html"
+   }
+  },
+  {
+   "id": "eu-dpp-registry-008",
+   "question": "Are the battery passport access tiers settled?",
+   "expected_answer": "Partly. Annex XIII of Regulation (EU) 2023/1542 fixes tier 1 (public) and tier 3 (notified bodies, market surveillance authorities and the Commission). The tiers that depend on 'persons with a legitimate interest' are not settled: the implementing act required by Art. 77(9), due by 18 August 2026, had not been adopted as of 3 December 2026, with a draft published on 19 October 2026 and feedback closed on 16 November 2026. Art. 77(1) still applies from 18 February 2027 regardless, so access tiers should be built as versioned, dated data rather than code, recording which policy version applied to each decision.",
+   "must_include": [
+    "77(9)",
+    [
+     "18 August 2026",
+     "August 2026"
+    ],
+    [
+     "not adopted",
+     "not yet adopted"
+    ],
+    "18 February 2027"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "Regulation (EU) 2023/1542, Article 77(9); status checked against secondary sources on 2026-12-03",
+    "revision": "status not verifiable on disk",
+    "section": "Article 77(9)",
+    "file": "none - see claims_not_verifiable_on_disk"
+   }
+  }
+ ]
+}

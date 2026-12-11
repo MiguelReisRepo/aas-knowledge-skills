@@ -1,0 +1,106 @@
+{
+  "assetAdministrationShells": [
+    {
+      "idShort": "InteropShell",
+      "id": "https://example.com/ids/aas/interop-0001",
+      "assetInformation": {
+        "assetKind": "Instance",
+        "globalAssetId": "https://example.com/ids/asset/interop-0001"
+      },
+      "submodels": [
+        {
+          "type": "ModelReference",
+          "keys": [
+            {
+              "type": "Submodel",
+              "value": "https://example.com/ids/sm/interop-0001"
+            }
+          ]
+        }
+      ],
+      "modelType": "AssetAdministrationShell"
+    }
+  ],
+  "submodels": [
+    {
+      "idShort": "InteropSubmodel",
+      "id": "https://example.com/ids/sm/interop-0001",
+      "kind": "Instance",
+      "semanticId": {
+        "type": "ExternalReference",
+        "keys": [
+          {
+            "type": "GlobalReference",
+            "value": "https://example.com/sm/InteropSubmodel/1/0"
+          }
+        ]
+      },
+      "submodelElements": [
+        {
+          "idShort": "RatedVoltage",
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://example.com/cd/RatedVoltage"
+              }
+            ]
+          },
+          "valueType": "xs:double",
+          "value": "230",
+          "modelType": "Property"
+        }
+      ],
+      "modelType": "Submodel"
+    }
+  ],
+  "conceptDescriptions": [
+    {
+      "category": "PROPERTY",
+      "idShort": "RatedVoltage",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Rated voltage"
+        },
+        {
+          "language": "de",
+          "text": "Nennspannung"
+        }
+      ],
+      "administration": {
+        "version": "1",
+        "revision": "0"
+      },
+      "id": "https://example.com/cd/RatedVoltage",
+      "isCaseOf": [
+        {
+          "type": "ExternalReference",
+          "keys": [
+            {
+              "type": "GlobalReference",
+              "value": "https://example.com/dictionary/0173-1-02-AAA000-001"
+            }
+          ]
+        }
+      ],
+      "modelType": "ConceptDescription"
+    },
+    {
+      "idShort": "Unreferenced",
+      "description": [
+        {
+          "language": "en",
+          "text": "A concept no element points to."
+        }
+      ],
+      "id": "https://example.com/cd/Unreferenced",
+      "modelType": "ConceptDescription"
+    },
+    {
+      "id": "urn:example:cd:minimal",
+      "modelType": "ConceptDescription"
+    }
+  ]
+}

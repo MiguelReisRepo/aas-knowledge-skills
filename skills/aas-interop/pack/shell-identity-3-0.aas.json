@@ -1,0 +1,107 @@
+{
+  "assetAdministrationShells": [
+    {
+      "idShort": "InteropShell",
+      "displayName": [
+        {
+          "language": "en",
+          "text": "Interop shell"
+        },
+        {
+          "language": "de",
+          "text": "Interop-Verwaltungsschale"
+        }
+      ],
+      "description": [
+        {
+          "language": "en",
+          "text": "Shell used by the interoperability test pack."
+        },
+        {
+          "language": "de",
+          "text": "Verwaltungsschale des Interop-Testpakets."
+        }
+      ],
+      "administration": {
+        "version": "2",
+        "revision": "1",
+        "templateId": "https://example.com/templates/shell/2/1"
+      },
+      "id": "https://example.com/ids/aas/interop-0001",
+      "derivedFrom": {
+        "type": "ModelReference",
+        "keys": [
+          {
+            "type": "AssetAdministrationShell",
+            "value": "https://example.com/ids/aas/interop-type-0001"
+          }
+        ]
+      },
+      "assetInformation": {
+        "assetKind": "Instance",
+        "globalAssetId": "https://example.com/ids/asset/interop-0001",
+        "specificAssetIds": [
+          {
+            "name": "serialNumber",
+            "value": "SN-0001",
+            "externalSubjectId": {
+              "type": "ExternalReference",
+              "keys": [
+                {
+                  "type": "GlobalReference",
+                  "value": "https://example.com/ids/manufacturer"
+                }
+              ]
+            }
+          },
+          {
+            "name": "manufacturerPartId",
+            "value": "MPN-42"
+          }
+        ],
+        "assetType": "https://example.com/ids/assettype/drive",
+        "defaultThumbnail": {
+          "path": "/aasx/thumbnail.png",
+          "contentType": "image/png"
+        }
+      },
+      "submodels": [
+        {
+          "type": "ModelReference",
+          "keys": [
+            {
+              "type": "Submodel",
+              "value": "https://example.com/ids/sm/interop-0001"
+            }
+          ]
+        }
+      ],
+      "modelType": "AssetAdministrationShell"
+    }
+  ],
+  "submodels": [
+    {
+      "idShort": "InteropSubmodel",
+      "id": "https://example.com/ids/sm/interop-0001",
+      "kind": "Instance",
+      "semanticId": {
+        "type": "ExternalReference",
+        "keys": [
+          {
+            "type": "GlobalReference",
+            "value": "https://example.com/sm/InteropSubmodel/1/0"
+          }
+        ]
+      },
+      "submodelElements": [
+        {
+          "idShort": "SerialNumber",
+          "valueType": "xs:string",
+          "value": "SN-0001",
+          "modelType": "Property"
+        }
+      ],
+      "modelType": "Submodel"
+    }
+  ]
+}

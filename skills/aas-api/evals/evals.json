@@ -1,0 +1,273 @@
+{
+ "skill": "aas-api",
+ "skill_version": "1.1.0",
+ "description": "Probes the IDTA-01002 Part 2 statements that the official PDFs (v3.1.2, v3.2) state literally: base64url and idShortPath encoding, Content modifiers and extent, HTTPS, the Result/Message object, generic status codes, service profile ids, ExecutionState, and the v3.2 /$signed JWS. Endpoint counts come from the OpenAPI YAML and are not probed (a count is not a quotable string).",
+ "items": [
+  {
+   "id": "aas-api-001",
+   "question": "How must an AAS identifier be encoded in an IDTA-01002 REST path, and may the encoded value end with '='?",
+   "expected_answer": "base64url-encoded (RFC 4648) from the UTF-8 bytes; base64url values shall not contain or end with '=' (no padding).",
+   "must_include": [
+    "base64url",
+    [
+     "padding",
+     "no '='",
+     "not contain or end with"
+    ]
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01002 Part 2 API (official PDF, paged text)",
+    "revision": "3.1.2",
+    "file": "idta-specs:txt/IDTA-01002-3-1-2_AAS-Specification_Part2_API.txt",
+    "page": 128,
+    "quote": "base64url-encoded values shall not contain or end with the = character (so-called 'padding') to keep them URL-safe.",
+    "section": "Design Decisions"
+   },
+   "tags": [
+    "encoding"
+   ]
+  },
+  {
+   "id": "aas-api-002",
+   "question": "Is an idShortPath in an IDTA-01002 URL base64url-encoded like an identifier?",
+   "expected_answer": "No. Identifiers are base64url-encoded; the idShortPath uses '.' and '[index]' as delimiters and must be URL-encoded (because of the square brackets), not base64url-encoded.",
+   "must_include": [
+    "URL-encoded"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01002 Part 2 API (official PDF, paged text)",
+    "revision": "3.1.2",
+    "file": "idta-specs:txt/IDTA-01002-3-1-2_AAS-Specification_Part2_API.txt",
+    "page": 128,
+    "quote": "Since an idShortPath could include square brackets like \"[index]\", the idShortPath must be URL-encoded.",
+    "section": "Design Decisions"
+   },
+   "tags": [
+    "encoding",
+    "idShortPath"
+   ]
+  },
+  {
+   "id": "aas-api-003",
+   "question": "Which path suffixes does IDTA-01002 use for the SerializationModifier 'Content', and what does Content=Normal map to?",
+   "expected_answer": "/$value, /$metadata, /$reference and /$path; Content=Normal is the path without any /$<content> suffix.",
+   "must_include": [
+    "$value",
+    "$metadata",
+    "$reference",
+    "$path"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01002 Part 2 API (official PDF, paged text)",
+    "revision": "3.1.2",
+    "file": "idta-specs:txt/IDTA-01002-3-1-2_AAS-Specification_Part2_API.txt",
+    "page": 128,
+    "quote": "this parameter is mapped to the path suffixes \"/$value\", \"/$metadata\", \"/$reference\", and \"/$path\".",
+    "section": "Design Decisions"
+   },
+   "tags": [
+    "modifiers"
+   ]
+  },
+  {
+   "id": "aas-api-004",
+   "question": "Are Blob values returned by default in IDTA-01002 responses?",
+   "expected_answer": "No. By default blobs are not part of the payload; ?extent=WithBLOBValue includes them.",
+   "must_include": [
+    "WithBLOBValue"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01002 Part 2 API (official PDF, paged text)",
+    "revision": "3.1.2",
+    "file": "idta-specs:txt/IDTA-01002-3-1-2_AAS-Specification_Part2_API.txt",
+    "page": 128,
+    "quote": "By default, blobs are not part of the payload. Using ?extent=WithBLOBValue includes blobs",
+    "section": "Design Decisions"
+   },
+   "tags": [
+    "modifiers",
+    "Blob"
+   ]
+  },
+  {
+   "id": "aas-api-005",
+   "question": "Does IDTA-01002 allow serving the HTTP/REST API over plain HTTP?",
+   "expected_answer": "No. An endpoint of the HTTP/REST API shall always use HTTPS (port 443) with an up-to-date level of encryption.",
+   "must_include": [
+    "HTTPS"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01002 Part 2 API (official PDF, paged text)",
+    "revision": "3.1.2",
+    "file": "idta-specs:txt/IDTA-01002-3-1-2_AAS-Specification_Part2_API.txt",
+    "page": 128,
+    "quote": "An endpoint of the HTTP/REST API shall always use HTTPS (Port 443) with an up-to-date level of encryption.",
+    "section": "Design Decisions"
+   },
+   "tags": [
+    "transport"
+   ]
+  },
+  {
+   "id": "aas-api-006",
+   "question": "What are the allowed values of messageType in an IDTA-01002 Result message?",
+   "expected_answer": "Info, Warning, Error and Exception (MessageTypeEnum).",
+   "must_include": [
+    "Info",
+    "Warning",
+    "Error",
+    "Exception"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01002 Part 2 API (official PDF, paged text)",
+    "revision": "3.1.2",
+    "file": "idta-specs:txt/IDTA-01002-3-1-2_AAS-Specification_Part2_API.txt",
+    "page": 120,
+    "quote": "Exception Used in case of an internal and/or unhandled exception",
+    "section": "Enumeration MessageTypeEnum"
+   },
+   "tags": [
+    "result-object"
+   ]
+  },
+  {
+   "id": "aas-api-007",
+   "question": "Which attributes of an IDTA-01002 Message are mandatory?",
+   "expected_answer": "messageType and text (cardinality 1); code, correlationId and timestamp are optional (0..1).",
+   "must_include": [
+    "messageType",
+    "text"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01002 Part 2 API (official PDF, paged text)",
+    "revision": "3.1.2",
+    "file": "idta-specs:txt/IDTA-01002-3-1-2_AAS-Specification_Part2_API.txt",
+    "page": 119,
+    "quote": "messageType The message type MessageTypeEnum 1",
+    "section": "General Result Object"
+   },
+   "tags": [
+    "result-object",
+    "cardinality"
+   ]
+  },
+  {
+   "id": "aas-api-008",
+   "question": "A server is asked for an API operation outside the service profiles it implements. Which generic status code fits, and does it carry a result object?",
+   "expected_answer": "ServerNotImplemented (HTTP 501), intended exactly for operations beyond the supported service profiles; per Table 6 it carries no result object.",
+   "must_include": [
+    "ServerNotImplemented"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01002 Part 2 API (official PDF, paged text)",
+    "revision": "3.1.2",
+    "file": "idta-specs:txt/IDTA-01002-3-1-2_AAS-Specification_Part2_API.txt",
+    "page": 119,
+    "quote": "Intended for cases where API Operations beyond the supported service profiles are requested.",
+    "section": "Table 6. Status Codes"
+   },
+   "tags": [
+    "status-codes",
+    "profiles"
+   ]
+  },
+  {
+   "id": "aas-api-009",
+   "question": "What is SSP-002 of the Submodel Service Specification in IDTA-01002 v3.1?",
+   "expected_answer": "The Submodel Service Specification Value Profile (https://admin-shell.io/aas/API/3/1/SubmodelServiceSpecification/SSP-002); SSP-001 is Full and SSP-003 is Read.",
+   "must_include": [
+    "Value Profile"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01002 Part 2 API (official PDF, paged text)",
+    "revision": "3.1.2",
+    "file": "idta-specs:txt/IDTA-01002-3-1-2_AAS-Specification_Part2_API.txt",
+    "page": 111,
+    "quote": "Specification Value Profile in version 3.1.",
+    "section": "Enumeration ServiceSpecificationProfileEnum"
+   },
+   "tags": [
+    "profiles"
+   ]
+  },
+  {
+   "id": "aas-api-010",
+   "question": "What are the execution states of an asynchronously invoked Operation in IDTA-01002?",
+   "expected_answer": "Initiated, Running, Completed, Canceled, Failed and Timeout (ExecutionState).",
+   "must_include": [
+    "Initiated",
+    "Running",
+    "Completed",
+    "Canceled",
+    "Failed",
+    "Timeout"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01002 Part 2 API (official PDF, paged text)",
+    "revision": "3.1.2",
+    "file": "idta-specs:txt/IDTA-01002-3-1-2_AAS-Specification_Part2_API.txt",
+    "page": 122,
+    "quote": "Timeout The operation has timed out due to given client or server timeout",
+    "section": "Enumeration ExecutionState"
+   },
+   "tags": [
+    "operations"
+   ]
+  },
+  {
+   "id": "aas-api-011",
+   "question": "Which signature algorithm does the IDTA-01002 v3.2 /$signed endpoint use, and where is the AAS content placed?",
+   "expected_answer": "RS256 only; the AAS JSON content is the embedded payload of the JWS (not detached).",
+   "must_include": [
+    "RS256",
+    "embedded"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01002 Part 2 API (official PDF, paged text)",
+    "revision": "3.2",
+    "file": "idta-specs:txt/IDTA-01002-3-2_SpecificationAssetAdministrationShell_Part2_API.txt",
+    "page": 77,
+    "quote": "AAS signatures include the AAS JSON content as embedded payload in the JWS.",
+    "section": "Signatures"
+   },
+   "tags": [
+    "signing",
+    "revision-specific"
+   ]
+  },
+  {
+   "id": "aas-api-012",
+   "question": "Which IDTA-01002 version introduces the /$signed endpoints, and for which objects?",
+   "expected_answer": "Version 3.2; it defines /$signed for AAS, Submodel and ConceptDescription, returning a plain text JWS. v3.1.2 has no /$signed.",
+   "must_include": [
+    "3.2",
+    "Submodel",
+    "ConceptDescription"
+   ],
+   "must_not_include": [],
+   "citation": {
+    "document": "IDTA-01002 Part 2 API (official PDF, paged text)",
+    "revision": "3.2",
+    "file": "idta-specs:txt/IDTA-01002-3-2_SpecificationAssetAdministrationShell_Part2_API.txt",
+    "page": 77,
+    "quote": "This version explains and defines new endpoints /$signed for AAS, Submodel and ConceptDescription, which provide a plain text JWS.",
+    "section": "Signatures"
+   },
+   "tags": [
+    "signing",
+    "revision-specific"
+   ]
+  }
+ ]
+}

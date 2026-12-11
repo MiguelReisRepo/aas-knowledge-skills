@@ -1,0 +1,140 @@
+{
+  "assetAdministrationShells": [
+    {
+      "idShort": "InteropShell",
+      "id": "https://example.com/ids/aas/interop-0001",
+      "assetInformation": {
+        "assetKind": "Instance",
+        "globalAssetId": "https://example.com/ids/asset/interop-0001"
+      },
+      "submodels": [
+        {
+          "type": "ModelReference",
+          "keys": [
+            {
+              "type": "Submodel",
+              "value": "https://example.com/ids/sm/interop-0001"
+            }
+          ]
+        }
+      ],
+      "modelType": "AssetAdministrationShell"
+    }
+  ],
+  "submodels": [
+    {
+      "idShort": "InteropSubmodel",
+      "id": "https://example.com/ids/sm/interop-0001",
+      "kind": "Instance",
+      "semanticId": {
+        "type": "ExternalReference",
+        "keys": [
+          {
+            "type": "GlobalReference",
+            "value": "https://example.com/sm/InteropSubmodel/1/0"
+          }
+        ]
+      },
+      "submodelElements": [
+        {
+          "idShort": "Text",
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://example.com/cd/Text"
+              }
+            ]
+          },
+          "supplementalSemanticIds": [
+            {
+              "type": "ExternalReference",
+              "keys": [
+                {
+                  "type": "GlobalReference",
+                  "value": "0173-1#02-AAO677#002"
+                }
+              ]
+            },
+            {
+              "type": "ExternalReference",
+              "keys": [
+                {
+                  "type": "GlobalReference",
+                  "value": "urn:example:supplemental:text"
+                }
+              ]
+            }
+          ],
+          "valueType": "xs:string",
+          "value": "hello",
+          "valueId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://example.com/values/hello"
+              }
+            ]
+          },
+          "modelType": "Property"
+        },
+        {
+          "idShort": "Count",
+          "valueType": "xs:int",
+          "value": "42",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "Flag",
+          "valueType": "xs:boolean",
+          "value": "true",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "Ratio",
+          "valueType": "xs:double",
+          "value": "0.125",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "Price",
+          "valueType": "xs:decimal",
+          "value": "19.99",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "Stamp",
+          "valueType": "xs:dateTime",
+          "value": "2026-01-01T12:00:00Z",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "Day",
+          "valueType": "xs:date",
+          "value": "2026-01-01",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "Link",
+          "valueType": "xs:anyURI",
+          "value": "https://example.com/doc",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "Big",
+          "valueType": "xs:long",
+          "value": "9007199254740993",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "NoValue",
+          "valueType": "xs:string",
+          "modelType": "Property"
+        }
+      ],
+      "modelType": "Submodel"
+    }
+  ]
+}

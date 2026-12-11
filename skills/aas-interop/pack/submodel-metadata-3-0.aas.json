@@ -1,0 +1,85 @@
+{
+  "assetAdministrationShells": [
+    {
+      "idShort": "InteropShell",
+      "id": "https://example.com/ids/aas/interop-0001",
+      "assetInformation": {
+        "assetKind": "Instance",
+        "globalAssetId": "https://example.com/ids/asset/interop-0001"
+      },
+      "submodels": [
+        {
+          "type": "ModelReference",
+          "keys": [
+            {
+              "type": "Submodel",
+              "value": "https://example.com/ids/sm/interop-0001"
+            }
+          ]
+        }
+      ],
+      "modelType": "AssetAdministrationShell"
+    }
+  ],
+  "submodels": [
+    {
+      "category": "PARAMETER",
+      "idShort": "InteropSubmodel",
+      "description": [
+        {
+          "language": "en",
+          "text": "Submodel used as a template."
+        },
+        {
+          "language": "fr",
+          "text": "Sous-modele utilise comme modele."
+        }
+      ],
+      "administration": {
+        "version": "1",
+        "revision": "3",
+        "templateId": "https://example.com/templates/sm/1/3"
+      },
+      "id": "https://example.com/ids/sm/interop-0001",
+      "kind": "Template",
+      "semanticId": {
+        "type": "ExternalReference",
+        "keys": [
+          {
+            "type": "GlobalReference",
+            "value": "https://example.com/sm/InteropSubmodel/1/0"
+          }
+        ]
+      },
+      "supplementalSemanticIds": [
+        {
+          "type": "ExternalReference",
+          "keys": [
+            {
+              "type": "GlobalReference",
+              "value": "urn:example:supplemental:1"
+            }
+          ]
+        },
+        {
+          "type": "ExternalReference",
+          "keys": [
+            {
+              "type": "GlobalReference",
+              "value": "urn:example:supplemental:2"
+            }
+          ]
+        }
+      ],
+      "submodelElements": [
+        {
+          "idShort": "SerialNumber",
+          "valueType": "xs:string",
+          "value": "SN-0001",
+          "modelType": "Property"
+        }
+      ],
+      "modelType": "Submodel"
+    }
+  ]
+}

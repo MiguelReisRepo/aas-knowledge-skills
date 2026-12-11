@@ -1,0 +1,85 @@
+{
+  "assetAdministrationShells": [
+    {
+      "idShort": "InteropShell",
+      "id": "https://example.com/ids/aas/interop-0001",
+      "assetInformation": {
+        "assetKind": "Instance",
+        "globalAssetId": "https://example.com/ids/asset/interop-0001"
+      },
+      "submodels": [
+        {
+          "type": "ModelReference",
+          "keys": [
+            {
+              "type": "Submodel",
+              "value": "https://example.com/ids/sm/interop-0001"
+            }
+          ]
+        }
+      ],
+      "modelType": "AssetAdministrationShell"
+    }
+  ],
+  "submodels": [
+    {
+      "idShort": "InteropSubmodel",
+      "id": "https://example.com/ids/sm/interop-0001",
+      "kind": "Instance",
+      "semanticId": {
+        "type": "ExternalReference",
+        "keys": [
+          {
+            "type": "GlobalReference",
+            "value": "https://example.com/sm/InteropSubmodel/1/0"
+          }
+        ]
+      },
+      "submodelElements": [
+        {
+          "idShort": "Calibrate",
+          "inputVariables": [
+            {
+              "value": {
+                "idShort": "Offset",
+                "valueType": "xs:double",
+                "value": "0.1",
+                "modelType": "Property"
+              }
+            },
+            {
+              "value": {
+                "idShort": "Mode",
+                "valueType": "xs:string",
+                "value": "fast",
+                "modelType": "Property"
+              }
+            }
+          ],
+          "outputVariables": [
+            {
+              "value": {
+                "idShort": "Result",
+                "valueType": "xs:boolean",
+                "value": "true",
+                "modelType": "Property"
+              }
+            }
+          ],
+          "inoutputVariables": [
+            {
+              "value": {
+                "idShort": "Counter",
+                "valueType": "xs:int",
+                "value": "7",
+                "modelType": "Property"
+              }
+            }
+          ],
+          "modelType": "Operation"
+        }
+      ],
+      "modelType": "Submodel"
+    }
+  ]
+}

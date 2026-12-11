@@ -1,0 +1,197 @@
+{
+  "assetAdministrationShells": [
+    {
+      "idShort": "InteropShell",
+      "id": "https://example.com/ids/aas/interop-0001",
+      "assetInformation": {
+        "assetKind": "Instance",
+        "globalAssetId": "https://example.com/ids/asset/interop-0001"
+      },
+      "submodels": [
+        {
+          "type": "ModelReference",
+          "keys": [
+            {
+              "type": "Submodel",
+              "value": "https://example.com/ids/sm/interop-0001"
+            }
+          ]
+        }
+      ],
+      "modelType": "AssetAdministrationShell"
+    }
+  ],
+  "submodels": [
+    {
+      "idShort": "InteropSubmodel",
+      "id": "https://example.com/ids/sm/interop-0001",
+      "kind": "Instance",
+      "semanticId": {
+        "type": "ExternalReference",
+        "keys": [
+          {
+            "type": "GlobalReference",
+            "value": "https://example.com/sm/InteropSubmodel/1/0"
+          }
+        ]
+      },
+      "submodelElements": [
+        {
+          "idShort": "RatedVoltage",
+          "semanticId": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://example.com/cd/RatedVoltage"
+              }
+            ]
+          },
+          "embeddedDataSpecifications": [
+            {
+              "dataSpecification": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0"
+                  }
+                ]
+              },
+              "dataSpecificationContent": {
+                "preferredName": [
+                  {
+                    "language": "en",
+                    "text": "Rated voltage"
+                  },
+                  {
+                    "language": "de",
+                    "text": "Nennspannung"
+                  }
+                ],
+                "unit": "V",
+                "dataType": "REAL_MEASURE",
+                "definition": [
+                  {
+                    "language": "en",
+                    "text": "Voltage the device is designed for."
+                  },
+                  {
+                    "language": "de",
+                    "text": "Spannung, fuer die das Geraet ausgelegt ist."
+                  }
+                ],
+                "modelType": "DataSpecificationIec61360"
+              }
+            }
+          ],
+          "valueType": "xs:double",
+          "value": "230",
+          "modelType": "Property"
+        }
+      ],
+      "modelType": "Submodel"
+    }
+  ],
+  "conceptDescriptions": [
+    {
+      "idShort": "RatedVoltage",
+      "id": "https://example.com/cd/RatedVoltage",
+      "embeddedDataSpecifications": [
+        {
+          "dataSpecification": {
+            "type": "ExternalReference",
+            "keys": [
+              {
+                "type": "GlobalReference",
+                "value": "https://admin-shell.io/DataSpecificationTemplates/DataSpecificationIec61360/3/0"
+              }
+            ]
+          },
+          "dataSpecificationContent": {
+            "preferredName": [
+              {
+                "language": "en",
+                "text": "Rated voltage"
+              },
+              {
+                "language": "de",
+                "text": "Nennspannung"
+              }
+            ],
+            "shortName": [
+              {
+                "language": "en",
+                "text": "U_rated"
+              },
+              {
+                "language": "de",
+                "text": "U_nenn"
+              }
+            ],
+            "unit": "V",
+            "unitId": {
+              "type": "ExternalReference",
+              "keys": [
+                {
+                  "type": "GlobalReference",
+                  "value": "https://example.com/units/volt"
+                }
+              ]
+            },
+            "sourceOfDefinition": "Example dictionary 2026",
+            "symbol": "U",
+            "dataType": "REAL_MEASURE",
+            "definition": [
+              {
+                "language": "en",
+                "text": "Voltage the device is designed for."
+              },
+              {
+                "language": "de",
+                "text": "Spannung, fuer die das Geraet ausgelegt ist."
+              }
+            ],
+            "valueFormat": "NR2..3.1",
+            "valueList": {
+              "valueReferencePairs": [
+                {
+                  "value": "230",
+                  "valueId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://example.com/values/230V"
+                      }
+                    ]
+                  }
+                },
+                {
+                  "value": "400",
+                  "valueId": {
+                    "type": "ExternalReference",
+                    "keys": [
+                      {
+                        "type": "GlobalReference",
+                        "value": "https://example.com/values/400V"
+                      }
+                    ]
+                  }
+                }
+              ]
+            },
+            "levelType": {
+              "min": false,
+              "nom": true,
+              "typ": false,
+              "max": true
+            },
+            "modelType": "DataSpecificationIec61360"
+          }
+        }
+      ],
+      "modelType": "ConceptDescription"
+    }
+  ]
+}

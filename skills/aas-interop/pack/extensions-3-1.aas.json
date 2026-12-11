@@ -1,0 +1,90 @@
+{
+  "assetAdministrationShells": [
+    {
+      "extensions": [
+        {
+          "name": "vendor:workflow",
+          "valueType": "xs:string",
+          "value": "approved"
+        }
+      ],
+      "idShort": "InteropShell",
+      "id": "https://example.com/ids/aas/interop-0001",
+      "assetInformation": {
+        "assetKind": "Instance",
+        "globalAssetId": "https://example.com/ids/asset/interop-0001"
+      },
+      "submodels": [
+        {
+          "type": "ModelReference",
+          "keys": [
+            {
+              "type": "Submodel",
+              "value": "https://example.com/ids/sm/interop-0001"
+            }
+          ]
+        }
+      ],
+      "modelType": "AssetAdministrationShell"
+    }
+  ],
+  "submodels": [
+    {
+      "extensions": [
+        {
+          "name": "vendor:revisionNote",
+          "valueType": "xs:string",
+          "value": "imported from ERP"
+        }
+      ],
+      "idShort": "InteropSubmodel",
+      "id": "https://example.com/ids/sm/interop-0001",
+      "kind": "Instance",
+      "semanticId": {
+        "type": "ExternalReference",
+        "keys": [
+          {
+            "type": "GlobalReference",
+            "value": "https://example.com/sm/InteropSubmodel/1/0"
+          }
+        ]
+      },
+      "submodelElements": [
+        {
+          "extensions": [
+            {
+              "semanticId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "https://example.com/ext/origin"
+                  }
+                ]
+              },
+              "name": "vendor:origin",
+              "valueType": "xs:string",
+              "value": "measured",
+              "refersTo": [
+                {
+                  "type": "ModelReference",
+                  "keys": [
+                    {
+                      "type": "Submodel",
+                      "value": "https://example.com/ids/sm/interop-0001"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "idShort": "Voltage",
+          "valueType": "xs:double",
+          "value": "230",
+          "modelType": "Property"
+        }
+      ],
+      "modelType": "Submodel"
+    }
+  ]
+}

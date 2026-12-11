@@ -1,0 +1,1816 @@
+{
+ "pack": "aas-interop test pack",
+ "version": "1.0.0",
+ "revisions": [
+  "3.0",
+  "3.1"
+ ],
+ "formats": [
+  "json",
+  "xml",
+  "aasx"
+ ],
+ "features": [
+  {
+   "key": "baseline",
+   "title": "Baseline document",
+   "exercises": "One shell, one submodel, one string Property: tells whether a tool reads this revision and format at all"
+  },
+  {
+   "key": "shell-identity",
+   "title": "Shell and asset identity",
+   "exercises": "Single shell with displayName/description, administration (version, revision, templateId), assetInformation with assetType, specificAssetIds with externalSubjectId, derivedFrom (to a shell outside the file), defaultThumbnail"
+  },
+  {
+   "key": "submodel-metadata",
+   "title": "Submodel metadata",
+   "exercises": "Submodel kind Template, semanticId with supplementalSemanticIds, administration, category, submodel-level description"
+  },
+  {
+   "key": "lang-strings",
+   "title": "Multi-language texts",
+   "exercises": "description and displayName in four languages on elements, a language tag with region (de-CH)"
+  },
+  {
+   "key": "property",
+   "title": "Property value types",
+   "exercises": "Property with xs:string, xs:int, xs:boolean, xs:double, xs:decimal, xs:dateTime, xs:date, xs:anyURI, xs:long; valueId; semanticId with supplementalSemanticIds (the ECLASS pairing IDTA templates use); empty value"
+  },
+  {
+   "key": "multilanguage-property",
+   "title": "MultiLanguageProperty",
+   "exercises": "MLP with en, de, fr, pt, zh-Hans values and a valueId"
+  },
+  {
+   "key": "range",
+   "title": "Range",
+   "exercises": "Range with min and max, and a Range with min only"
+  },
+  {
+   "key": "blob",
+   "title": "Blob",
+   "exercises": "Blob with contentType and base64 value"
+  },
+  {
+   "key": "file",
+   "title": "File and supplementary file",
+   "exercises": "File pointing to a supplementary part in the package, and a File with an external https URL"
+  },
+  {
+   "key": "reference-element",
+   "title": "ReferenceElement and ModelReference chains",
+   "exercises": "ModelReference Submodel > SubmodelElementCollection > Property, ModelReference to a ConceptDescription, ExternalReference with referredSemanticId"
+  },
+  {
+   "key": "relationship",
+   "title": "Relationship elements",
+   "exercises": "RelationshipElement and AnnotatedRelationshipElement with annotations"
+  },
+  {
+   "key": "entity",
+   "title": "Entity statements",
+   "exercises": "SelfManagedEntity with globalAssetId and statements holding a nested CoManagedEntity with its own statements; a SelfManagedEntity identified by specificAssetIds only"
+  },
+  {
+   "key": "collection",
+   "title": "Nested SubmodelElementCollections",
+   "exercises": "SubmodelElementCollection three levels deep, and an empty one"
+  },
+  {
+   "key": "list",
+   "title": "SubmodelElementLists",
+   "exercises": "SML of Property (orderRelevant, valueTypeListElement, semanticIdListElement), SML of SMC, SML of SML, empty SML"
+  },
+  {
+   "key": "operation",
+   "title": "Operation",
+   "exercises": "Operation with input, output and inoutput variables"
+  },
+  {
+   "key": "capability",
+   "title": "Capability",
+   "exercises": "Capability element with semanticId"
+  },
+  {
+   "key": "basic-event",
+   "title": "BasicEventElement",
+   "exercises": "BasicEventElement with observed, direction, state, messageTopic, messageBroker, lastUpdate, minInterval, maxInterval"
+  },
+  {
+   "key": "qualifiers",
+   "title": "Qualifiers",
+   "exercises": "Qualifiers of kind ConceptQualifier, ValueQualifier, TemplateQualifier with valueType, value, valueId and semanticId, on a submodel and on elements"
+  },
+  {
+   "key": "extensions",
+   "title": "Extensions",
+   "exercises": "Extensions with name, valueType, value, semanticId and refersTo on a shell, a submodel and an element"
+  },
+  {
+   "key": "eds-iec61360",
+   "title": "Embedded data specifications (IEC 61360)",
+   "exercises": "IEC 61360 content with preferredName, shortName, unit, unitId, sourceOfDefinition, symbol, dataType, definition, valueFormat, valueList, levelType, value; on a ConceptDescription and on an element"
+  },
+  {
+   "key": "concept-descriptions",
+   "title": "ConceptDescriptions",
+   "exercises": "Several ConceptDescriptions with isCaseOf, category, displayName, administration"
+  },
+  {
+   "key": "multiple-shells",
+   "title": "Multiple shells",
+   "exercises": "Two shells and three submodels in one environment, with shell-to-submodel references"
+  },
+  {
+   "key": "package-json-spec",
+   "title": "AASX with a JSON spec part",
+   "exercises": "Package whose only aas-spec part is AAS JSON (Part 5 allows XML or JSON), with a supplementary file"
+  },
+  {
+   "key": "package-dual-spec",
+   "title": "AASX with XML and JSON spec parts",
+   "exercises": "Package holding the same environment as XML and as JSON, each with its aas-suppl relationship"
+  },
+  {
+   "key": "package-www-relationships",
+   "title": "AASX with deprecated relationship IRIs",
+   "exercises": "Package using the http://www.admin-shell.io/aasx/relationships/ IRIs, deprecated by Part 5 v3.1 but found in packages written by older tools"
+  }
+ ],
+ "files": [
+  {
+   "file": "baseline-3-0.aas.json",
+   "feature": "baseline",
+   "revision": "3.0",
+   "format": "json",
+   "sha256": "d996a2f6de7350e5d96c74947ec7054ac3f3aa15004af0e62e91716086502e59",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "baseline-3-0.aas.xml",
+   "feature": "baseline",
+   "revision": "3.0",
+   "format": "xml",
+   "sha256": "781e1469aa55b18438a54703a4abaf61b05923e3f0a4988af4c89d2c14a81df9",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "baseline-3-0.aasx",
+   "feature": "baseline",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "95f933d5230bf5a78cbef4815e785da49d8321c8791207ae1fc311fd4daf3958",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "baseline-3-1.aas.json",
+   "feature": "baseline",
+   "revision": "3.1",
+   "format": "json",
+   "sha256": "d996a2f6de7350e5d96c74947ec7054ac3f3aa15004af0e62e91716086502e59",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "baseline-3-1.aas.xml",
+   "feature": "baseline",
+   "revision": "3.1",
+   "format": "xml",
+   "sha256": "e74feb5023effdb889b3ce649ee95163e7404764f238067eb825cc2a788b683f",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "baseline-3-1.aasx",
+   "feature": "baseline",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "152fbc37493a6dc9fc75aac563876d33d05548328a05755d613cd872f06dfa23",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "shell-identity-3-0.aas.json",
+   "feature": "shell-identity",
+   "revision": "3.0",
+   "format": "json",
+   "sha256": "633e2fdbc3c494e275c16ea6a641997bbc233bf3507b8f7eb942c0018ad908f2",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "shell-identity-3-0.aas.xml",
+   "feature": "shell-identity",
+   "revision": "3.0",
+   "format": "xml",
+   "sha256": "0da079d01ad28761b67f47217bd17aec0e69ced5805a0d4cecdc4b72cd1558eb",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "shell-identity-3-0.aasx",
+   "feature": "shell-identity",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "7cd7824e7c68806dd2432df380ccb86d28e3e05335a44a195498c5b84b73d02e",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": "/aasx/thumbnail.png"
+  },
+  {
+   "file": "shell-identity-3-1.aas.json",
+   "feature": "shell-identity",
+   "revision": "3.1",
+   "format": "json",
+   "sha256": "633e2fdbc3c494e275c16ea6a641997bbc233bf3507b8f7eb942c0018ad908f2",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "shell-identity-3-1.aas.xml",
+   "feature": "shell-identity",
+   "revision": "3.1",
+   "format": "xml",
+   "sha256": "a548d5ca1decb8223ea50f34aee6869b8c746037697478a972cedd580785f7fc",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "shell-identity-3-1.aasx",
+   "feature": "shell-identity",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "dc699e7842e67dae1cd117e80ff291cecb47cc3080d386af1ac34a65b58f16f0",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": "/aasx/thumbnail.png"
+  },
+  {
+   "file": "submodel-metadata-3-0.aas.json",
+   "feature": "submodel-metadata",
+   "revision": "3.0",
+   "format": "json",
+   "sha256": "7b972bf975c0dcc8862ef68532901db1a3d48e9a620c86fc6d30be317bff1248",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "submodel-metadata-3-0.aas.xml",
+   "feature": "submodel-metadata",
+   "revision": "3.0",
+   "format": "xml",
+   "sha256": "02480a3eac344ca16557cd7dbdc0a777891a0471c51692299d77d59ccb8651b0",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "submodel-metadata-3-0.aasx",
+   "feature": "submodel-metadata",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "30b5be5b3e19e85e9d39b28d7e7c2e89c356daa2c2d8feb912019473a797596d",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "submodel-metadata-3-1.aas.json",
+   "feature": "submodel-metadata",
+   "revision": "3.1",
+   "format": "json",
+   "sha256": "7b972bf975c0dcc8862ef68532901db1a3d48e9a620c86fc6d30be317bff1248",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "submodel-metadata-3-1.aas.xml",
+   "feature": "submodel-metadata",
+   "revision": "3.1",
+   "format": "xml",
+   "sha256": "f32edca970694cc5e35a3cd7a5ed3dcac1e41d600c7d950fecd01b993c261ab7",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "submodel-metadata-3-1.aasx",
+   "feature": "submodel-metadata",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "424b08e67272394034ba8b64fcd5a4aad3bb249597aef9159b6d07e05fbe1bf8",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "lang-strings-3-0.aas.json",
+   "feature": "lang-strings",
+   "revision": "3.0",
+   "format": "json",
+   "sha256": "a2ceaf25a1b4bf420f2254614eb44d80a2a96877ecfde87e5c520fcd7e243d0a",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "lang-strings-3-0.aas.xml",
+   "feature": "lang-strings",
+   "revision": "3.0",
+   "format": "xml",
+   "sha256": "f6907ba0f458f58e1d0b8bfe72e5b5a63b90be2498cc0f7d79807d7f5d46ac86",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "lang-strings-3-0.aasx",
+   "feature": "lang-strings",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "80a0919450392bb840a3c9c8e7cecb9da465e2d22fa14e9360aec7070bec9030",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "lang-strings-3-1.aas.json",
+   "feature": "lang-strings",
+   "revision": "3.1",
+   "format": "json",
+   "sha256": "a2ceaf25a1b4bf420f2254614eb44d80a2a96877ecfde87e5c520fcd7e243d0a",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "lang-strings-3-1.aas.xml",
+   "feature": "lang-strings",
+   "revision": "3.1",
+   "format": "xml",
+   "sha256": "7f399b745dba0531c55bb98fe1de2519db85f2cfd7852a188310e3fdf0641c31",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "lang-strings-3-1.aasx",
+   "feature": "lang-strings",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "e8087cfbb8f3404fcbb80f6651ad1593fffd36db8db55f11cf6918416bd94872",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "property-3-0.aas.json",
+   "feature": "property",
+   "revision": "3.0",
+   "format": "json",
+   "sha256": "281a3ccba17df47a349dabdc88e478bb2094422607b7acb4432dc247bdd5f674",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "property-3-0.aas.xml",
+   "feature": "property",
+   "revision": "3.0",
+   "format": "xml",
+   "sha256": "0ae9b3405eddcbed9df3f778de3da669bc0bfa856c064ffdd569662e181a0ed6",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "property-3-0.aasx",
+   "feature": "property",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "0f108ed6c47f1513e38be6b479d72e48e893aebca59a1a308b6bc1f205a213b8",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "property-3-1.aas.json",
+   "feature": "property",
+   "revision": "3.1",
+   "format": "json",
+   "sha256": "281a3ccba17df47a349dabdc88e478bb2094422607b7acb4432dc247bdd5f674",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "property-3-1.aas.xml",
+   "feature": "property",
+   "revision": "3.1",
+   "format": "xml",
+   "sha256": "c9625e08c8151b17424920d799a4448e5670c9f008a783105e59eb6f23cd7edb",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "property-3-1.aasx",
+   "feature": "property",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "945f737f48b58afea32d291b8e9d09d3ac9b2dfd34685d19878dab5b065233b8",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "multilanguage-property-3-0.aas.json",
+   "feature": "multilanguage-property",
+   "revision": "3.0",
+   "format": "json",
+   "sha256": "fbdc53972b89dc81ae742893c51f1a83533454e39af6325ef1a8bb329f6aac63",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "multilanguage-property-3-0.aas.xml",
+   "feature": "multilanguage-property",
+   "revision": "3.0",
+   "format": "xml",
+   "sha256": "7ae1ba76ce38815d8b36de394e41cd0b35ec7601a3930202f02ac3a672cb161e",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "multilanguage-property-3-0.aasx",
+   "feature": "multilanguage-property",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "853ce7ef7b9220b6e3fa5d14143b6446feb6317591521fac687283277a816ae1",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "multilanguage-property-3-1.aas.json",
+   "feature": "multilanguage-property",
+   "revision": "3.1",
+   "format": "json",
+   "sha256": "fbdc53972b89dc81ae742893c51f1a83533454e39af6325ef1a8bb329f6aac63",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "multilanguage-property-3-1.aas.xml",
+   "feature": "multilanguage-property",
+   "revision": "3.1",
+   "format": "xml",
+   "sha256": "d68eef83687c9e8cb229e5d0e72dce6c00737f8d40661773ecd4e78fb25cb185",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "multilanguage-property-3-1.aasx",
+   "feature": "multilanguage-property",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "f1b4fcb00d48064414cb5bf32e9c5585b4adab8186da599283478de64ceae5a8",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "range-3-0.aas.json",
+   "feature": "range",
+   "revision": "3.0",
+   "format": "json",
+   "sha256": "f23873199d90af5c978d03606b25801bddeacf94ec2a6da7a1f8f1384664b23f",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "range-3-0.aas.xml",
+   "feature": "range",
+   "revision": "3.0",
+   "format": "xml",
+   "sha256": "1570f9fc7d764a1a080f6d43af94572767eeb5b3200d32229460c50c7ffb3b1f",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "range-3-0.aasx",
+   "feature": "range",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "dad48a966bb5dbae696409b2e1b89f4d18842e11806e21b8e557d20ff645e235",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "range-3-1.aas.json",
+   "feature": "range",
+   "revision": "3.1",
+   "format": "json",
+   "sha256": "f23873199d90af5c978d03606b25801bddeacf94ec2a6da7a1f8f1384664b23f",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "range-3-1.aas.xml",
+   "feature": "range",
+   "revision": "3.1",
+   "format": "xml",
+   "sha256": "005c06ad791a19659b8cf82aba78911fc5040f8afca762eb2e4594055dc7165c",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "range-3-1.aasx",
+   "feature": "range",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "f8cd952c61b3d8400543d2d1e5769661f95ef6a7ec45b13f881a7f730dce062c",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "blob-3-0.aas.json",
+   "feature": "blob",
+   "revision": "3.0",
+   "format": "json",
+   "sha256": "2fe52e3b0ff13e78a3c9ea770312fc2a32ce6291074256d1ec119ef3020af49f",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "blob-3-0.aas.xml",
+   "feature": "blob",
+   "revision": "3.0",
+   "format": "xml",
+   "sha256": "cee4443b8488d223c169d599d13240846af21c5163e38c128735155cdaabdfff",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "blob-3-0.aasx",
+   "feature": "blob",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "dc3529cdb1bc7ce9554895f1f5ebef2e03eb297fef9afaeb08911b830fb024e5",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "blob-3-1.aas.json",
+   "feature": "blob",
+   "revision": "3.1",
+   "format": "json",
+   "sha256": "2fe52e3b0ff13e78a3c9ea770312fc2a32ce6291074256d1ec119ef3020af49f",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "blob-3-1.aas.xml",
+   "feature": "blob",
+   "revision": "3.1",
+   "format": "xml",
+   "sha256": "bc682c062b35396b6aab126ea463ddcc45cf864fc4a524d71d688c28da153685",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "blob-3-1.aasx",
+   "feature": "blob",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "7eca4b1900dcf6831cbf6c26189308eccd069be38919f3a924511f1dc83cc428",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "file-3-0.aas.json",
+   "feature": "file",
+   "revision": "3.0",
+   "format": "json",
+   "sha256": "b454bd7c2b90f7b6d798ba2fbc911b6d4dc930a86e1352ac5eb5b06408192be5",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "file-3-0.aas.xml",
+   "feature": "file",
+   "revision": "3.0",
+   "format": "xml",
+   "sha256": "d6a05045811390843bbf490ab811b80decd89adf7cbe4e20966f2ea9150a6c21",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "file-3-0.aasx",
+   "feature": "file",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "a0245cc17bd328dd48d4c8461290af0ce8c8d587935493a412c9d1cecdbabb52",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [
+    "/aasx/files/datasheet.pdf"
+   ],
+   "thumbnail": null
+  },
+  {
+   "file": "file-3-1.aas.json",
+   "feature": "file",
+   "revision": "3.1",
+   "format": "json",
+   "sha256": "b454bd7c2b90f7b6d798ba2fbc911b6d4dc930a86e1352ac5eb5b06408192be5",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "file-3-1.aas.xml",
+   "feature": "file",
+   "revision": "3.1",
+   "format": "xml",
+   "sha256": "467e14d41e69f45c90213e37938b5a018f6d80b0b2cbc9d4b89ace4939163c10",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "file-3-1.aasx",
+   "feature": "file",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "ebbf80709bd48998194f51d8836190087550f4fc24bf6f7bb6249ee6e3665315",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [
+    "/aasx/files/datasheet.pdf"
+   ],
+   "thumbnail": null
+  },
+  {
+   "file": "reference-element-3-0.aas.json",
+   "feature": "reference-element",
+   "revision": "3.0",
+   "format": "json",
+   "sha256": "5bf602cfc247bb108dfd423274f1fa4370e68592b644d52c7a1cb2a025380aa8",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "reference-element-3-0.aas.xml",
+   "feature": "reference-element",
+   "revision": "3.0",
+   "format": "xml",
+   "sha256": "7545242dacd13ffea24a87d9480ebd0a1dd9f388dd8eaa67985a94de6c09f034",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "reference-element-3-0.aasx",
+   "feature": "reference-element",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "8100fb3da1dac37c57827e9ee01cdb816356572bcbecb34857848a8cf89d18c3",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "reference-element-3-1.aas.json",
+   "feature": "reference-element",
+   "revision": "3.1",
+   "format": "json",
+   "sha256": "5bf602cfc247bb108dfd423274f1fa4370e68592b644d52c7a1cb2a025380aa8",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "reference-element-3-1.aas.xml",
+   "feature": "reference-element",
+   "revision": "3.1",
+   "format": "xml",
+   "sha256": "9f2ec1e74db87a167e2ab37b9c4dd191bbc92008f2e8980c99eaf18bd84b40c2",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "reference-element-3-1.aasx",
+   "feature": "reference-element",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "fce58571c422a87826a0db1fb41fb30a54c435dddf5b5abbe8392bab92756441",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "relationship-3-0.aas.json",
+   "feature": "relationship",
+   "revision": "3.0",
+   "format": "json",
+   "sha256": "f958b925d66a805f7695b626ffabbb98585e4f4e829fced4a12a17229e3ce14a",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "relationship-3-0.aas.xml",
+   "feature": "relationship",
+   "revision": "3.0",
+   "format": "xml",
+   "sha256": "85d0374fe673e9a9772aa33d94c92faa2b79eba4260398e091dd7eb4b11b7a4b",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "relationship-3-0.aasx",
+   "feature": "relationship",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "9fb4dc2538c4ca232e1271fe1f3893f407a41b3094a31216664fe47a20e9f7d4",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "relationship-3-1.aas.json",
+   "feature": "relationship",
+   "revision": "3.1",
+   "format": "json",
+   "sha256": "f958b925d66a805f7695b626ffabbb98585e4f4e829fced4a12a17229e3ce14a",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "relationship-3-1.aas.xml",
+   "feature": "relationship",
+   "revision": "3.1",
+   "format": "xml",
+   "sha256": "3bb2087d0a10ecba7dded4efe9d682f681763ce42053732d2ad1e3d466a45118",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "relationship-3-1.aasx",
+   "feature": "relationship",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "71bb0b0c233cf37e143f714545b31b5aff3e67aac0505cc9c9625863d529b535",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "entity-3-0.aas.json",
+   "feature": "entity",
+   "revision": "3.0",
+   "format": "json",
+   "sha256": "d6e595b554891575201e49a3ee4da79e104355b795f6c1f44361911beaf4d973",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "entity-3-0.aas.xml",
+   "feature": "entity",
+   "revision": "3.0",
+   "format": "xml",
+   "sha256": "a91dedc54577d2e4be15fe4a70a9311a0fe409165ca14c6c04147b7110f6380c",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "entity-3-0.aasx",
+   "feature": "entity",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "5a7b78fe52f7920ae20264227981de2333206fc06ae5ae24aab44388823b013c",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "entity-3-1.aas.json",
+   "feature": "entity",
+   "revision": "3.1",
+   "format": "json",
+   "sha256": "d6e595b554891575201e49a3ee4da79e104355b795f6c1f44361911beaf4d973",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "entity-3-1.aas.xml",
+   "feature": "entity",
+   "revision": "3.1",
+   "format": "xml",
+   "sha256": "34a9e5169d0a10c6b78144545853e90b1c1d55ee502e9fb0fb3e5a661a7a26fa",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "entity-3-1.aasx",
+   "feature": "entity",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "92f8c314891e38da382b9f0a92a9ec847da28259f8528dac16a7b3a18e274866",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "collection-3-0.aas.json",
+   "feature": "collection",
+   "revision": "3.0",
+   "format": "json",
+   "sha256": "41f84107cc27a73e3dfe97948a06199daaead9e13a981655e623317c66b948b8",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "collection-3-0.aas.xml",
+   "feature": "collection",
+   "revision": "3.0",
+   "format": "xml",
+   "sha256": "eebededae9c0fefd969711fac08143388735a80321ecf8536555229f8446238c",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "collection-3-0.aasx",
+   "feature": "collection",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "4c7de136e839df372145eb2ca411db3add827ccdc45a81a11ab7810ab5bd8c69",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "collection-3-1.aas.json",
+   "feature": "collection",
+   "revision": "3.1",
+   "format": "json",
+   "sha256": "41f84107cc27a73e3dfe97948a06199daaead9e13a981655e623317c66b948b8",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "collection-3-1.aas.xml",
+   "feature": "collection",
+   "revision": "3.1",
+   "format": "xml",
+   "sha256": "5d305264cece8fac34a8e7582a9f395b91cc2d8c9a19df2e734011b245f1dbab",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "collection-3-1.aasx",
+   "feature": "collection",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "1873ead9f5b7de81067366d1463ef137ad71d23155e3a3b3a5d03352ebf9ccad",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "list-3-0.aas.json",
+   "feature": "list",
+   "revision": "3.0",
+   "format": "json",
+   "sha256": "0c476c95d088c99d738628d7109093924a0bea66b472c35dfa087783737b0133",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "list-3-0.aas.xml",
+   "feature": "list",
+   "revision": "3.0",
+   "format": "xml",
+   "sha256": "bd6f9a6fd45fff6c5f14dc7ce15704a99eb35e201ecf9ca93794799ec68e0576",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "list-3-0.aasx",
+   "feature": "list",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "fb06ba30991ee4b3a5c026340229cd9d9582cd7da4afe5beed405f55a666e751",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "list-3-1.aas.json",
+   "feature": "list",
+   "revision": "3.1",
+   "format": "json",
+   "sha256": "0c476c95d088c99d738628d7109093924a0bea66b472c35dfa087783737b0133",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "list-3-1.aas.xml",
+   "feature": "list",
+   "revision": "3.1",
+   "format": "xml",
+   "sha256": "d0ec770900d720c2595f75fee2fdddc07ee40f329dfa9c87feca076531218d12",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "list-3-1.aasx",
+   "feature": "list",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "8d73c845ec614388128485d5c734750ffc9209ec409340861cf3390e1961d8ef",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "operation-3-0.aas.json",
+   "feature": "operation",
+   "revision": "3.0",
+   "format": "json",
+   "sha256": "6881df625fa796d36c2854a46840331aa62cc829dbd9b439c0eaab9b0f0636be",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "operation-3-0.aas.xml",
+   "feature": "operation",
+   "revision": "3.0",
+   "format": "xml",
+   "sha256": "e6749d7eba6a52f7e5c1bcf981228631f36dcb547b094c5ca9b3a3e791199522",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "operation-3-0.aasx",
+   "feature": "operation",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "e94112ac721721be9683886e1c852e9c479c144c109816a37f392ac5f63a1812",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "operation-3-1.aas.json",
+   "feature": "operation",
+   "revision": "3.1",
+   "format": "json",
+   "sha256": "6881df625fa796d36c2854a46840331aa62cc829dbd9b439c0eaab9b0f0636be",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "operation-3-1.aas.xml",
+   "feature": "operation",
+   "revision": "3.1",
+   "format": "xml",
+   "sha256": "0c525a269083b967e9e29b2c06d65b0f012bd2ef2ad98b1a7d1e3f3a508fb9ad",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "operation-3-1.aasx",
+   "feature": "operation",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "9af683cbb3968bf11e1a604269a3dd65ccd063a51fd4643f39c6673ce8a5fd52",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "capability-3-0.aas.json",
+   "feature": "capability",
+   "revision": "3.0",
+   "format": "json",
+   "sha256": "8d03432774b9d76f035fdfaabc079817967cbfe6d6e7fd6fc5dbe5088ad3e2c4",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "capability-3-0.aas.xml",
+   "feature": "capability",
+   "revision": "3.0",
+   "format": "xml",
+   "sha256": "e92d218233816774282a9729987efd5272a58c82489c057fea19a0d0e560128f",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "capability-3-0.aasx",
+   "feature": "capability",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "9d2a7c783b8b66928771213879cff7b4400b9dc753dde091f58b0bc431e953aa",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "capability-3-1.aas.json",
+   "feature": "capability",
+   "revision": "3.1",
+   "format": "json",
+   "sha256": "8d03432774b9d76f035fdfaabc079817967cbfe6d6e7fd6fc5dbe5088ad3e2c4",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "capability-3-1.aas.xml",
+   "feature": "capability",
+   "revision": "3.1",
+   "format": "xml",
+   "sha256": "8af4ab3f3f593a74892689bc8687a59d9fdbb5518383952ab813b08eac5ecdc0",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "capability-3-1.aasx",
+   "feature": "capability",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "f0357fe02c44b2221a9d0aaa2fb7d29374147d2aa4ed5136134a59684aedc1f8",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "basic-event-3-0.aas.json",
+   "feature": "basic-event",
+   "revision": "3.0",
+   "format": "json",
+   "sha256": "05225392728ea22914614f6faa68d5114fee3055bb189da38118022cde2abcaa",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "basic-event-3-0.aas.xml",
+   "feature": "basic-event",
+   "revision": "3.0",
+   "format": "xml",
+   "sha256": "453cf2f3209d32809a9249fb8d0638adfb30bae31fcd29b0801be2b4474fb4d7",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "basic-event-3-0.aasx",
+   "feature": "basic-event",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "d9147a6fad63fa728ecf89b4bc7381d856405f21e54627dd2d73a7ac63acf452",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "basic-event-3-1.aas.json",
+   "feature": "basic-event",
+   "revision": "3.1",
+   "format": "json",
+   "sha256": "05225392728ea22914614f6faa68d5114fee3055bb189da38118022cde2abcaa",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "basic-event-3-1.aas.xml",
+   "feature": "basic-event",
+   "revision": "3.1",
+   "format": "xml",
+   "sha256": "40f718f96f50189616fa8b88fc7d19bc3eb4db2002cdcfe1d0f308b57d330169",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "basic-event-3-1.aasx",
+   "feature": "basic-event",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "a77d65955e3985e84c4651a160e6d1bfe582244fc6e8121347830eb66d02d663",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "qualifiers-3-0.aas.json",
+   "feature": "qualifiers",
+   "revision": "3.0",
+   "format": "json",
+   "sha256": "a7f6a072b1eddd857531b9b797554ae38c515185d38ca13bb78266d01ee31041",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "qualifiers-3-0.aas.xml",
+   "feature": "qualifiers",
+   "revision": "3.0",
+   "format": "xml",
+   "sha256": "57fed58f72f09829fdf9b7189e42895fd8ebdf3e1144ffa04c0087030654d847",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "qualifiers-3-0.aasx",
+   "feature": "qualifiers",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "1f3f5eabebb60ac5a9f75e31236e581fb5c0539cf4d5b48bd306954301e69de3",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "qualifiers-3-1.aas.json",
+   "feature": "qualifiers",
+   "revision": "3.1",
+   "format": "json",
+   "sha256": "a7f6a072b1eddd857531b9b797554ae38c515185d38ca13bb78266d01ee31041",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "qualifiers-3-1.aas.xml",
+   "feature": "qualifiers",
+   "revision": "3.1",
+   "format": "xml",
+   "sha256": "21c1b59e8f40797ef1829bf30c646c63a988451495f5b17ece5a2ee660fb9051",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "qualifiers-3-1.aasx",
+   "feature": "qualifiers",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "e53423e27801490e60f2b84a9283c290e7efbf9a350d20af0b1fbfc44f2a47d6",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "extensions-3-0.aas.json",
+   "feature": "extensions",
+   "revision": "3.0",
+   "format": "json",
+   "sha256": "fdba0232fb429bc46ec1182d429332f063cade289dcd32025f6f3a0060c2f7c0",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "extensions-3-0.aas.xml",
+   "feature": "extensions",
+   "revision": "3.0",
+   "format": "xml",
+   "sha256": "a6e54b20f22f31a8c902f7c270fd1f52f918db3b2568a0b622a493d49c896cf0",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "extensions-3-0.aasx",
+   "feature": "extensions",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "8759e52d65d7b5cbb63a89298d9896215f6d90440d2d29990012148be4135a6d",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "extensions-3-1.aas.json",
+   "feature": "extensions",
+   "revision": "3.1",
+   "format": "json",
+   "sha256": "fdba0232fb429bc46ec1182d429332f063cade289dcd32025f6f3a0060c2f7c0",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "extensions-3-1.aas.xml",
+   "feature": "extensions",
+   "revision": "3.1",
+   "format": "xml",
+   "sha256": "6b62b55141bb5963e213b2dcd8abef80063bc23231509a4b67d360b86dbb46bb",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "extensions-3-1.aasx",
+   "feature": "extensions",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "e902bd5a027a3ae6b8e9d06db7820a0a90ee8e91bb33e68e58a6e2f6b23cfc59",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "eds-iec61360-3-0.aas.json",
+   "feature": "eds-iec61360",
+   "revision": "3.0",
+   "format": "json",
+   "sha256": "8fce6d619231e2bd72423604ed8a92299a256f0f0ef06f9bef1a1586c7eed95e",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "eds-iec61360-3-0.aas.xml",
+   "feature": "eds-iec61360",
+   "revision": "3.0",
+   "format": "xml",
+   "sha256": "882cd64d94b15fca2c45692b41d0eb00077a27f396aa0ac7d62230f7951db3d1",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "eds-iec61360-3-0.aasx",
+   "feature": "eds-iec61360",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "d343b7a2fe891da22eee07e4912acea803d52afa30b42d7a8102bfff95459b37",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "eds-iec61360-3-1.aas.json",
+   "feature": "eds-iec61360",
+   "revision": "3.1",
+   "format": "json",
+   "sha256": "3981bdbaae777490d0112a67b83163a083e600b2d5be2b50c059ec8397e65f1e",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "eds-iec61360-3-1.aas.xml",
+   "feature": "eds-iec61360",
+   "revision": "3.1",
+   "format": "xml",
+   "sha256": "bb24883af28558318f424d476833a0cacdd5fa9705093922ce170633698ae516",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "eds-iec61360-3-1.aasx",
+   "feature": "eds-iec61360",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "f42952729f326b3fd25715bb54aceafb92e493fa37f6eafd5fa4fa21e21cbfd6",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "concept-descriptions-3-0.aas.json",
+   "feature": "concept-descriptions",
+   "revision": "3.0",
+   "format": "json",
+   "sha256": "bf31d4ddd0c35400f65e0042ffb3493d419b4d76377e93e5e455132156d0e70f",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "concept-descriptions-3-0.aas.xml",
+   "feature": "concept-descriptions",
+   "revision": "3.0",
+   "format": "xml",
+   "sha256": "ec2b6a7832ba2fde764785a57c2b19b4f3cd1204647b14a7ad975c259af76682",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "concept-descriptions-3-0.aasx",
+   "feature": "concept-descriptions",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "fdc3c65b24dc80a8cc9c301f0ffa3180d3b63b792014037dd977dbafe3012f1a",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "concept-descriptions-3-1.aas.json",
+   "feature": "concept-descriptions",
+   "revision": "3.1",
+   "format": "json",
+   "sha256": "bf31d4ddd0c35400f65e0042ffb3493d419b4d76377e93e5e455132156d0e70f",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "concept-descriptions-3-1.aas.xml",
+   "feature": "concept-descriptions",
+   "revision": "3.1",
+   "format": "xml",
+   "sha256": "85d2608efd19688c07bf76573f282079c6f046d9d79e210dd9192f0d07c7c955",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "concept-descriptions-3-1.aasx",
+   "feature": "concept-descriptions",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "e17d7ec21951ee5303da64c14536da8fa5e457efef7dadab9a016c2d714920af",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "multiple-shells-3-0.aas.json",
+   "feature": "multiple-shells",
+   "revision": "3.0",
+   "format": "json",
+   "sha256": "24af4fe2829eff1aec82a077b583aa68beef733cc36b6884b83f5d064dda3cbf",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "multiple-shells-3-0.aas.xml",
+   "feature": "multiple-shells",
+   "revision": "3.0",
+   "format": "xml",
+   "sha256": "f471c1cfac9ebd490e80a1ae622aaa6027e4353a213edb9740436609fb7209d2",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "multiple-shells-3-0.aasx",
+   "feature": "multiple-shells",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "74ae6aeee93397f1a0f6277be2f29e439cad14d56ed19966157e4a138270a25d",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "multiple-shells-3-1.aas.json",
+   "feature": "multiple-shells",
+   "revision": "3.1",
+   "format": "json",
+   "sha256": "24af4fe2829eff1aec82a077b583aa68beef733cc36b6884b83f5d064dda3cbf",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "multiple-shells-3-1.aas.xml",
+   "feature": "multiple-shells",
+   "revision": "3.1",
+   "format": "xml",
+   "sha256": "2d9f25a493c246805243381a69c413611bfadf24632071b04532ae3a09162a57",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "multiple-shells-3-1.aasx",
+   "feature": "multiple-shells",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "0cbfa2343fe65e4d1d41c699f1483954245d69bbefd3704e7361cdf9c685a29a",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [],
+   "thumbnail": null
+  },
+  {
+   "file": "package-json-spec-3-0.aasx",
+   "feature": "package-json-spec",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "c88b5a11c3d1be80568ea80c3fbd9edaf533e9fd8f067812232ffc8af9f424da",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [
+    "/aasx/files/datasheet.pdf"
+   ],
+   "thumbnail": null
+  },
+  {
+   "file": "package-json-spec-3-1.aasx",
+   "feature": "package-json-spec",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "c88b5a11c3d1be80568ea80c3fbd9edaf533e9fd8f067812232ffc8af9f424da",
+   "spec_parts": [
+    "json"
+   ],
+   "supplementary": [
+    "/aasx/files/datasheet.pdf"
+   ],
+   "thumbnail": null
+  },
+  {
+   "file": "package-dual-spec-3-0.aasx",
+   "feature": "package-dual-spec",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "ca66ac494390134af5f289c76b1f7d819a064d2d1b3f79c21eb8c99e1641c6de",
+   "spec_parts": [
+    "xml",
+    "json"
+   ],
+   "supplementary": [
+    "/aasx/files/datasheet.pdf"
+   ],
+   "thumbnail": null
+  },
+  {
+   "file": "package-dual-spec-3-1.aasx",
+   "feature": "package-dual-spec",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "45afca7a0e0a1e661e1c16edaadc43342e686e07841e69fb85c200b19dd7c059",
+   "spec_parts": [
+    "xml",
+    "json"
+   ],
+   "supplementary": [
+    "/aasx/files/datasheet.pdf"
+   ],
+   "thumbnail": null
+  },
+  {
+   "file": "package-www-relationships-3-0.aasx",
+   "feature": "package-www-relationships",
+   "revision": "3.0",
+   "format": "aasx",
+   "sha256": "0c54ca0a081fd2a8e966b53fedd9212aac20bcd161da2c8d4092082778016011",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [
+    "/aasx/files/datasheet.pdf"
+   ],
+   "thumbnail": null
+  },
+  {
+   "file": "package-www-relationships-3-1.aasx",
+   "feature": "package-www-relationships",
+   "revision": "3.1",
+   "format": "aasx",
+   "sha256": "b90536ad50b6805df51fb9af678457d12c1440ae1e9a182cacdfa4c1c0669566",
+   "spec_parts": [
+    "xml"
+   ],
+   "supplementary": [
+    "/aasx/files/datasheet.pdf"
+   ],
+   "thumbnail": null
+  }
+ ]
+}

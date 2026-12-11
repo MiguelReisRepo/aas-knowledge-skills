@@ -1,0 +1,85 @@
+{
+  "assetAdministrationShells": [
+    {
+      "idShort": "InteropShell",
+      "id": "https://example.com/ids/aas/interop-0001",
+      "assetInformation": {
+        "assetKind": "Instance",
+        "globalAssetId": "https://example.com/ids/asset/interop-0001"
+      },
+      "submodels": [
+        {
+          "type": "ModelReference",
+          "keys": [
+            {
+              "type": "Submodel",
+              "value": "https://example.com/ids/sm/interop-0001"
+            }
+          ]
+        }
+      ],
+      "modelType": "AssetAdministrationShell"
+    }
+  ],
+  "submodels": [
+    {
+      "idShort": "InteropSubmodel",
+      "id": "https://example.com/ids/sm/interop-0001",
+      "kind": "Instance",
+      "semanticId": {
+        "type": "ExternalReference",
+        "keys": [
+          {
+            "type": "GlobalReference",
+            "value": "https://example.com/sm/InteropSubmodel/1/0"
+          }
+        ]
+      },
+      "submodelElements": [
+        {
+          "idShort": "Temperature",
+          "valueType": "xs:double",
+          "value": "21.5",
+          "modelType": "Property"
+        },
+        {
+          "idShort": "TemperatureChanged",
+          "observed": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "https://example.com/ids/sm/interop-0001"
+              },
+              {
+                "type": "Property",
+                "value": "Temperature"
+              }
+            ]
+          },
+          "direction": "output",
+          "state": "on",
+          "messageTopic": "plant/line1/temp",
+          "messageBroker": {
+            "type": "ModelReference",
+            "keys": [
+              {
+                "type": "Submodel",
+                "value": "https://example.com/ids/sm/interop-0001"
+              },
+              {
+                "type": "Property",
+                "value": "Temperature"
+              }
+            ]
+          },
+          "lastUpdate": "2026-01-01T12:00:00Z",
+          "minInterval": "PT1S",
+          "maxInterval": "PT1M",
+          "modelType": "BasicEventElement"
+        }
+      ],
+      "modelType": "Submodel"
+    }
+  ]
+}

@@ -1,0 +1,49 @@
+{
+  "skill": "eu-dpp-registry",
+  "version": "1.0.0",
+  "last_verified": "2026-12-03",
+  "sources": [
+    {
+      "document": "Commission Implementing Regulation (EU) 2026/1778 of 16 July 2026 laying down the implementation arrangements for the digital product passport registry",
+      "revision": "OJ text, CELEX 32026R1778 (sha256 882595948d6b...)",
+      "file": "skills/eu-dpp-registry/sources/eur-lex/CELEX_32026R1778.html",
+      "url": "http://data.europa.eu/eli/reg_impl/2026/1778/oj",
+      "bundled": true,
+      "note": "Fetched through the ELI endpoint, which serves the OJ text without the script challenge that blocks plain HTTP clients on eur-lex.europa.eu."
+    },
+    {
+      "document": "DPP Registry - Semantic Data Artifacts (SHACL shapes, SKOS vocabularies, JSON Schemas, JSON-LD contexts, conformance fixtures)",
+      "revision": "published 2026-10-30; core 1.0.0, batteries 1.0.0, subgroups evb/ind/lmt 1.0.0; licence EUPL-1.2",
+      "file": "skills/eu-dpp-registry/sources/ec-registry/semantic-artifacts/ (78 files)",
+      "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en",
+      "bundled": true
+    },
+    {
+      "document": "DPP Registry - OpenAPI Specifications (registry-public, dashboard-public, common-public)",
+      "revision": "published 2026-10-30; OpenAPI 3.1, DPP Registry Service API 1.0.0; licence EUPL-1.2",
+      "file": "skills/eu-dpp-registry/sources/ec-registry/openapi/",
+      "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en",
+      "bundled": true
+    },
+    {
+      "document": "Guidance Document: Digital Batteries Passport - data points by category",
+      "revision": "Version 4, 19 November 2026, DG GROW Unit G2, 18 pp (sha256 b89186169eba...); licence CC BY 4.0",
+      "file": "skills/eu-dpp-registry/sources/ec-guidance/EC_Guidance_Digital-Batteries-Passport_data-points_V4_2026-11-19.pdf",
+      "url": "https://single-market-economy.ec.europa.eu/single-market/digital-product-passport/resources-documentation_en",
+      "bundled": true,
+      "note": "The document states it is not representative of the Commission's official position and does not extend rights or obligations. Cite it as the Commission's reading; cite Regulation 2023/1542 as the law."
+    }
+  ],
+  "claims_not_verifiable_on_disk": [
+    "DPP Registry User Guide for Economic Operators V3 (14 September 2026) - read on 2026-12-03 but not bundled (63 pp): the QSeal/QTSP/PAdES enrolment detail, the registration-record vs DPP-data split, and the 'availability and accuracy' sentence",
+    "DPP Registry API Integration Guide, Semantic Data Guide, Service Account Technical Integration Guide, Self-Hosted Authentication Guide (all 30 October 2026) - read but not bundled",
+    "CEN-CENELEC DPP webinar deck 2026-06-25 (slide 46 on EN 18221, slide 60 principle clusters) - read but not bundled",
+    "EN 18216/18219/18220/18221/18222/18223:2026 normative texts - paid, unread",
+    "EN 18239 / EN 18246 - not published",
+    "DIN DKE SPEC 99100 - paid, unread; no longer needed for the mandatory field set",
+    "The Art. 77(9) implementing act on persons with a legitimate interest - NOT ADOPTED as of 2026-12-03; draft Ares(2026)9814179 of 19 October 2026, feedback closed 16 November 2026 (secondary sources)",
+    "Case C-588/21 P (Grand Chamber, 5 March 2024) - read through secondary reporting and the Curia press release, judgment text not bundled",
+    "That an end-to-end battery submission to the registry now succeeds - untested"
+  ],
+  "notes": "The binding act and the Commission's machine-readable artefacts are on disk and quote-checked. The seven registry guides were read on 2026-12-03 but are not bundled, so quotes from them carry their publication date and must be re-verified against the current version: this registry's documents changed three times in three months."
+}

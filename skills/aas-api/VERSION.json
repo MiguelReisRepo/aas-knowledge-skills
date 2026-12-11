@@ -1,0 +1,47 @@
+{
+  "skill": "aas-api",
+  "version": "1.1.0",
+  "last_verified": "2026-10-28",
+  "sources": [
+    {
+      "document": "IDTA-01001 Part 1 Metamodel (PDF, incl. Annex H 'Metamodel Changes' and security change tables)",
+      "revision": "3.0 (sha256 8ba8171554de...)",
+      "file": "downloads:IDTA-01001-3-0_SpecificationAssetAdministrationShell_Part1_Metamodel.pdf",
+      "url": "https://industrialdigitaltwin.io/aas-specifications/IDTA-01001/v3.0/",
+      "bundled": false
+    },
+    {
+      "document": "IDTA-01001 Part 1 Metamodel",
+      "revision": "3.1 via aas-core-meta v3_1.py (sha256 d60dbaca77e3...)",
+      "file": "skills/aas-audit/vendor/aas-core-meta/aas-core-meta-v3_1.py",
+      "url": "https://github.com/aas-core-works/aas-core-meta",
+      "bundled": true
+    },
+    {
+      "document": "IDTA-01002 Part 2 API (PDF, paged text)",
+      "revision": "3.1.2 (official file, sha256 70c047c79f08..., 1078223 bytes, retrieved 2026-10-28)",
+      "file": "idta-specs:txt/IDTA-01002-3-1-2_AAS-Specification_Part2_API.txt",
+      "url": "https://industrialdigitaltwin.org/en/wp-content/uploads/sites/2/2026/04/IDTA-01002-3-1-2_AAS-Specification_Part2_API.pdf",
+      "bundled": false
+    },
+    {
+      "document": "IDTA-01002 Part 2 API (PDF, paged text)",
+      "revision": "3.2 (official file, sha256 46ea63ecba6a..., 1406546 bytes, retrieved 2026-10-28)",
+      "file": "idta-specs:txt/IDTA-01002-3-2_SpecificationAssetAdministrationShell_Part2_API.txt",
+      "url": "https://industrialdigitaltwin.org/en/wp-content/uploads/sites/2/2026/07/IDTA-01002-3-2_SpecificationAssetAdministrationShell_Part2_API.pdf",
+      "bundled": false
+    },
+    {
+      "document": "admin-shell-io/aas-specs-api OpenAPI Entire-API-Collection/V3.1.yaml",
+      "revision": "tag v3.1.2 (git blob 383f5c5cdd03, sha256 829b1ec5207a..., 406658 bytes, retrieved 2026-10-28)",
+      "file": "idta-specs:openapi/aas-specs-api-v3.1.2_Entire-API-Collection_V3.1.yaml",
+      "url": "https://github.com/admin-shell-io/aas-specs-api/blob/v3.1.2/Entire-API-Collection/V3.1.yaml",
+      "bundled": false
+    }
+  ],
+  "notes": "Evals added 2026-10-28 from the Part 2 v3.1.2 / v3.2 PDFs (12 items). The OpenAPI v3.1.2 collection confirms 135 paths, 224 operations, 15 tags.",
+  "claims_not_verifiable_on_disk": [
+    "RFC 4648 text itself (cited by Part 2)",
+    "Pagination cursor opacity and 'limit' range (stated in the OpenAPI, not quote-checked)"
+  ]
+}

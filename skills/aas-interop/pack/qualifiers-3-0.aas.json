@@ -1,0 +1,95 @@
+{
+  "assetAdministrationShells": [
+    {
+      "idShort": "InteropShell",
+      "id": "https://example.com/ids/aas/interop-0001",
+      "assetInformation": {
+        "assetKind": "Instance",
+        "globalAssetId": "https://example.com/ids/asset/interop-0001"
+      },
+      "submodels": [
+        {
+          "type": "ModelReference",
+          "keys": [
+            {
+              "type": "Submodel",
+              "value": "https://example.com/ids/sm/interop-0001"
+            }
+          ]
+        }
+      ],
+      "modelType": "AssetAdministrationShell"
+    }
+  ],
+  "submodels": [
+    {
+      "idShort": "InteropSubmodel",
+      "id": "https://example.com/ids/sm/interop-0001",
+      "kind": "Template",
+      "semanticId": {
+        "type": "ExternalReference",
+        "keys": [
+          {
+            "type": "GlobalReference",
+            "value": "https://example.com/sm/InteropSubmodel/1/0"
+          }
+        ]
+      },
+      "qualifiers": [
+        {
+          "kind": "TemplateQualifier",
+          "type": "SMT/Version",
+          "valueType": "xs:string",
+          "value": "1.0"
+        }
+      ],
+      "submodelElements": [
+        {
+          "idShort": "Voltage",
+          "qualifiers": [
+            {
+              "semanticId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "https://example.com/qualifiers/example"
+                  }
+                ]
+              },
+              "kind": "ConceptQualifier",
+              "type": "ExampleQualifier",
+              "valueType": "xs:string",
+              "value": "A"
+            },
+            {
+              "kind": "ValueQualifier",
+              "type": "ExpressionSemantic",
+              "valueType": "xs:string",
+              "value": "Measurement",
+              "valueId": {
+                "type": "ExternalReference",
+                "keys": [
+                  {
+                    "type": "GlobalReference",
+                    "value": "https://example.com/values/measurement"
+                  }
+                ]
+              }
+            },
+            {
+              "kind": "TemplateQualifier",
+              "type": "SMT/Cardinality",
+              "valueType": "xs:string",
+              "value": "One"
+            }
+          ],
+          "valueType": "xs:double",
+          "value": "230",
+          "modelType": "Property"
+        }
+      ],
+      "modelType": "Submodel"
+    }
+  ]
+}

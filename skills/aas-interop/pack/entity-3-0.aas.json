@@ -1,0 +1,86 @@
+{
+  "assetAdministrationShells": [
+    {
+      "idShort": "InteropShell",
+      "id": "https://example.com/ids/aas/interop-0001",
+      "assetInformation": {
+        "assetKind": "Instance",
+        "globalAssetId": "https://example.com/ids/asset/interop-0001"
+      },
+      "submodels": [
+        {
+          "type": "ModelReference",
+          "keys": [
+            {
+              "type": "Submodel",
+              "value": "https://example.com/ids/sm/interop-0001"
+            }
+          ]
+        }
+      ],
+      "modelType": "AssetAdministrationShell"
+    }
+  ],
+  "submodels": [
+    {
+      "idShort": "InteropSubmodel",
+      "id": "https://example.com/ids/sm/interop-0001",
+      "kind": "Instance",
+      "semanticId": {
+        "type": "ExternalReference",
+        "keys": [
+          {
+            "type": "GlobalReference",
+            "value": "https://example.com/sm/InteropSubmodel/1/0"
+          }
+        ]
+      },
+      "submodelElements": [
+        {
+          "idShort": "Machine",
+          "statements": [
+            {
+              "idShort": "Weight",
+              "valueType": "xs:double",
+              "value": "120",
+              "modelType": "Property"
+            },
+            {
+              "idShort": "Motor",
+              "statements": [
+                {
+                  "idShort": "Power",
+                  "valueType": "xs:double",
+                  "value": "1.5",
+                  "modelType": "Property"
+                },
+                {
+                  "idShort": "Sensor",
+                  "entityType": "CoManagedEntity",
+                  "modelType": "Entity"
+                }
+              ],
+              "entityType": "CoManagedEntity",
+              "modelType": "Entity"
+            }
+          ],
+          "entityType": "SelfManagedEntity",
+          "globalAssetId": "https://example.com/ids/asset/machine",
+          "modelType": "Entity"
+        },
+        {
+          "idShort": "Pump",
+          "entityType": "SelfManagedEntity",
+          "specificAssetIds": [
+            {
+              "name": "serialNumber",
+              "value": "PX-7"
+            }
+          ],
+          "modelType": "Entity"
+        }
+      ],
+      "modelType": "Submodel"
+    }
+  ]
+}
